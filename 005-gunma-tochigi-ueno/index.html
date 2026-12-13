@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>群馬・栃木・上野 一人旅（4泊5日）｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-idea">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（計画案の配色テーマ） -->
+    <header class="hero hero--idea" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 005｜計画案・時期未定（4泊5日 一人旅）</span>
+        <a class="hero-back" href="../index.html#group-idea">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">群馬・栃木・上野 一人旅</h1>
+      <p class="hero-meta">
+        <span>📅 時期未定（3連休前夜出発・4泊5日）</span>
+        <span>✈️ 福岡⇔成田LCC・公共交通・レンタサイクル</span>
+        <span>👤 1名（全泊 快活CLUB 鍵付完全個室）</span>
+      </p>
+      <p class="hero-note">
+        3連休前夜のジェットスター最終便（福岡→成田）で関東へ前乗りし、群馬の温泉（伊香保）・街歩きとアート（高崎・前橋）・B級グルメと自転車散策（桐生）に加え、栃木の蔵の街（栃木市）と上野の美術館まで一筆書きで巡る一人旅プランです。宿泊はすべてプライバシーと安全性を確保できる「快活CLUB 鍵付完全個室」を利用します。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#candidates">候補・土産</a>
+      <a href="#options">雨天・予備</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算</a>
+      <a href="#todo">ToDo</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（コンパクトサムネイル・タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini thumb-grid--3col">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-day0-2.jpg"
+            data-title="群馬・栃木・上野 一人旅しおり ①（前夜〜2日目：伊香保温泉・高崎・前橋）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-day0-2.jpg" alt="群馬・栃木・上野 一人旅しおり 前夜から2日目のイラスト" loading="lazy">
+              <span class="thumb-page-badge">前夜〜2日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">伊香保・高崎・前橋しおり</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-day3-4.jpg"
+            data-title="群馬・栃木・上野 一人旅しおり ②（3〜4日目：桐生・栃木・上野アート＆重要ポイント）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-day3-4.jpg" alt="群馬・栃木・上野 一人旅しおり 3日目から4日目のイラスト" loading="lazy">
+              <span class="thumb-page-badge">3〜4日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">桐生・栃木・上野＆要点</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="旅のイメージイラスト（伊香保温泉・栃木 蔵の街遊覧船・上野の美術館・ご当地グルメ）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.jpg" alt="伊香保温泉・栃木蔵の街遊覧船・上野の美術館・群馬栃木グルメの水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">イメージ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">温泉・蔵の街・美術館</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 旅程（日別タイムライン・折りたたみ） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅程（4泊5日）
+          </h2>
+          <button type="button" class="section-action-btn" data-toggle-details="#itinerary details.day-card">すべて開く</button>
+        </div>
+
+        <!-- 前夜 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">🌙 前夜（連休前日）</span>
+              <span class="day-date">出発 → 福岡空港（Jetstar最終便）→ 成田前泊（1泊目）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:00頃</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">出発 → 福岡空港へ</p>
+              <p class="timeline-memo">在来線と福岡市地下鉄を乗り継いで福岡空港国内線ターミナルへ移動。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">20:45 - 22:30</span>
+                <span class="timeline-tag" data-type="move">フライト</span>
+              </div>
+              <p class="timeline-title">福岡空港 → 成田空港（Jetstar最終便）</p>
+              <p class="timeline-memo">ジェットスター最終便（JJP528便等）で関東へ前乗り。第3ターミナル到着後、徒歩または無料連絡バスで第2ビル駅へ移動。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">23:42 / 00:10</span>
+                <span class="timeline-tag" data-type="move">鉄道</span>
+              </div>
+              <p class="timeline-title">空港第2ビル駅 → 京成成田駅</p>
+              <p class="timeline-memo">京成本線 最終方面に乗車（約10分）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">00:30頃</span>
+                <span class="timeline-tag" data-type="stay">宿泊・1泊目</span>
+              </div>
+              <p class="timeline-title">快活CLUB 成田ニュータウン店（鍵付完全個室）</p>
+              <p class="timeline-memo">6時間パック利用。京成成田駅からタクシーで約5〜8分（徒歩の場合は約25分）。シャワー・仮眠で翌朝に備える。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 1日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">♨️ 1日目（連休初日）</span>
+              <span class="day-date">成田早朝発 → 伊香保温泉満喫 → 渋川晩飯 → 高崎泊（2泊目）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">05:45 - 06:15</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">チェックアウト → 上野駅へ</p>
+              <p class="timeline-memo">京成成田駅（または公津の杜駅）から京成線・JR線を乗り継ぎ上野駅へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">07:30 - 10:15</span>
+                <span class="timeline-tag" data-type="move">鉄道・バス</span>
+              </div>
+              <p class="timeline-title">上野駅 → 高崎駅 → 渋川駅 → 伊香保温泉</p>
+              <p class="timeline-memo">JR高崎線・上越線を乗り継いで渋川駅へ。駅前から関越交通バス（伊香保温泉行き・約25分）に乗車。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:00 - 16:30</span>
+                <span class="timeline-tag" data-type="stay">温泉・散策</span>
+              </div>
+              <p class="timeline-title">伊香保温泉を満喫（石段街・昼食・日帰り入浴＆休憩所）</p>
+              <p class="timeline-memo">365段の石段街散策と名物「水沢うどん」の昼食後、100%源泉かけ流し・茶褐色の黄金の湯「伊香保露天風呂」や、畳の休憩所でゆっくり昼寝・読書ができる旅館の日帰り入浴プランを活用して長旅の疲れを癒やす。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">17:00 - 20:00</span>
+                <span class="timeline-tag">晩飯</span>
+              </div>
+              <p class="timeline-title">渋川駅周辺で晩飯</p>
+              <p class="timeline-memo">バスで渋川駅へ戻り、群馬の地酒・上州もち豚・もつ煮などが味わえる地元居酒屋でゆっくり夕食。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">20:30 - 21:30</span>
+                <span class="timeline-tag" data-type="stay">宿泊・2泊目</span>
+              </div>
+              <p class="timeline-title">快活CLUB 高崎高関店（鍵付完全個室）</p>
+              <p class="timeline-memo">渋川駅からJR上越線（約25分）で高崎駅へ。高崎駅からバスまたは徒歩で移動し、ナイト8時間／12時間パックで宿泊。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">🎨 2日目（連休中日）</span>
+              <span class="day-date">午前：高崎観光 ／ 午後：前橋アート・展望 → 笠懸泊（3泊目）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:00 - 11:30</span>
+                <span class="timeline-tag">高崎観光</span>
+              </div>
+              <p class="timeline-title">高崎白衣大観音 または 少林山達磨寺</p>
+              <p class="timeline-memo">高崎駅からバスでいずれか1ヶ所を参拝。高さ41.8mの白衣大観音（胎内拝観可）か、縁起だるま発祥の少林山達磨寺を気分で選ぶ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:45 - 12:45</span>
+                <span class="timeline-tag">昼食</span>
+              </div>
+              <p class="timeline-title">高崎駅周辺でランチ</p>
+              <p class="timeline-memo">名物「高崎パスタ」（シャンゴ、はらっぱ等）または群馬定番「登利平の上州御用鳥めし」。駅ビルでハラダのラスク等のお土産チェックも便利。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:00 - 17:00</span>
+                <span class="timeline-tag">前橋観光</span>
+              </div>
+              <p class="timeline-title">アーツ前橋・群馬県庁32階展望ホール・広瀬川散策</p>
+              <p class="timeline-memo">JR両毛線で前橋駅へ（約15分）。百貨店改装の現代美術館「アーツ前橋」鑑賞後、「群馬県庁32階展望ホール」（無料）から赤城山・関東平野を一望し、広瀬川沿いのレトロな街並みを散策。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">17:30 - 18:30</span>
+                <span class="timeline-tag" data-type="stay">宿泊・3泊目</span>
+              </div>
+              <p class="timeline-title">快活CLUB 50号笠懸店（鍵付完全個室）</p>
+              <p class="timeline-memo">前橋駅からJR両毛線（約25分）で岩宿駅へ。駅から徒歩約12分で到着（ナイトパック利用）。翌朝の桐生駅まで1駅・約4分の好立地。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 3日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">🚲 3日目（連休最終日）</span>
+              <span class="day-date">午前：桐生ポタリング＆グルメ → 午後：栃木 遊覧船 → 上野泊（4泊目）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:45 - 13:35</span>
+                <span class="timeline-tag">桐生観光</span>
+              </div>
+              <p class="timeline-title">桐生レンタサイクル＆B級グルメ食べ歩き</p>
+              <p class="timeline-memo">岩宿駅からJR両毛線で桐生駅へ（1駅・約4分）。10:00に駅高架下「ゆい」で電動アシスト自転車を貸出。桐生新町（重伝建地区）・有鄰館・ノコギリ屋根建築群を巡り、<strong>11:15〜11:30頃</strong>に「ひもかわうどん」または「ソースカツ丼」の昼食、「こども洋食」「焼きまんじゅう」を食べ歩き後、13:35までに返却。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:50 - 14:45</span>
+                <span class="timeline-tag" data-type="move">移動・厳守</span>
+              </div>
+              <p class="timeline-title">桐生駅 → 栃木駅（JR両毛線・小山行き）</p>
+              <p class="timeline-memo">所要約45分。<strong>15:50最終の遊覧船に間に合わせるため、桐生駅13:50頃の乗車が絶対条件！</strong>栃木駅着後、徒歩約12〜15分（またはタクシー約5分）で乗船場へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:10 - 18:00</span>
+                <span class="timeline-tag">栃木市観光</span>
+              </div>
+              <p class="timeline-title">蔵の街遊覧船（15:50最終便）＆見世蔵散策・夕食</p>
+              <p class="timeline-memo">巴波川を行く「蔵の街遊覧船」（約20分の舟旅）に乗船。下船後、蔵の街大通りの重厚な見世蔵建築群を散策し、名物「じゃがいも入りやきそば」等で早めの夕食。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:30 - 21:00</span>
+                <span class="timeline-tag" data-type="stay">宿泊・4泊目</span>
+              </div>
+              <p class="timeline-title">東武線で上野へ → 快活CLUB 上野御徒町店（鍵付完全個室）</p>
+              <p class="timeline-memo">栃木駅から東武日光線・スカイツリーライン経由で上野へ移動。快活CLUB 上野御徒町店（または上野広小路店）にナイトパックで宿泊。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 4日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">🖼️ 4日目（連休明け）</span>
+              <span class="day-date">午前：上野の美術館鑑賞 → 午後：成田空港 → 帰着</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:00 - 12:30</span>
+                <span class="timeline-tag">アート・昼食</span>
+              </div>
+              <p class="timeline-title">上野恩賜公園の美術館鑑賞＆上野ランチ</p>
+              <p class="timeline-memo">上野駅コインロッカー（400〜800円）に荷物を預け、国立西洋美術館・東京国立博物館などを鑑賞（月曜休館の場合は上野の森美術館や丸の内エリアへ切替）。鑑賞後に上野周辺で昼食＆うさぎや・エキュート上野でお土産購入。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:45 - 14:10</span>
+                <span class="timeline-tag" data-type="move">鉄道</span>
+              </div>
+              <p class="timeline-title">京成上野駅 → 成田空港第2ビル駅</p>
+              <p class="timeline-memo">京成成田スカイアクセス線「アクセス特急」（約65分・IC 1,276円／※一部青砥乗り換え便あり）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:10 - 20:30</span>
+                <span class="timeline-tag" data-type="move">フライト・帰路</span>
+              </div>
+              <p class="timeline-title">成田空港発（Jetstar午後便）→ 福岡空港 → 帰着</p>
+              <p class="timeline-memo">18:40頃 福岡空港着。地下鉄・在来線を乗り継いで帰着。お疲れ様でした！</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 重要な注意点（折りたたみ） -->
+        <details class="info-box">
+          <summary>
+            <span>⭐ 快活CLUB 鍵付完全個室 ＆ 旅程上の重要ポイント</span>
+            <span class="budget-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <div class="info-box-body">
+            <ul>
+              <li><strong>快活CLUB「鍵付完全個室」はWEB予約がおすすめ：</strong>特に連休中の高崎・上野エリアは満室になりやすいため、日程が決まり次第、快活CLUB公式アプリまたはWEBサイトから個室予約を入れておくと安心です。</li>
+              <li><strong>鍵付完全個室の利用ルールと本人確認証：</strong>法令上、<strong>店内提供の無料トースト・ドリンクバーの個室内持ち込みは不可</strong>です（飲食は店舗内のオープン席・飲食スペースを利用）。また利用開始時に<strong>本人確認証（運転免許証・マイナンバーカード等）</strong>の提示が必要です。</li>
+              <li><strong>上野の美術館「月曜休館」に注意：</strong>連休明けが月曜日になる日程の場合、国立西洋美術館・東京国立博物館・東京都美術館は原則休館日です。月曜日にあたる場合は、年中無休の「上野の森美術館」（展示入替期間を除く）や、東京駅・丸の内エリアの美術館へ予定を切り替えてください。</li>
+              <li><strong>3日目のタイムリミット管理：</strong>栃木市の「蔵の街遊覧船」最終便（15:50発）に間に合わせるため、<strong>桐生駅13:50頃のJR両毛線乗車が絶対条件</strong>です。桐生での昼食は11:15〜11:30頃（開店直後）に入店するとスムーズです。</li>
+              <li><strong>快活CLUB宿泊＆温泉の必携品：</strong>本人確認証、充電ケーブル・モバイルバッテリー、耳栓・アイマスク（空調音や廊下の足音対策）、薄手の羽織りもの（個室内の温度調整用）、小さくたためるエコバッグ（温泉入浴時のタオル・着替え持ち運び用）。</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <!-- ④ エリア別 観光・グルメ・お土産候補ガイド -->
+      <section class="section" id="candidates">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            エリア別 候補・お土産ガイド
+          </h2>
+          <p class="section-sub">観光・グルメ・LCC向け土産まとめ</p>
+        </div>
+
+        <div class="review-stack">
+          <!-- A. 観光・体験スポット候補 -->
+          <article class="review-card review-card--extra" id="cand-spots">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🗺 エリア別 観光・体験スポット候補</h3>
+              <span class="review-card-sub">1日目〜4日目</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>伊香保・渋川（1日目）：</strong>伊香保温泉 石段街（365段の温泉街散策）、伊香保露天風呂（茶褐色の黄金の湯・源泉かけ流し）、石段の湯（中腹の共同浴場・休憩室あり）、旅館の日帰り入浴（福一、大江戸温泉物語Premium等：畳の休憩室利用可）。
+              </li>
+              <li>
+                <strong>高崎・前橋（2日目）：</strong>高崎白衣大観音（高さ41.8m・胎内拝観可）、少林山 達磨寺（縁起だるま発祥の寺）、アーツ前橋（百貨店改装の現代美術館）、群馬県庁32階展望ホール（無料展望フロア）。
+              </li>
+              <li>
+                <strong>桐生市（3日目午前）：</strong>レンタサイクル「ゆい」（JR桐生駅高架下・10:00〜）、桐生新町（重伝建地区）・有鄰館（江戸〜昭和の蔵群）、ノコギリ屋根工場群（ベーカリーカフェ レンガ、前原倉庫、金子整経工場など）。
+              </li>
+              <li>
+                <strong>栃木市（3日目午後）：</strong>蔵の街遊覧船（巴波川・15:50最終便／約20分）、蔵の街大通り（重厚な見世蔵建築の街並み）、塚田歴史伝説館・横山郷土館（外観・周辺散策）。
+              </li>
+              <li>
+                <strong>東京・上野（4日目午前）：</strong>国立西洋美術館（世界遺産・松方コレクション）、東京国立博物館（日本・東洋美術の国宝・重文）、東京都美術館 / 上野の森美術館（※月曜休館日に注意）。
+              </li>
+            </ul>
+          </article>
+
+          <!-- B. ご当地グルメ・食事候補 -->
+          <article class="review-card review-card--good" id="cand-gourmet">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🍜 エリア別 ご当地グルメ・食事候補</h3>
+              <span class="review-card-sub">食べ歩き＆地元居酒屋</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>伊香保・渋川（1日目）：</strong>水沢うどん（日本三大うどんの一つ・舞茸天ぷら）、湯の花まんじゅう（伊香保発祥の温泉まんじゅう）、渋川駅前の居酒屋（地酒屋ぽん、大衆酒場おかん、手しごと酒家 鶴 ほか：群馬の地酒と上州料理）。
+              </li>
+              <li>
+                <strong>高崎・前橋（2日目）：</strong>高崎パスタ（シャンゴ、はらっぱ等のスープ・濃厚パスタ）、登利平「上州御用鳥めし」（群馬定番の弁当・定食）、前橋の豚肉料理（TONTONのまち）。
+              </li>
+              <li>
+                <strong>桐生市（3日目午前）：</strong>ひもかわうどん（藤屋本店、ふる川 暮六つ等：幅広麺）、桐生ソースカツ丼（藤屋食堂、志多美屋本店等）、こども洋食・焼きまんじゅう（じゃがいも入りソース炒め、甘味噌だれの焼きまんじゅう）。
+              </li>
+              <li>
+                <strong>栃木市（3日目午後）：</strong>じゃがいも入りやきそば（栃木市のご当地B級グルメ）、いもフライ（揚げたてじゃがいも串のソースがけ）、蔵の街のカフェ・甘味処。
+              </li>
+              <li>
+                <strong>東京・上野（4日目午前）：</strong>アメ横・上野駅周辺の老舗洋食・とんかつ、上野駅構内（エキュート上野）の駅弁（機内・空港待ち時間用にも便利）。
+              </li>
+            </ul>
+          </article>
+
+          <!-- C. 絶対に外せない定番お土産候補 -->
+          <article class="review-card review-card--extra" id="cand-souvenir">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🎁 絶対に外せない定番お土産候補</h3>
+              <span class="review-card-sub">LCC持込7kg・常温OK厳選</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>伊香保・水沢（1日目）：</strong>湯の花まんじゅう（勝月堂 ほか／賞味期限が短いため自分用・早めの手渡し向け）、水沢うどん（持ち運びに便利な乾麺・半生麺）。
+              </li>
+              <li>
+                <strong>高崎・前橋（2日目）：</strong>ガトーフェスタ ハラダ「グーテ・デ・ロワ」（高崎駅イーサイト内直営店で限定品も購入可）、焼きまんじゅう（自宅用パック）、高崎だるま（少林山達磨寺や高崎駅構内で買える手のひらサイズ）。
+              </li>
+              <li>
+                <strong>桐生市（3日目午前）：</strong>ひもかわうどん（乾麺・つゆ付／桐生駅構内や物産館「わたらせ」・シルクル桐生で購入可）、桐生織の小物（ポーチ・ハンカチ等、軽量でかさばらない和装小物）。
+              </li>
+              <li>
+                <strong>栃木市（3日目午後）：</strong>岩下の新生姜関連グッズ・お菓子（栃木市本社・おつまみ＆スナック類は話題性抜群）、蔵の街の和菓子（山本総本店 ほか「とちおとめ」銘菓）。
+              </li>
+              <li>
+                <strong>東京・上野（4日目）：</strong>うさぎや「どらやき」（上野広小路・快活CLUB上野御徒町店から徒歩すぐ・朝9時開店・当日〜翌日賞味期限）、舟和「芋ようかん」／東京ばな奈（エキュート上野なら改札内でまとめ買い可）。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑤ オプション追加スポット ＆ 雨天時代替ルート -->
+      <section class="section" id="options">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            オプション ＆ 雨天時代替ルート
+          </h2>
+          <p class="section-sub">季節や天候に合わせて柔軟に切替</p>
+        </div>
+
+        <div class="review-stack">
+          <article class="review-card review-card--good" id="opt-add">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🌿 季節・気分で追加できるオプションスポット</h3>
+              <span class="review-card-sub">基本ルートへ組み込み可</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>追加オプション①【1日目・伊香保】水澤観世音（水沢観音）：</strong>伊香保温泉からバス約10〜15分。1300年以上の歴史を持つ古刹で、回転させて参拝する県指定重要文化財「六角二重塔」や見事な彫刻の本堂が見どころ。「水沢うどん街道」の目の前にあるため、昼食とセットで立ち寄ると移動ロスなし。
+                <a class="review-inline-link" href="https://mizusawakannon.or.jp/" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+              <li>
+                <strong>追加オプション②【3日目朝・桐生】宝徳寺（床もみじ・風鈴まつり）：</strong>桐生駅からバスまたはタクシー約15〜20分。磨き上げられた床に新緑（春）や紅葉（秋）が鏡のように映り込む禅寺（夏は風鈴まつり開催）。3日目の朝一番に自転車ポタリングの代わりとして参拝し、駅へ戻って昼食をとれば午後の栃木市行きにも間に合う。
+                <a class="review-inline-link" href="https://www.houtokuji.jp/" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--extra" id="opt-rain">
+            <div class="review-card-head">
+              <h3 class="review-card-title">☔ 雨天・悪天候時の代替ルート</h3>
+              <span class="review-card-sub">自転車不可・遊覧船運休時</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>雨天時代替①【3日目・桐生】わたらせ渓谷鐵道（トロッコ列車）：</strong>雨天で自転車ポタリングが難しい場合の有力カード。桐生駅から渓谷沿いを走る鉄道旅（レトロな神戸駅など）を満喫。※乗車時間確保のため、このルートを選ぶ場合は午後の栃木市観光を短縮または見送り、桐生（相老・赤城等）から東武特急りょうもう号で上野へ直行。
+                <a class="review-inline-link" href="https://www.watetsu.com/" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+              <li>
+                <strong>雨天時代替②【3日目午後・栃木】屋内施設中心の栃木市散策：</strong>栃木市の「蔵の街遊覧船」は悪天候・増水時に運休。運休時は栃木駅徒歩約12分の<strong>「岩下の新生姜ミュージアム」</strong>（入館無料・ユニークな展示とカフェ）や<strong>「とちぎ山車会館」</strong>など屋内施設中心に切り替えると快適。
+                <a class="review-inline-link" href="https://shinshoga-museum.com/" target="_blank" rel="noopener noreferrer">ミュージアム ↗</a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑥ 分類分けされたリンクのタイル -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">分類ごとに確認できます</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="stay">宿泊・交通</button>
+          <button type="button" class="pill-btn" data-filter="spot">観光・温泉・アート</button>
+          <button type="button" class="pill-btn" data-filter="food">グルメ・土産</button>
+          <button type="button" class="pill-btn" data-filter="option">雨天・オプション</button>
+        </div>
+
+        <!-- 宿泊・交通 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="stay">
+          <h3 class="link-category-title">✈️ 宿泊（快活CLUB）・航空・鉄道・バス</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.kaikatsu.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🔑</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">快活CLUB 公式（WEB予約）</p>
+                <p class="link-tile-note">成田・高崎高関・50号笠懸・上野御徒町</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.jetstar.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">✈️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ジェットスター（Jetstar）</p>
+                <p class="link-tile-note">福岡⇔成田 予約・手荷物7kg規定確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚆</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">京成電鉄（アクセス特急）</p>
+                <p class="link-tile-note">成田空港⇔京成成田／京成上野ダイヤ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://kan-etsu.net/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚌</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">関越交通バス</p>
+                <p class="link-tile-note">渋川駅⇔伊香保温泉（約25分）時刻表</p>
+              </div>
+            </a>
+            <a class="link-tile" href="http://kiryu-walker.net/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚲</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">桐生観光協会（レンタサイクル）</p>
+                <p class="link-tile-note">駅高架下「ゆい」10:00〜・電動自転車</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 観光・温泉・アート -->
+        <div class="link-category" data-filter-target="links" data-filter-value="spot">
+          <h3 class="link-category-title">♨️ 観光・温泉・美術館</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.ikaho-kankou.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">♨️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">渋川伊香保温泉観光協会</p>
+                <p class="link-tile-note">石段街・伊香保露天風呂・日帰り入浴</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://takasakikannon.or.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🙏</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">高崎白衣大観音（慈眼院）</p>
+                <p class="link-tile-note">高さ41.8m・胎内拝観のご案内</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.daruma.or.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🔴</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">少林山 達磨寺</p>
+                <p class="link-tile-note">縁起だるま発祥の寺（高崎観光候補）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://artsmaebashi.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">アーツ前橋</p>
+                <p class="link-tile-note">百貨店改装の現代美術館（2日目午後）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.pref.gunma.jp/page/1017.html" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏙️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">群馬県庁 32階展望ホール</p>
+                <p class="link-tile-note">無料展望フロア・赤城山と関東平野を一望</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.city.kiryu.lg.jp/shisetsu/kankou/1002114.html" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏛️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">桐生市 有鄰館</p>
+                <p class="link-tile-note">江戸〜昭和の蔵群・桐生新町散策の拠点</p>
+              </div>
+            </a>
+            <a class="link-tile" href="http://www.k-yuransen.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🛶</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">栃木・蔵の街遊覧船</p>
+                <p class="link-tile-note">巴波川20分の舟旅（15:50最終・運航確認）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.nmwa.go.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🖼️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">国立西洋美術館</p>
+                <p class="link-tile-note">世界遺産・松方コレクション（月曜休館注意）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.tnm.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏺</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">東京国立博物館</p>
+                <p class="link-tile-note">日本・東洋美術の国宝・重文（月曜休館注意）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.tobikan.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">東京都美術館</p>
+                <p class="link-tile-note">上野恩賜公園内・企画展チェック</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.ueno-mori.org/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌳</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">上野の森美術館</p>
+                <p class="link-tile-note">月曜も開館の有力候補（展示入替期間除く）</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- グルメ・土産 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="food">
+          <h3 class="link-category-title">🍜 ご当地グルメ・定番お土産</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://shango.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍝</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">シャンゴ（高崎パスタ）</p>
+                <p class="link-tile-note">群馬の老舗イタリアン・濃厚パスタ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.torihei.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍱</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">登利平（上州御用鳥めし）</p>
+                <p class="link-tile-note">高崎駅周辺で味わえる群馬定番ランチ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.gateaufesta-harada.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍪</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ガトーフェスタ ハラダ</p>
+                <p class="link-tile-note">高崎駅イーサイト直営店・定番ラスク</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%A1%90%E7%94%9F+%E3%81%B2%E3%82%82%E3%81%8B%E3%82%8F%E3%81%86%E3%81%A9%E3%82%93" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍜</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">桐生 ひもかわうどん（マップ）</p>
+                <p class="link-tile-note">藤屋本店・ふる川 暮六つ ほか検索</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%A0%83%E6%9C%A8%E5%B8%82+%E3%81%98%E3%82%83%E3%81%8C%E3%81%84%E3%82%82%E5%85%A5%E3%82%8A%E3%82%84%E3%81%8D%E3%81%9D%E3%81%B0" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥢</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">栃木 じゃがいも入りやきそば</p>
+                <p class="link-tile-note">蔵の街周辺のB級グルメ名店マップ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="http://www.ueno-usagiya.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥞</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">うさぎや（上野広小路）</p>
+                <p class="link-tile-note">東京三大どら焼き・朝9時開店</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 雨天・オプション -->
+        <div class="link-category" data-filter-target="links" data-filter-value="option">
+          <h3 class="link-category-title">☔ オプション追加 ＆ 雨天時代替スポット</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://mizusawakannon.or.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛩️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【追加①】水澤観世音</p>
+                <p class="link-tile-note">六角二重塔・水沢うどん街道の目の前</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.houtokuji.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍁</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【追加②】宝徳寺（桐生）</p>
+                <p class="link-tile-note">床もみじ・風鈴まつりの禅寺</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.watetsu.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚃</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【雨天①】わたらせ渓谷鐵道</p>
+                <p class="link-tile-note">桐生発着トロッコ列車・時刻表確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://shinshoga-museum.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🩷</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【雨天②】岩下の新生姜ミュージアム</p>
+                <p class="link-tile-note">栃木駅徒歩12分・入館無料の屋内スポット</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.tochigi-kankou.or.jp/spot/tochigi-dashikaikan" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏮</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【雨天②】とちぎ山車会館</p>
+                <p class="link-tile-note">遊覧船運休時に楽しめる蔵の街の屋内展示</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑦ シンプル予算（タップして詳細） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            シンプル予算
+          </h2>
+          <p class="section-sub">項目をタップで内訳表示</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">概算総合計（1名分・4泊5日・全泊 鍵付完全個室）</span>
+          <span class="budget-summary-total">¥69,000〜¥91,000</span>
+          <span class="budget-summary-meta">航空券のセール時期や快活CLUBの週末・店舗ランク料金により変動します</span>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">✈️ 航空券（往復）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥18,000〜¥28,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 30%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">ジェットスター（福岡 ⇔ 成田 往復）</span>
+                    <span class="budget-detail-note">諸税・手荷物オプション等含む標準目安（機内持込は原則7kgまで）</span>
+                  </div>
+                  <span class="budget-detail-price">¥18,000〜¥28,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚃 鉄道・バス・自転車</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥13,500〜¥15,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 18%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">出発地 ⇔ 福岡空港（往復）</span>
+                    <span class="budget-detail-note">在来線・福岡市地下鉄利用</span>
+                  </div>
+                  <span class="budget-detail-price">約¥2,500</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">京成線・JR在来線（一筆書き区間）</span>
+                    <span class="budget-detail-note">成田→渋川→高崎→前橋→岩宿→桐生→栃木</span>
+                  </div>
+                  <span class="budget-detail-price">約¥6,200</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">東武線（栃木→上野）＆京成アクセス特急（上野→成田）</span>
+                    <span class="budget-detail-note">東武線 IC 1,093円 ＋ 京成アクセス特急 IC 1,276円</span>
+                  </div>
+                  <span class="budget-detail-price">約¥2,370</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">伊香保・高崎バス代 ＋ 桐生レンタサイクル</span>
+                    <span class="budget-detail-note">バス代（約2,000円）＋電動自転車レンタル（500円）</span>
+                  </div>
+                  <span class="budget-detail-price">約¥2,500</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🔑 宿泊費（快活CLUB 4泊合計）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥14,500〜¥16,500</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 19%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">前夜：成田ニュータウン店（6時間パック）</span>
+                    <span class="budget-detail-note">鍵付完全個室・週末料金想定</span>
+                  </div>
+                  <span class="budget-detail-price">約¥2,400</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">1日目：高崎高関店（ナイト12時間パック）</span>
+                    <span class="budget-detail-note">鍵付完全個室</span>
+                  </div>
+                  <span class="budget-detail-price">約¥3,700</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">2日目：50号笠懸店（ナイト12時間パック）</span>
+                    <span class="budget-detail-note">鍵付完全個室・岩宿駅徒歩約12分</span>
+                  </div>
+                  <span class="budget-detail-price">約¥3,700</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">3日目：上野御徒町店（ナイト12時間パック）</span>
+                    <span class="budget-detail-note">都心店舗・鍵付完全個室</span>
+                  </div>
+                  <span class="budget-detail-price">約¥4,800</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🍽 飲食費（4日間分）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥14,000〜¥18,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 20%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">昼食4回・夕食3回・食べ歩き＆飲み物代</span>
+                    <span class="budget-detail-note">水沢うどん、渋川居酒屋、高崎パスタ/登利平、ひもかわうどん、栃木やきそば、上野ランチ等</span>
+                  </div>
+                  <span class="budget-detail-price">¥14,000〜¥18,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">♨️ 観光・入浴・体験費</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥4,500〜¥6,500</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 7%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">伊香保温泉 日帰り入浴・休憩所</span>
+                    <span class="budget-detail-note">露天風呂や旅館日帰り入浴プラン等</span>
+                  </div>
+                  <span class="budget-detail-price">¥1,500〜¥2,500</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">高崎観音・アーツ前橋・蔵の街遊覧船</span>
+                    <span class="budget-detail-note">高崎・前橋（約1,000円）＋遊覧船（1,000円）</span>
+                  </div>
+                  <span class="budget-detail-price">約¥2,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">上野の美術館 鑑賞料</span>
+                    <span class="budget-detail-note">常設展・企画展により変動</span>
+                  </div>
+                  <span class="budget-detail-price">¥1,000〜¥2,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🎁 コインロッカー・お土産・予備費</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥4,500〜¥6,500</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 7%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">ロッカー・お土産・タクシー予備費</span>
+                    <span class="budget-detail-note">上野駅等コインロッカー（400〜800円）、温泉まんじゅう、ひもかわ乾麺、京成成田タクシー等</span>
+                  </div>
+                  <span class="budget-detail-price">¥4,500〜¥6,500</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ⑧ 事前確認・持ち物 ToDo チェックリスト -->
+      <section class="section" id="todo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            事前確認・持ち物 ToDo
+          </h2>
+          <p class="section-sub" data-todo-count="005-gunma-tochigi-ueno">済 0 / 6</p>
+        </div>
+
+        <div class="todo-card">
+          <ul class="todo-grid todo-grid--stack" data-todo-list="005-gunma-tochigi-ueno">
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="pick-dates-flight">
+                <span class="todo-body">
+                  <span class="todo-text">3連休の日程決定 ＆ Jetstar往復航空券の手配</span>
+                  <span class="todo-note">福岡⇔成田（往路最終便・復路午後便）／機内持込手荷物7kg枠を確認</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="kaikatsu-reserve">
+                <span class="todo-body">
+                  <span class="todo-text">快活CLUB「鍵付完全個室」4泊分のWEB予約</span>
+                  <span class="todo-note">成田ニュータウン・高崎高関・50号笠懸・上野御徒町（特に連休中の高崎・上野は早めに）</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="ueno-museum-day">
+                <span class="todo-body">
+                  <span class="todo-text">4日目の曜日チェック（上野の美術館「月曜休館」対策）</span>
+                  <span class="todo-note">月曜にあたる場合は上野の森美術館や東京駅・丸の内エリアの美術館へ切替</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="day3-timetable">
+                <span class="todo-body">
+                  <span class="todo-text">3日目：桐生駅13:50発＆遊覧船15:50最終の最新ダイヤ確認</span>
+                  <span class="todo-note">桐生昼食は11:15〜11:30入店を目安に。雨天時はわたらせ渓谷鐵道や屋内散策へ切替</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="id-card">
+                <span class="todo-body">
+                  <span class="todo-text">本人確認証の準備（快活CLUB 鍵付個室に必須）</span>
+                  <span class="todo-note">運転免許証・マイナンバーカード等。個室内の飲食持ち込み不可ルールも確認</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="packing-gear">
+                <span class="todo-body">
+                  <span class="todo-text">快活CLUB＆温泉の必携品をパッキング</span>
+                  <span class="todo-note">充電ケーブル・モバイルバッテリー、耳栓・アイマスク、薄手の羽織りもの、小さくたためるエコバッグ</span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

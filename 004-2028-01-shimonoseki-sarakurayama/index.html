@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>下関フグ・B級グルメ＆皿倉山夜景・温泉の旅｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-idea">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（計画案の配色テーマ） -->
+    <header class="hero hero--idea" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 004｜計画案・2028年1月 日帰りドライブ</span>
+        <a class="hero-back" href="../index.html#group-idea">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">下関フグ・B級グルメ＆皿倉山夜景・温泉の旅</h1>
+      <p class="hero-meta">
+        <span>📅 2028年1月目安（第2週以降の金・土・日・祝推奨／火曜不可）</span>
+        <span>🚗 自家用車（関門連絡船／悪天時は車直行）</span>
+        <span>👥 3名（日帰り）</span>
+      </p>
+      <p class="hero-note">
+        遅めの出発（10:00／悪天時10:30）で下関へ直行し、13:00から別行動で旬の天然とらふぐ（2名）と地元B級グルメ（1名）を満喫。夕方は皿倉山の新日本三大夜景（悪天時は海響館＆ジ アウトレット北九州）を楽しみ、最後にスーパー銭湯で温まって帰路につく日帰りドライブ計画案です。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#candidates">候補ガイド</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算</a>
+      <a href="#todo">ToDo</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（コンパクトサムネイル・タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini thumb-grid--3col">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-shiori.jpg"
+            data-title="下関フグ・B級グルメ＆皿倉山夜景・温泉 日帰りドライブ旅のしおり（晴天プラン）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-shiori.jpg" alt="下関フグ・B級グルメ＆皿倉山夜景・温泉 日帰りドライブ旅のしおり" loading="lazy">
+              <span class="thumb-page-badge">しおり</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">晴天プランのしおり</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-gourmet-alt.jpg"
+            data-title="下関B級グルメ6選 ＆ 悪天候時・代替プランガイド"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-gourmet-alt.jpg" alt="下関B級グルメ6選と悪天候時の車直行・屋内満喫プランのイラストガイド" loading="lazy">
+              <span class="thumb-page-badge">グルメ・雨天</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">B級グルメ6選＆悪天案</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="旅のイメージイラスト（関門連絡船・皿倉山夜景・とらふぐ＆B級グルメ・冬の露天風呂）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.jpg" alt="関門連絡船・皿倉山夜景・とらふぐ刺し・B級グルメ・冬の露天風呂の水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">イメージ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">関門・夜景・フグ・温泉</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 旅程（晴天メインプラン＆悪天候時代替プラン・折りたたみ） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅程
+          </h2>
+          <button type="button" class="section-action-btn" data-toggle-details="#itinerary details.day-card">すべて開く</button>
+        </div>
+
+        <!-- 晴天プラン -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">☀ 晴天・関門連絡船プラン</span>
+              <span class="day-date">10:00出発 → 関門連絡船＆下関ランチ → 皿倉山夜景 → 温泉</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:00</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">出発（高速道路ドライブ）</p>
+              <p class="timeline-memo">九州自動車道〜門司IC経由で北九州へ移動（所要約2時間〜2時間15分）。門司港レトロでの散策を省き、13:00フグランチ開始に合わせた余裕あるスケジュール。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:15</span>
+                <span class="timeline-tag" data-type="move">駐車</span>
+              </div>
+              <p class="timeline-title">門司港レトロ周辺</p>
+              <p class="timeline-memo">桟橋最寄りの駐車場へ入庫し、散策せず関門連絡船乗り場へ直行。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:30 - 12:35</span>
+                <span class="timeline-tag" data-type="move">連絡船・往路</span>
+              </div>
+              <p class="timeline-title">関門連絡船（門司港桟橋 → 唐戸桟橋）</p>
+              <p class="timeline-memo">門司港桟橋12:30発 → 唐戸桟橋12:35着（約5分／日中毎時10・30・50分発／片道大人400円・小人200円）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:45 - 14:30</span>
+                <span class="timeline-tag">別行動ランチ</span>
+              </div>
+              <p class="timeline-title">下関（唐戸・下関駅周辺）</p>
+              <p class="timeline-memo"><strong>フグ組（2名）：</strong>13:00予約でフグ専門店へ入店し、昼営業終了（14:30頃）まで旬の天然とらふぐコースを堪能。<br><strong>B級グルメ組（1名）：</strong>唐戸徒歩圏内またはサンデン交通バス（約10〜12分）で下関駅方面へ移動し、地元B級グルメを堪能。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:40 - 14:45</span>
+                <span class="timeline-tag" data-type="move">連絡船・復路</span>
+              </div>
+              <p class="timeline-title">関門連絡船（唐戸桟橋 → 門司港桟橋）</p>
+              <p class="timeline-memo">唐戸桟橋14:40発 → 門司港桟橋14:45着（約5分／日中毎時00・20・40分発）。下船後すぐ駐車場へ戻り出発。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:00 - 15:40</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">門司港 → 八幡東区へ移動</p>
+              <p class="timeline-memo">北九州都市高速または一般道経由で八幡東区へ移動（車で約30〜40分）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:45 - 16:50</span>
+                <span class="timeline-tag">時間調整</span>
+              </div>
+              <p class="timeline-title">山麓周辺で休憩・買い物</p>
+              <p class="timeline-memo">1月の日没（17:30頃）に合わせて17:00頃にケーブルカーへ乗るため、イオンモール八幡東（山麓駅から車約5〜10分）等で休憩・買い物。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">17:00 - 18:30</span>
+                <span class="timeline-tag">夜景</span>
+              </div>
+              <p class="timeline-title">皿倉山 夜景鑑賞</p>
+              <p class="timeline-memo">ケーブルカー＆スロープカーで山頂へ（約10分／山麓駅に無料駐車場あり）。トワイライトから「新日本三大夜景」のパノラマを鑑賞後、下山（毎週火曜定休・冬期上り最終19:20／20:00終了）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:45 - 20:30</span>
+                <span class="timeline-tag" data-type="stay">温泉</span>
+              </div>
+              <p class="timeline-title">八幡東区 スーパー銭湯</p>
+              <p class="timeline-memo">山頂で冷えた体を露天風呂・サウナで温める。必要に応じて施設内の食事処で軽食・夕食。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">20:30 - 22:15</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">八幡東区 → 帰着</p>
+              <p class="timeline-memo">八幡ICから九州自動車道経由で帰宅（所要約1時間45分〜2時間）。お疲れ様でした！</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 悪天候時・代替プラン -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">☔ 悪天候時・車直行プラン</span>
+              <span class="day-date">10:30出発 → 車で下関直行 → 海響館 → アウトレット → 温泉</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:30</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">出発（晴天時より30分遅め）</p>
+              <p class="timeline-memo">強風・高波で連絡船欠航や皿倉山の視界不良時は門司港へ寄らず車で下関へ直行。九州自動車道 → 関門トンネル（普通車160円）または関門橋経由。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:45</span>
+                <span class="timeline-tag" data-type="move">駐車</span>
+              </div>
+              <p class="timeline-title">下関・唐戸エリア駐車</p>
+              <p class="timeline-memo">唐戸市場有料駐車場またはタイムズ唐戸ターミナルへ入庫。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:00 - 14:30</span>
+                <span class="timeline-tag">別行動ランチ</span>
+              </div>
+              <p class="timeline-title">下関（フグ予約はそのまま利用可能）</p>
+              <p class="timeline-memo">フグ組（2名）は予約したフグ料理店で13:00入店ランチ。B級グルメ組（1名）は下関B級グルメへ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:45 - 16:30</span>
+                <span class="timeline-tag" data-type="stay">夜景代案①</span>
+              </div>
+              <p class="timeline-title">海響館（下関市立しものせき水族館）</p>
+              <p class="timeline-memo">唐戸市場すぐ隣の全天候型水族館（17:00閉館・最終入館16:30）。世界一クラスのフグ展示種数を誇り、食後の話題性も抜群。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">17:00 - 18:30</span>
+                <span class="timeline-tag" data-type="stay">夜景代案②</span>
+              </div>
+              <p class="timeline-title">ジ アウトレット北九州</p>
+              <p class="timeline-memo">関門海峡を渡り八幡東区へ移動（車約35分）。全天候型モールで買い物やカフェ休憩。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:45 - 20:30</span>
+                <span class="timeline-tag" data-type="stay">温泉</span>
+              </div>
+              <p class="timeline-title">最後の仕上げに温泉</p>
+              <p class="timeline-memo">八幡東区（シーサイドスパ / 河内純天然水 美人の湯）または帰路途中の筑紫野方面（天拝の郷など）で入浴・休憩。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">20:30 - 22:15</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">出発 → 帰着</p>
+              <p class="timeline-memo">九州自動車道経由で帰宅。お疲れ様でした！</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2028年1月実施に向けた重要な注意点（折りたたみ） -->
+        <details class="info-box">
+          <summary>
+            <span>⭐ 2028年1月実施に向けた重要な注意点</span>
+            <span class="budget-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <div class="info-box-body">
+            <ul>
+              <li><strong>フグ料理店のキャンセル期限（3〜4日前まで無料）：</strong>下関のフグ専門店は仕入れ・熟成の都合上、利用日の3〜4日前まで無料、前々日〜前日は50%、当日は100%のキャンセル料がかかる店舗が一般的です（例：喜多川・たまや本店は3日前まで、春帆楼は4日前まで）。寒波による高速道路通行止めなどが懸念される場合は、3〜4日前の天気予報で最終判断を行ってください（連絡船欠航のみの悪天候なら車直行プランで予約通り利用できます）。</li>
+              <li><strong>13:00入店での昼営業終了時刻の確認：</strong>多くのフグ店・B級グルメ店は14:00〜15:00頃に昼営業が終了（中休み）します。予約時に「13:00入店でコース（または御膳）希望」の旨を必ず伝えておいてください。</li>
+              <li><strong>日程選定（火曜日・三が日を避ける）：</strong>皿倉山ケーブルカーは毎週火曜日が定休日です。また1月1日〜6日頃はフグ店の年始休業や昼御膳休止期間にあたるため、<strong>1月第2週以降の金・土・日・祝</strong>を推奨します。</li>
+              <li><strong>厳冬期の防寒と冬道規制確認：</strong>1月の皿倉山山頂（標高622m）は氷点下になることもあるため、ダウン・手袋・カイロをご持参ください。また九州道（筑紫野〜八幡間）の冬用タイヤ規制情報を出発前にご確認ください。</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <!-- ④ 候補地ガイド（フグ・B級グルメ・夜景・温泉） -->
+      <section class="section" id="candidates">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            候補地ガイド
+          </h2>
+          <p class="section-sub">ランチ・夜景・温泉の候補まとめ</p>
+        </div>
+
+        <div class="review-stack">
+          <!-- A. フグ専門店候補 -->
+          <article class="review-card review-card--extra" id="cand-fugu">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🐡 フグ専門店候補（2名・13:00予約）</h3>
+              <span class="review-card-sub">キャンセル期限に注意</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>ふく処 喜多川</strong>（キャンセル3日前まで無料）
+                <a class="review-inline-link" href="http://www.fuku-kitagawa.com/" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+              <li>
+                <strong>たまや本店</strong>（キャンセル3日前まで無料）
+                <a class="review-inline-link" href="https://www.fugutamaya.jp/" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+              <li>
+                <strong>下関 春帆楼</strong>（キャンセル4日前まで無料）
+                <a class="review-inline-link" href="https://www.shunpanro.com/" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+              <li>
+                予算目安：フグ御膳2名分で計7,000〜10,000円（フルコース利用時は＋20,000〜30,000円）。1月1日〜6日頃は年始休業・昼御膳休止に注意。
+              </li>
+            </ul>
+          </article>
+
+          <!-- B. 下関B級グルメ候補 6選 -->
+          <article class="review-card review-card--good" id="cand-gourmet">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🍜 下関B級グルメ候補 6選（1名）</h3>
+              <span class="review-card-sub">予算目安 800〜1,500円</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>好楽園</strong>（中之町・唐戸桟橋から徒歩約4分）：昼営業のみ（11:00〜15:00／日月定休）。地元常連で賑わう町中華で、ボリューム満点の<strong>レバニラ定食</strong>や<strong>ちゃんぽん・焼きめし</strong>が人気。
+                <a class="review-inline-link" href="https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E6%A5%BD%E5%9C%92+%E4%B8%8B%E9%96%A2+%E4%B8%AD%E4%B9%8B%E7%94%BA" target="_blank" rel="noopener noreferrer">マップ ↗</a>
+              </li>
+              <li>
+                <strong>來楽亭</strong>（赤間町・唐戸桟橋から徒歩約8分）：野菜と魚介の旨味が溶け込んだ下関流の<strong>ちゃんぽん</strong>と焼きめしが定番の老舗食堂（月曜定休）。
+                <a class="review-inline-link" href="https://www.google.com/maps/search/?api=1&query=%E4%BE%86%E6%A5%BD%E4%BA%AD+%E4%B8%8B%E9%96%A2+%E8%B5%A4%E9%96%93%E7%94%BA" target="_blank" rel="noopener noreferrer">マップ ↗</a>
+              </li>
+              <li>
+                <strong>桃太郎</strong>（下関駅周辺・唐戸からバス約10分）：下関市民のソウルフードとして親しまれる老舗うどん店。独特の揚げ衣が名物の<strong>天ぷらうどん</strong>と<strong>ミルクセーキ</strong>の組み合わせが定番。
+                <a class="review-inline-link" href="https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%A4%AA%E9%83%8E+%E3%81%86%E3%81%A9%E3%82%93+%E4%B8%8B%E9%96%A2" target="_blank" rel="noopener noreferrer">マップ ↗</a>
+              </li>
+              <li>
+                <strong>焼肉 やすもり グリーンモール本店</strong>（下関駅東口 リトル釜山・唐戸からバス約12分）：1950年創業の老舗韓国焼肉店。下関名物の甘辛いホルモン鍋<strong>「とんちゃん鍋」のランチ定食</strong>を1人でも気軽に味わえる。
+                <a class="review-inline-link" href="https://www.y-yasumori.com/" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+              <li>
+                <strong>かめや</strong>（下関駅前 シーモール内・唐戸からバス約10分）：半世紀以上愛される地元軽食。ふわっと柔らかいたこ焼きと焼きそばのセット<strong>「たこそば」</strong>が名物。
+                <a class="review-inline-link" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%82%81%E3%82%84+%E3%82%B7%E3%83%BC%E3%83%A2%E3%83%BC%E3%83%AB+%E4%B8%8B%E9%96%A2" target="_blank" rel="noopener noreferrer">マップ ↗</a>
+              </li>
+              <li>
+                <strong>おかもと鮮魚店</strong>（竹崎町・下関駅東口徒歩3分／唐戸からバス約12分）：鮮魚店直営の食堂。厚切り魚介が山盛りの高コスパ（1,000円台〜）<strong>海鮮丼</strong>が人気（日曜定休）。
+                <a class="review-inline-link" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%8B%E3%82%82%E3%81%A8%E9%AE%AE%E9%AD%9A%E5%BA%97+%E4%B8%8B%E9%96%A2" target="_blank" rel="noopener noreferrer">マップ ↗</a>
+              </li>
+            </ul>
+          </article>
+
+          <!-- C. 皿倉山ケーブルカー＆スーパー銭湯候補 -->
+          <article class="review-card review-card--extra" id="cand-onsen">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🌃 皿倉山 ＆ スーパー銭湯候補</h3>
+              <span class="review-card-sub">八幡東区・帰路候補</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>皿倉山ケーブルカー・スロープカー</strong>（八幡東区尾倉）：山麓駅〜山上駅まで約10分（往復通し券：大人1,230円・小人620円）。山麓駅に無料駐車場あり。毎週火曜定休（祝日の場合は翌日休）、1月は20:00終了（上り最終19:20）。
+                <a class="review-inline-link" href="https://www.sarakurayama-cablecar.co.jp/" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+              <li>
+                <strong>シーサイドスパ</strong>（八幡東区東田）：皿倉山麓・ジ アウトレット北九州から車で約10分。露天風呂・サウナ・休憩処が充実した大型温浴施設（翌0:00まで営業）。
+                <a class="review-inline-link" href="https://www.souyu.co.jp/shisetsu/seaside" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+              <li>
+                <strong>河内純天然水 美人の湯</strong>（八幡東区河内）：皿倉山の南側・河内貯水池近くの天然水使用の温浴施設（火曜定休・23:00まで営業）。
+                <a class="review-inline-link" href="https://kawachi-bijinnoyu.jp/" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+              <li>
+                <strong>【悪天時帰路候補】筑紫野 天拝の郷</strong>（筑紫野市天拝坂）：筑紫野IC近く（23:00まで営業）。悪天時に帰路の途中で入浴し、湯上がりの運転時間を短縮したい場合に便利。
+                <a class="review-inline-link" href="https://tenpainosato.com/" target="_blank" rel="noopener noreferrer">公式 ↗</a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑤ 分類分けされたリンクのタイル -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">分類ごとに確認できます</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="food">フグ・B級グルメ</button>
+          <button type="button" class="pill-btn" data-filter="spot">夜景・観光・雨天</button>
+          <button type="button" class="pill-btn" data-filter="onsen">温泉・銭湯</button>
+          <button type="button" class="pill-btn" data-filter="drive">船・交通・天気</button>
+        </div>
+
+        <!-- フグ・B級グルメ -->
+        <div class="link-category" data-filter-target="links" data-filter-value="food">
+          <h3 class="link-category-title">🐡 フグ専門店・下関B級グルメ</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="http://www.fuku-kitagawa.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐡</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ふく処 喜多川</p>
+                <p class="link-tile-note">老舗ふぐ料理店（キャンセル3日前まで）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.fugutamaya.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐡</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">たまや本店</p>
+                <p class="link-tile-note">下関ふぐ懐石（キャンセル3日前まで）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.shunpanro.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐡</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">下関 春帆楼</p>
+                <p class="link-tile-note">ふぐ公許第一号（キャンセル4日前まで）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E6%A5%BD%E5%9C%92+%E4%B8%8B%E9%96%A2+%E4%B8%AD%E4%B9%8B%E7%94%BA" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍜</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">好楽園（唐戸）</p>
+                <p class="link-tile-note">レバニラ・ちゃんぽん（昼のみ／日月休）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E4%BE%86%E6%A5%BD%E4%BA%AD+%E4%B8%8B%E9%96%A2+%E8%B5%A4%E9%96%93%E7%94%BA" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍜</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">來楽亭（唐戸）</p>
+                <p class="link-tile-note">下関流ちゃんぽん＆焼きめし（月曜休）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%A4%AA%E9%83%8E+%E3%81%86%E3%81%A9%E3%82%93+%E4%B8%8B%E9%96%A2" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥢</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">桃太郎（下関駅）</p>
+                <p class="link-tile-note">天ぷらうどん＆ミルクセーキ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.y-yasumori.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍲</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">焼肉 やすもり 本店</p>
+                <p class="link-tile-note">とんちゃん鍋ランチ（リトル釜山）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%82%81%E3%82%84+%E3%82%B7%E3%83%BC%E3%83%A2%E3%83%BC%E3%83%AB+%E4%B8%8B%E9%96%A2" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐙</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">かめや（シーモール）</p>
+                <p class="link-tile-note">たこ焼き＆焼きそば「たこそば」</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%81%8B%E3%82%82%E3%81%A8%E9%AE%AE%E9%AD%9A%E5%BA%97+%E4%B8%8B%E9%96%A2" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐟</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">おかもと鮮魚店</p>
+                <p class="link-tile-note">厚切り海鮮丼（竹崎町／日曜休）</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 夜景・観光・雨天代案 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="spot">
+          <h3 class="link-category-title">🌃 皿倉山夜景・休憩・悪天候スポット</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.sarakurayama-cablecar.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚠</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">皿倉山ケーブルカー</p>
+                <p class="link-tile-note">運行・料金・火曜定休チェック</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://yahatahigashi-aeonmall.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🛍️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">イオンモール八幡東</p>
+                <p class="link-tile-note">山麓から車5〜10分・日没前の時間調整</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.kaikyokan.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐠</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【雨天①】海響館</p>
+                <p class="link-tile-note">世界一クラスのフグ展示（最終入館16:30）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://the-outlets-kitakyushu.aeonmall.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">☕</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【雨天②】ジ アウトレット北九州</p>
+                <p class="link-tile-note">全天候型モールで買い物＆カフェ休憩</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 温泉・スーパー銭湯 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="onsen">
+          <h3 class="link-category-title">♨️ スーパー銭湯・温泉候補</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.souyu.co.jp/shisetsu/seaside" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">♨️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">シーサイドスパ（八幡東区）</p>
+                <p class="link-tile-note">山麓から車約10分・翌0:00まで営業</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://kawachi-bijinnoyu.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌿</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">河内純天然水 美人の湯</p>
+                <p class="link-tile-note">八幡東区河内（火曜休・23:00まで）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://tenpainosato.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌙</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【帰路候補】筑紫野 天拝の郷</p>
+                <p class="link-tile-note">筑紫野IC近く・23:00まで営業</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 船・交通・天気 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="drive">
+          <h3 class="link-category-title">⛴️ 連絡船・バス・道路・天気</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.kanmon-kisen.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛴️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">関門汽船（関門連絡船）</p>
+                <p class="link-tile-note">時刻表・運航状況（門司港⇔唐戸 約5分）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.sandenkotsu.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚌</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">サンデン交通バス</p>
+                <p class="link-tile-note">唐戸 ⇔ 下関駅周辺（約10〜12分）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://ihighway.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🛣️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">NEXCO西日本 iHighway</p>
+                <p class="link-tile-note">九州道（筑紫野〜八幡）冬用タイヤ規制確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=400000" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌤️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">福岡県の天気予報（気象庁）</p>
+                <p class="link-tile-note">3〜4日前の最終判断・北九州の風雪チェック</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑥ シンプル予算（タップして詳細） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            シンプル予算
+          </h2>
+          <p class="section-sub">項目をタップで内訳表示</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">概算総合計（3名分）</span>
+          <span class="budget-summary-total">¥29,000〜¥40,500</span>
+          <span class="budget-summary-meta">1名あたり目安 ¥9,670〜¥13,500（フグフルコース利用時は＋¥20,000〜¥30,000／天候ルートにより変動）</span>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚗 高速道路・燃料費</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥10,000〜¥12,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 30%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">高速道路ETC料金＋ガソリン代</span>
+                    <span class="budget-detail-note">九州自動車道（往路：門司IC／復路：八幡IC）往復約260〜280km</span>
+                  </div>
+                  <span class="budget-detail-price">¥10,000〜¥12,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🍽 昼食代（フグ・B級グルメ）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥8,000〜¥11,500</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 28%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">フグ御膳（2名分）</span>
+                    <span class="budget-detail-note">下関フグ専門店ランチ（※フルコース利用時は＋20,000〜30,000円）</span>
+                  </div>
+                  <span class="budget-detail-price">¥7,000〜¥10,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">下関B級グルメ（1名分）</span>
+                    <span class="budget-detail-note">唐戸・下関駅周辺の地元グルメ候補より</span>
+                  </div>
+                  <span class="budget-detail-price">¥1,000〜¥1,500</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🌃 観光施設・休憩代</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥4,500〜¥7,500</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 17%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">【晴天時】皿倉山ケーブルカー往復＋休憩</span>
+                    <span class="budget-detail-note">往復通し券3名分（3,080円目安）＋山麓カフェ・買い物代</span>
+                  </div>
+                  <span class="budget-detail-price">¥4,500〜¥6,500</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">【悪天時】海響館入館料＋アウトレット休憩</span>
+                    <span class="budget-detail-note">海響館3名分（大人2,090円×2＋小中学生940円＝5,120円）＋カフェ代</span>
+                  </div>
+                  <span class="budget-detail-price">¥6,000〜¥7,500</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">♨️ スーパー銭湯・夜食代</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥4,000〜¥6,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 15%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">入館料（3名分）</span>
+                    <span class="budget-detail-note">シーサイドスパ / 美人の湯 / 天拝の郷 など</span>
+                  </div>
+                  <span class="budget-detail-price">¥2,500〜¥3,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">館内での軽食・ドリンク代</span>
+                    <span class="budget-detail-note">湯上がりの軽食・夕食目安</span>
+                  </div>
+                  <span class="budget-detail-price">¥1,500〜¥3,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">⛴️ 駐車場・連絡船・バス</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥2,500〜¥3,500</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 10%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">駐車場＋関門連絡船往復＋市内バス</span>
+                    <span class="budget-detail-note">駐車約3時間＋連絡船往復3名分＋バス往復（※悪天時は関門トンネル往復320円＋駐車場代）</span>
+                  </div>
+                  <span class="budget-detail-price">¥2,500〜¥3,500</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ⑦ 手配 ToDo チェックリスト（コンパクト・誰でもタップ切替可） -->
+      <section class="section" id="todo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            手配 ToDo
+          </h2>
+          <p class="section-sub" data-todo-count="004-shimonoseki">済 0 / 4</p>
+        </div>
+
+        <div class="todo-card">
+          <ul class="todo-grid todo-grid--stack" data-todo-list="004-shimonoseki">
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="pick-date">
+                <span class="todo-body">
+                  <span class="todo-text">実施日の決定（2028年1月第2週以降）</span>
+                  <span class="todo-note">金・土・日・祝推奨／火曜定休＆三が日〜6日頃は避ける</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="fugu-reserve">
+                <span class="todo-body">
+                  <span class="todo-text">フグ専門店の選定＆13:00予約（2名）</span>
+                  <span class="todo-note">喜多川・たまや本店・春帆楼など／昼営業終了時刻とキャンセル期限を確認</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="weather-check">
+                <span class="todo-body">
+                  <span class="todo-text">3〜4日前の天気・冬道規制チェック</span>
+                  <span class="todo-note">寒波・高速通行止めの有無を確認し、晴天／車直行プランを最終判断</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="winter-gear">
+                <span class="todo-body">
+                  <span class="todo-text">厳冬期防寒具＆温泉タオルの準備</span>
+                  <span class="todo-note">皿倉山山頂（標高622m・氷点下想定）用のダウン・手袋・カイロ</span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

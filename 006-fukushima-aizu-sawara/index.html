@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>福島・会津＆栃木・佐原 3泊4日ドライブ旅｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-idea">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（計画案の配色テーマ） -->
+    <header class="hero hero--idea" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 006｜計画案・午後有給＋3連休（3泊4日 夫婦ドライブ）</span>
+        <a class="hero-back" href="../index.html#group-idea">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">福島・会津＆栃木・佐原 旅のしおり</h1>
+      <p class="hero-meta">
+        <span>📅 午後有給＋3連休（3泊4日／最適期：4月下旬〜11月上旬）</span>
+        <span>✈️ 福岡空港 ⇄ 成田空港（Jetstar利用）＋ レンタカー（約715km）</span>
+        <span>👥 2名（夫婦ドライブ）</span>
+      </p>
+      <p class="hero-note">
+        初日は午後有給で成田へ飛び、夜のうちに宇都宮まで北上して深夜餃子で乾杯。2日目・3日目は猪苗代湖・諸橋近代美術館・喜多方・会津若松・大内宿を満喫し、3日目夜に水郷・佐原まで南下して宿泊。最終日は成田市街を避けて佐原の朝散歩を楽しみ、昼頃に空港へ返却する効率重視の周遊ルートです。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#route-summary">走行距離</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#candidates">観光・飲食・宿</a>
+      <a href="#notes">注意点</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算</a>
+      <a href="#todo">ToDo</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（後から追加するためのスペースを準備） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">イラスト追加予定スペース（3枠）</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini thumb-grid--3col">
+          <!-- 枠1：assets/illust-day1-2.jpg を追加後、button + img に差し替え -->
+          <div class="thumb-card thumb-card--placeholder" aria-label="1〜2日目しおりイラスト（準備中）">
+            <div class="thumb-media thumb-media--mini">
+              <div class="thumb-placeholder">
+                <span class="thumb-placeholder-icon" aria-hidden="true">🖼️</span>
+                <span class="thumb-placeholder-label">イラスト準備中<br>（1〜2日目しおり）</span>
+              </div>
+              <span class="thumb-page-badge">1〜2日目</span>
+            </div>
+            <div class="thumb-caption">宇都宮餃子・猪苗代・裏磐梯</div>
+          </div>
+
+          <!-- 枠2：assets/illust-day3-4.jpg を追加後、button + img に差し替え -->
+          <div class="thumb-card thumb-card--placeholder" aria-label="3〜4日目しおりイラスト（準備中）">
+            <div class="thumb-media thumb-media--mini">
+              <div class="thumb-placeholder">
+                <span class="thumb-placeholder-icon" aria-hidden="true">🗺️</span>
+                <span class="thumb-placeholder-label">イラスト準備中<br>（3〜4日目しおり）</span>
+              </div>
+              <span class="thumb-page-badge">3〜4日目</span>
+            </div>
+            <div class="thumb-caption">喜多方・会津・大内宿・佐原</div>
+          </div>
+
+          <!-- 枠3：assets/portal-cover.jpg を追加後、button + img に差し替え -->
+          <div class="thumb-card thumb-card--placeholder" aria-label="旅のイメージイラスト（準備中）">
+            <div class="thumb-media thumb-media--mini">
+              <div class="thumb-placeholder">
+                <span class="thumb-placeholder-icon" aria-hidden="true">🎨</span>
+                <span class="thumb-placeholder-label">イラスト準備中<br>（ポータルカバー兼用）</span>
+              </div>
+              <span class="thumb-page-badge">イメージ</span>
+            </div>
+            <div class="thumb-caption">磐梯山・鶴ヶ城・佐原・餃子</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ③ 全体ルート＆区間別走行距離 -->
+      <section class="section" id="route-summary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            全体ルート ＆ 区間別走行距離
+          </h2>
+          <p class="section-sub">総走行 約715km ／ 総運転 約10時間11分</p>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item" open>
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚗 レンタカー 4日間 走行距離サマリー</span>
+                <span class="budget-right">
+                  <span class="budget-amount">約 715 km</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">1日目（午後有給）</span>
+                    <span class="budget-detail-note">出発 ➔ 福岡空港 ➔（空路）➔ 成田空港 ➔ 宇都宮駅周辺（泊）</span>
+                  </div>
+                  <span class="budget-detail-price">約 149 km<br><small>約 1時間55分</small></span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">2日目（3連休1日目）</span>
+                    <span class="budget-detail-note">宇都宮 ➔ 猪苗代湖 ➔ 諸橋近代美術館 ➔ 五色沼 ➔ 東山温泉（泊）</span>
+                  </div>
+                  <span class="budget-detail-price">約 222 km<br><small>約 3時間10分</small></span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">3日目（3連休2日目）</span>
+                    <span class="budget-detail-note">東山温泉 ➔ 喜多方 ➔ 鶴ヶ城 ➔ 大内宿 ➔ 香取市佐原（泊）</span>
+                  </div>
+                  <span class="budget-detail-price">約 315 km<br><small>約 4時間40分</small></span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">4日目（3連休3日目）</span>
+                    <span class="budget-detail-note">佐原散策 ➔ 成田空港周辺（昼頃返却）➔（空路）➔ 福岡空港 ➔ 帰宅</span>
+                  </div>
+                  <span class="budget-detail-price">約 29 km<br><small>約 26分</small></span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ④ 日別詳細スケジュール（デフォルト折りたたみ・タップで展開） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            日別詳細スケジュール（3泊4日）
+          </h2>
+          <button type="button" class="section-action-btn" data-toggle-details="#itinerary details.day-card">すべて開く</button>
+        </div>
+
+        <!-- 1日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">1日目（午後有給）</span>
+              <span class="day-date">夜のうちに北上 ＆ 深夜の宇都宮餃子（1泊目）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:00頃</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">出発 → 福岡空港へ移動</p>
+              <p class="timeline-memo">車（九州道経由）またはJR・西鉄＋地下鉄で福岡空港へ移動。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:10 ➔ 18:00</span>
+                <span class="timeline-tag" data-type="move">フライト</span>
+              </div>
+              <p class="timeline-title">福岡空港 → 成田空港（Jetstar便）</p>
+              <p class="timeline-memo">Jetstar便にて移動（※レンタカー営業時間に間に合う16時台便を推奨）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">19:00 ➔ 21:00</span>
+                <span class="timeline-tag" data-type="move">ドライブ</span>
+              </div>
+              <p class="timeline-title">成田空港 → 宇都宮市（約149km）</p>
+              <p class="timeline-memo">空港周辺でレンタカー受取後、圏央道・常磐道・北関東道経由で北上。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">21:00頃</span>
+                <span class="timeline-tag" data-type="stay">宿泊・1泊目</span>
+              </div>
+              <p class="timeline-title">宇都宮駅周辺ホテル チェックイン＆駐車</p>
+              <p class="timeline-memo">荷物を置いて、徒歩で駅周辺の深夜営業餃子店へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">21:30 - 23:30</span>
+                <span class="timeline-tag">食事</span>
+              </div>
+              <p class="timeline-title">深夜の宇都宮餃子で乾杯</p>
+              <p class="timeline-memo">24:00〜翌1:00まで営業の駅近店で焼餃子・水餃子＆乾杯（芭莉龍・典満餃子・大谷餃子店など）。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">2日目（3連休1日目）</span>
+              <span class="day-date">猪苗代湖・諸橋近代美術館・裏磐梯 ➔ 東山温泉（2泊目）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">07:30 ➔ 09:30</span>
+                <span class="timeline-tag" data-type="move">ドライブ</span>
+              </div>
+              <p class="timeline-title">宇都宮 → 猪苗代湖（約164km・約2時間）</p>
+              <p class="timeline-memo">朝イチで出発。東北道・磐越道経由で福島県へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:45 - 10:30</span>
+                <span class="timeline-tag">観光</span>
+              </div>
+              <p class="timeline-title">猪苗代湖（長浜周辺）</p>
+              <p class="timeline-memo">朝の澄んだ空気の中、磐梯山を背にした湖畔を散策・写真撮影。晴天時は「逆さ磐梯」も。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:00 - 13:00</span>
+                <span class="timeline-tag">アート・昼食</span>
+              </div>
+              <p class="timeline-title">諸橋近代美術館</p>
+              <p class="timeline-memo">猪苗代湖から約21km（約24分）。アジア最大級のダリコレクションと広大な庭園を鑑賞。館内カフェ等で昼食。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:15 - 14:30</span>
+                <span class="timeline-tag">自然散策</span>
+              </div>
+              <p class="timeline-title">五色沼湖沼群（毘沙門沼）</p>
+              <p class="timeline-memo">美術館から車約5分。毘沙門沼を中心にエメラルドグリーンの神秘的な沼を散策。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:30頃</span>
+                <span class="timeline-tag" data-type="stay">宿泊・2泊目</span>
+              </div>
+              <p class="timeline-title">会津東山温泉（泊）</p>
+              <p class="timeline-memo">五色沼から約38km（約46分）。早めにチェックインし温泉と会津郷土料理（こづゆ・馬刺し・地酒等）を堪能。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 3日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">3日目（3連休2日目）</span>
+              <span class="day-date">喜多方朝ラー・会津観光 ➔ 夜走りで佐原へ（3泊目）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:30 ➔ 09:00</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">東山温泉 → 喜多方市（約25km・約30分）</p>
+              <p class="timeline-memo">朝風呂後にチェックアウトし、喜多方市内へ北上。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:00 - 11:00</span>
+                <span class="timeline-tag">朝ラー・散策</span>
+              </div>
+              <p class="timeline-title">喜多方（朝ラー＆蔵の街並み）</p>
+              <p class="timeline-memo">坂内食堂・まこと食堂等の老舗店で本場の「朝ラー」を味わい、レトロなレンガ蔵・漆器店を散策。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:30 - 13:30</span>
+                <span class="timeline-tag">観光・昼食</span>
+              </div>
+              <p class="timeline-title">鶴ヶ城・城下町（七日町通り）</p>
+              <p class="timeline-memo">喜多方から約18km（約25分）。国内唯一の赤瓦天守閣を見学＆七日町通り等で昼食（ソースカツ丼・輪箱飯等）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:15 - 15:45</span>
+                <span class="timeline-tag">観光・体験</span>
+              </div>
+              <p class="timeline-title">大内宿</p>
+              <p class="timeline-memo">鶴ヶ城から約29km（約39分）。江戸時代の面影を残す茅葺き屋根の宿場町散策＆長ねぎ1本で食べる「ねぎそば」体験。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:00 - 18:00</span>
+                <span class="timeline-tag">滞在・夕食</span>
+              </div>
+              <p class="timeline-title">会津若松市内（滞在）</p>
+              <p class="timeline-memo">夕食・立ち寄り湯・お土産購入など、18:00頃まで会津エリアを満喫。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:00 ➔ 21:45</span>
+                <span class="timeline-tag" data-type="move">夜間ドライブ</span>
+              </div>
+              <p class="timeline-title">会津 → 香取市佐原（約273km・約3時間45分）</p>
+              <p class="timeline-memo">東北道・圏央道・東関東道経由で一気に南下。那須高原SAや友部SA・守谷SAなどで必ず1〜2回休憩・運転交代。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">22:00頃</span>
+                <span class="timeline-tag" data-type="stay">宿泊・3泊目</span>
+              </div>
+              <p class="timeline-title">香取市佐原のホテル（泊）</p>
+              <p class="timeline-memo">成田市外の水郷の町・佐原に宿泊（24時間フロント対応など深夜チェックイン対応ホテルを選択）。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 4日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">4日目（3連休3日目）</span>
+              <span class="day-date">小江戸佐原の朝散歩 ➔ 昼にレンタカー返却 ➔ 帰福</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:00 - 11:15</span>
+                <span class="timeline-tag">観光・散策</span>
+              </div>
+              <p class="timeline-title">小江戸佐原の街並み</p>
+              <p class="timeline-memo">小野川沿いの歴史的商家群（伊能忠敬旧宅や老舗醤油店など）を散策。10:00始発の「小江戸さわら舟めぐり」も可。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:15 ➔ 11:45</span>
+                <span class="timeline-tag" data-type="move">ドライブ</span>
+              </div>
+              <p class="timeline-title">佐原 → 成田空港周辺（約29km・約26分）</p>
+              <p class="timeline-memo">東関東道経由で空港へ移動。給油後にレンタカー店舗へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:00 - 12:30</span>
+                <span class="timeline-tag" data-type="move">返却</span>
+              </div>
+              <p class="timeline-title">レンタカー返却 → 空港ターミナルへ</p>
+              <p class="timeline-memo">成田空港周辺店舗へ返却 ➔ 無料送迎バスで空港ターミナルへ移動（返却〜送迎に30〜45分目安）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:00 - 15:00台</span>
+                <span class="timeline-tag" data-type="move">フライト</span>
+              </div>
+              <p class="timeline-title">成田空港 → 福岡空港 ➔ 帰宅</p>
+              <p class="timeline-memo">空港内で軽食・お土産購入後、Jetstar便で福岡へ ➔ 帰宅。</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- ⑤ 主な観光地＆飲食店・宿泊候補リスト -->
+      <section class="section" id="candidates">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            主な観光地 ＆ 飲食店・宿泊候補リスト
+          </h2>
+          <p class="section-sub">エリア別の特徴・選ぶポイント</p>
+        </div>
+
+        <div class="review-stack">
+          <article class="review-card review-card--good">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🥟 宇都宮（1日目夜）</h3>
+              <span class="review-card-sub">駅近・深夜営業の餃子店</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>餃子といえば芭莉龍 宇都宮本店：</strong>駅ビルパセオ1F・24:00まで営業。粗挽き肉の焼餃子・水餃子が名物。
+              </li>
+              <li>
+                <strong>典満餃子：</strong>宇都宮駅西口通り沿い・24:00まで営業。駅近でハシゴにも便利。
+              </li>
+              <li>
+                <strong>大谷餃子店 宇都宮駅東口店：</strong>日〜木は翌1:00、金・土は翌2:00まで営業。遅い時間の到着でも安心。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🏔️ 猪苗代・裏磐梯（2日目）</h3>
+              <span class="review-card-sub">湖畔・アート・神秘の沼</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>猪苗代湖（長浜・志田浜）：</strong>日本で4番目に広い湖。晴天時は湖面に映る「逆さ磐梯」が見られる。
+              </li>
+              <li>
+                <strong>諸橋近代美術館：</strong>アジア最大級のダリコレクションと広大な庭園。最終入館は閉館30分前（※冬季休館に注意）。
+              </li>
+              <li>
+                <strong>五色沼湖沼群（毘沙門沼）：</strong>火山性物質によりエメラルドグリーンなど多彩な水色を見せる神秘の沼。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--good">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🏯 喜多方・会津（2〜3日目）</h3>
+              <span class="review-card-sub">温泉・朝ラー・城下町・宿場町</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>東山温泉／芦ノ牧温泉：</strong>会津若松の奥座敷。こづゆ・馬刺し・地酒など会津郷土料理の宿が充実。
+              </li>
+              <li>
+                <strong>喜多方朝ラー（坂内食堂・まこと食堂等）：</strong>7:00頃から営業する老舗多数。平打ち熟成多加水麺とあっさり醤油スープ。
+              </li>
+              <li>
+                <strong>鶴ヶ城・七日町通り：</strong>国内唯一の赤瓦天守閣。昼食はソースカツ丼（白孔雀食堂・とん亭等）や輪箱飯。
+              </li>
+              <li>
+                <strong>大内宿：</strong>江戸時代の宿場町の面影を残す茅葺き集落。長ねぎ1本で食べる「ねぎそば」が名物。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🛶 香取市佐原（3〜4日目）</h3>
+              <span class="review-card-sub">深夜着対応ホテル＆小江戸散策</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>ホテルルートイン香取佐原駅前：</strong>24時間フロント対応・大浴場・無料駐車場完備で22時頃の到着に最適。
+              </li>
+              <li>
+                <strong>佐原商家町ホテル NIPPONIA：</strong>歴史的建築を改修した分散型ホテル（※到着時間に応じたチェックイン期限要確認）。
+              </li>
+              <li>
+                <strong>小江戸佐原の街並み・舟めぐり：</strong>小野川沿いの重要伝統的建造物群保存地区。伊能忠敬旧宅や老舗醤油店が並ぶ。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑥ ドライブ＆スケジュール遂行上の重要注意点 -->
+      <section class="section" id="notes">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            ドライブ ＆ スケジュール遂行上の重要注意点
+          </h2>
+          <p class="section-sub">季節・営業時間・夜間運転・返却時刻</p>
+        </div>
+
+        <div class="review-stack">
+          <article class="review-card review-card--improve">
+            <div class="review-card-head">
+              <h3 class="review-card-title">⚠️ 計画・運転時の4大チェックポイント</h3>
+              <span class="review-card-sub">安全・時間厳守のために</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>諸橋近代美術館の開館時期：</strong>例年11月中旬〜4月中旬頃は冬季休館となります。また、11月下旬〜4月上旬は猪苗代・裏磐梯・大内宿エリアで積雪・凍結が発生するため、<strong>4月下旬〜11月上旬の実施が最適</strong>です。
+              </li>
+              <li>
+                <strong>初日の成田空港レンタカー受取時間：</strong>空港周辺店舗の多くは20:00頃に営業終了します。福岡空港16:10頃発（18:00頃成田着）の便を確保し、遅延に備えて店舗へ到着予定時刻を事前共有しておくと安心です。
+              </li>
+              <li>
+                <strong>3日目夜のロングドライブ対策：</strong>会津から佐原まで約273km（約3時間45分）の夜間走行になります。東北道・圏央道は街灯が少ない区間もあるため、那須高原SAや友部SA・守谷SAなどで<strong>必ず1〜2回休憩・運転交代</strong>を行ってください。
+              </li>
+              <li>
+                <strong>最終日の返却＆給油時間：</strong>成田空港周辺は返却手続き＋ターミナルへの送迎バス移動で30〜45分程度かかります。フライト出発時刻の<strong>遅くとも2時間前には店舗へ到着</strong>するよう逆算してください。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑦ リンク集 -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">公式情報・地図検索</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="stay">交通・宿泊</button>
+          <button type="button" class="pill-btn" data-filter="spot">観光・美術館・温泉</button>
+          <button type="button" class="pill-btn" data-filter="food">ご当地グルメ</button>
+        </div>
+
+        <!-- 交通・宿泊 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="stay">
+          <h3 class="link-category-title">✈️ 航空・宿泊候補</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.jetstar.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">✈️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ジェットスター（Jetstar）</p>
+                <p class="link-tile-note">福岡 ⇄ 成田 16時台便・手荷物確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.route-inn.co.jp/hotel_list/chiba/index_hotel_id_647/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ホテルルートイン香取佐原駅前</p>
+                <p class="link-tile-note">24時間フロント・大浴場・無料駐車場</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.sawara-hotel.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏮</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">佐原商家町ホテル NIPPONIA</p>
+                <p class="link-tile-note">歴史的建築改修・分散型ホテル</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 観光・美術館・温泉 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="spot">
+          <h3 class="link-category-title">🏔️ 観光・美術館・温泉</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://dali.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">諸橋近代美術館</p>
+                <p class="link-tile-note">ダリコレクション・開館時期要確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.urabandai-inf.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌿</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">裏磐梯観光協会（五色沼）</p>
+                <p class="link-tile-note">毘沙門沼散策コース・自然情報</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.aizu-higashiyama.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">♨️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">会津東山温泉観光協会</p>
+                <p class="link-tile-note">2日目宿泊候補・会津郷土料理</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.tsurugajo.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏯</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">鶴ヶ城（会津若松城）</p>
+                <p class="link-tile-note">赤瓦天守閣・七日町通り周辺</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://ouchi-juku.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏡</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">大内宿観光協会</p>
+                <p class="link-tile-note">茅葺き集落・ねぎそば情報</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.suigo-sawara.ne.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🛶</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">水郷佐原観光協会</p>
+                <p class="link-tile-note">小江戸佐原の街並み・舟めぐり</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- ご当地グルメ -->
+        <div class="link-category" data-filter-target="links" data-filter-value="food">
+          <h3 class="link-category-title">🥟 餃子・朝ラー・ご当地グルメ</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E9%A4%83%E5%AD%90%E3%81%A8%E3%81%84%E3%81%88%E3%81%B0%E8%8A%AD%E8%8E%89%E9%BE%8D+%E5%AE%87%E9%83%BD%E5%AE%AE%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥟</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">餃子といえば芭莉龍 宇都宮本店</p>
+                <p class="link-tile-note">駅ビルパセオ1F・24:00まで営業</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%85%B8%E6%BA%80%E9%A4%83%E5%AD%90+%E5%AE%87%E9%83%BD%E5%AE%AE" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥟</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">典満餃子（宇都宮駅西口）</p>
+                <p class="link-tile-note">24:00まで営業・ハシゴにも便利</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%B0%B7%E9%A4%83%E5%AD%90%E5%BA%97+%E5%AE%87%E9%83%BD%E5%AE%AE%E9%A7%85%E6%9D%B1%E5%8F%A3%E5%BA%97" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥟</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">大谷餃子店 宇都宮駅東口店</p>
+                <p class="link-tile-note">日〜木翌1:00／金・土翌2:00まで</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%96%9C%E5%A4%9A%E6%96%B9+%E6%9C%9D%E3%83%A9%E3%83%BC+%E5%9D%82%E5%86%85%E9%A3%9F%E5%A0%82" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍜</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">喜多方朝ラー（坂内食堂 ほか）</p>
+                <p class="link-tile-note">7:00頃から営業する老舗マップ</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑧ シンプル予算（夫婦2人分・3泊4日合計） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            夫婦2人分の概算予算目安（3泊4日合計）
+          </h2>
+          <p class="section-sub">項目をタップで内訳表示</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">夫婦2人 旅費総額目安（お土産代除く）</span>
+          <span class="budget-summary-total">¥174,000〜¥258,000</span>
+          <span class="budget-summary-meta">航空券の予約時期や宿泊グレード（ルートイン／NIPPONIA等）により変動します</span>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">✈️ 航空券（往復・2名分）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥45,000〜¥75,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 28%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">Jetstar 福岡 ⇄ 成田（2名分）</span>
+                    <span class="budget-detail-note">受託手荷物・座席指定込み想定</span>
+                  </div>
+                  <span class="budget-detail-price">¥45,000〜¥75,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚗 レンタカー・燃料</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥28,000〜¥38,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 15%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">コンパクトカー4日間＋免責補償＋ガソリン</span>
+                    <span class="budget-detail-note">ガソリン約45〜50L（約715km走行分）</span>
+                  </div>
+                  <span class="budget-detail-price">¥28,000〜¥38,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🛣️ 高速道路料金（ETC）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥16,000〜¥20,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 8%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">成田〜宇都宮〜猪苗代〜会津〜佐原〜成田</span>
+                    <span class="budget-detail-note">休日割引適用区間含む</span>
+                  </div>
+                  <span class="budget-detail-price">¥16,000〜¥20,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🏨 宿泊費（3泊・2名分）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥55,000〜¥80,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 31%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">1泊目：宇都宮（素泊）／2泊目：会津温泉（2食付）／3泊目：佐原（朝食付）</span>
+                    <span class="budget-detail-note">3泊・2名合計の目安</span>
+                  </div>
+                  <span class="budget-detail-price">¥55,000〜¥80,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🍽 飲食・観光・雑費</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥30,000〜¥45,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 18%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">食事・入館料・体験・空港アクセス費</span>
+                    <span class="budget-detail-note">宇都宮餃子・朝ラー・昼食・美術館入館料・舟めぐり・福岡空港交通費</span>
+                  </div>
+                  <span class="budget-detail-price">¥30,000〜¥45,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ⑨ 事前確認・持ち物 ToDo チェックリスト -->
+      <section class="section" id="todo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            事前確認・持ち物 ToDo
+          </h2>
+          <p class="section-sub" data-todo-count="006-fukushima-aizu-sawara">済 0 / 5</p>
+        </div>
+
+        <div class="todo-card">
+          <ul class="todo-grid todo-grid--stack" data-todo-list="006-fukushima-aizu-sawara">
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="season-morohashi">
+                <span class="todo-body">
+                  <span class="todo-text">日程決定（4月下旬〜11月上旬）＆ 諸橋近代美術館の開館確認</span>
+                  <span class="todo-note">11月中旬〜4月中旬の冬季休館・積雪期を避けて設定</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="jetstar-16h">
+                <span class="todo-body">
+                  <span class="todo-text">Jetstar 往復航空券の手配（往路は16時台便を推奨）</span>
+                  <span class="todo-note">成田空港周辺レンタカー店舗の営業時間（20:00頃終了）に間に合わせる</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="rentacar-etc">
+                <span class="todo-body">
+                  <span class="todo-text">成田空港周辺レンタカー予約（ETC車載器・免責補償込み）</span>
+                  <span class="todo-note">遅延に備えて店舗へ到着予定時刻を事前共有。返却は復路便の遅くとも2時間前</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="hotels-3nights">
+                <span class="todo-body">
+                  <span class="todo-text">3泊分の宿予約（宇都宮・会津東山温泉・香取市佐原）</span>
+                  <span class="todo-note">3泊目の佐原は22:00着想定のため深夜チェックイン対応（ルートイン等）を確認</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="illust-assets">
+                <span class="todo-body">
+                  <span class="todo-text">各イラスト画像（3枠＋ポータルカバー）を後から追加</span>
+                  <span class="todo-note">006-fukushima-aizu-sawara/assets/ 配下へ配置して差し替え</span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

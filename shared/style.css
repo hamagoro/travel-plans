@@ -1709,6 +1709,69 @@ details.day-card[open] .day-chevron {
   border-color: var(--status-done);
 }
 
+/* --------------------------------------------------------------------------
+   計画案（検討中）専用テーマ
+   -------------------------------------------------------------------------- */
+.trip-idea .hero,
+.hero--idea {
+  background:
+    radial-gradient(circle at 14% 12%, rgba(81, 113, 143, 0.16), transparent 50%),
+    radial-gradient(circle at 88% 24%, rgba(138, 168, 194, 0.12), transparent 45%),
+    linear-gradient(180deg, #e5eef6 0%, var(--bg) 100%);
+  border-bottom: 2px solid var(--status-idea-border);
+}
+
+.trip-idea .hero-kicker,
+.hero--idea .hero-kicker {
+  background: var(--status-idea);
+  color: #fff;
+}
+
+.trip-idea .hero-title,
+.hero--idea .hero-title {
+  color: var(--status-idea-dark);
+}
+
+.trip-idea .hero-note,
+.hero--idea .hero-note {
+  background: rgba(252, 254, 255, 0.86);
+  border-color: var(--status-idea-border);
+}
+
+.trip-idea .section-title-bar {
+  background: var(--status-idea);
+}
+
+.trip-idea .quick-nav a:hover,
+.trip-idea .quick-nav a:active {
+  border-color: var(--status-idea);
+  background: var(--status-idea-soft);
+  color: var(--status-idea-dark);
+}
+
+.trip-idea .pill-btn.is-active {
+  background: var(--status-idea);
+  border-color: var(--status-idea);
+}
+
+.trip-idea .day-label,
+.trip-idea .timeline-time,
+.trip-idea .link-category-title {
+  color: var(--status-idea-dark);
+}
+
+.trip-idea .timeline-item::before {
+  border-color: var(--status-idea);
+}
+
+.trip-idea .link-tile:hover {
+  border-color: var(--status-idea);
+}
+
+.trip-idea .budget-bar-fill {
+  background: var(--status-idea);
+}
+
 /* 振り返り3カード（追加情報・よかった点・反省点） */
 .review-stack {
   display: flex;
@@ -2206,4 +2269,70 @@ details.day-card[open] .day-chevron {
   .thumb-grid--3col {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+/* イラスト未追加時のプレースホルダー */
+.thumb-card--placeholder {
+  cursor: default;
+  border-style: dashed;
+  background: var(--surface-soft);
+}
+
+.thumb-card--placeholder:active {
+  transform: none;
+}
+
+.thumb-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 100%;
+  padding: 10px;
+  border: 1.5px dashed var(--border);
+  border-radius: calc(var(--radius-md) - 4px);
+  background: #fbf9f4;
+  color: var(--text-sub);
+  text-align: center;
+}
+
+.thumb-placeholder-icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.thumb-placeholder-label {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.trip-card-thumb-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 16px;
+  background: linear-gradient(135deg, #fbf9f4 0%, #f1ede4 100%);
+  color: var(--text-sub);
+  text-align: center;
+}
+
+.trip-card-thumb-placeholder-icon {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.trip-card-thumb-placeholder-text {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.trip-card-thumb-placeholder-sub {
+  font-size: 11px;
+  opacity: 0.8;
 }
