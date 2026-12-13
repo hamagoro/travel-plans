@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>福岡クリスマス 日帰りドライブ旅｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-done">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（済んだ旅の配色テーマ） -->
+    <header class="hero hero--done" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 003｜済・2026年12月の記録</span>
+        <a class="hero-back" href="../index.html#group-done">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">福岡クリスマス 日帰りドライブ旅</h1>
+      <p class="hero-meta">
+        <span>📅 2026年12月12日（土）日帰り</span>
+        <span>🚗 自家用車</span>
+        <span>🎄 イルミ・グルメ・アート・温泉</span>
+      </p>
+      <p class="hero-note">
+        パティスリー シェ シシ、博多ポートタワー＆ベイサイドプレイス、名代「水たき長野」、福岡アジア美術館やギャラリー巡り、博多〜天神の2時間クリスマスイルミネーション散策、本格チョコ、締めの吉野ヶ里温泉までめぐった日帰り旅の記録です。次回の参考メモやよかった点・反省点もまとめています。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#extra-info">追加情報</a>
+      <a href="#good-points">よかった点</a>
+      <a href="#reflections">反省点</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#links">リンク集</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-shiori.jpg"
+            data-title="CHRISTMAS TRIP SCHEDULE 12/12（土）旅程イラスト"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-shiori.jpg" alt="12月12日 福岡クリスマス日帰り旅の旅程イラスト" loading="lazy">
+              <span class="thumb-page-badge">しおり</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">クリスマス旅のしおり</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="旅のイメージイラスト（博多ポートタワー・イルミネーション・水たき・チョコ・温泉）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.jpg" alt="博多ポートタワー・クリスマスツリー・水たき・チョコレート・温泉の水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">イメージ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">博多港・イルミ・水たき・温泉</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 済んだ旅の振り返り（追加情報・よかった点・反省点） -->
+      <section class="section" id="review">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅の振り返り・次回メモ
+          </h2>
+          <p class="section-sub">済んだ旅の記録</p>
+        </div>
+
+        <div class="review-stack">
+          <!-- ☆ 追加情報 -->
+          <article class="review-card review-card--extra" id="extra-info">
+            <div class="review-card-head">
+              <h3 class="review-card-title">☆ 追加情報</h3>
+              <span class="review-card-sub">駐車・移動・次回の気になる先</span>
+            </div>
+            <ul class="review-list">
+              <li>対馬小路あたりは駐車料金が高い。</li>
+              <li>
+                <strong>PMY神屋町川端パーキング</strong> は最大1,200円（上限ありで使いやすい）。
+                <a class="review-inline-link" href="https://www.google.com/maps/search/?api=1&query=PMY%E7%A5%9E%E5%B1%8B%E7%94%BA%E5%B7%9D%E7%AB%AF%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0" target="_blank" rel="noopener noreferrer">マップ ↗</a>
+              </li>
+              <li>
+                <strong>チャリチャリ</strong> のスタンドは探しにくいので、事前によく調べておくこと。
+                <a class="review-inline-link" href="https://charichari.bike/" target="_blank" rel="noopener noreferrer">公式サイト ↗</a>
+              </li>
+              <li>
+                次は <strong>大名ガーデンテラス（福岡大名ガーデンシティ）</strong> にも行きたい。
+                <a class="review-inline-link" href="https://fukuoka-dgc.jp/" target="_blank" rel="noopener noreferrer">公式サイト ↗</a>
+              </li>
+              <li>
+                <strong>入江千春</strong> さんの作品（あかり絵）がよかった。
+                <a class="review-inline-link" href="https://www.akari-e.com/" target="_blank" rel="noopener noreferrer">あかり絵の世界 ↗</a>
+              </li>
+              <li>
+                <strong>ART BASE KMY | Fukuoka Art Gallery |</strong>（神屋町のアートギャラリー複合施設）
+                <a class="review-inline-link" href="https://art-base-kmy-website.pages.dev/" target="_blank" rel="noopener noreferrer">公式サイト ↗</a>
+                <a class="review-inline-link" href="https://www.instagram.com/art_base_kmy/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+              </li>
+              <li>
+                <strong>ミヤハラトモヤ</strong>（個展『きみに、わたしに。』の作家さん）
+                <a class="review-inline-link" href="https://www.instagram.com/tommiy.artwork/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+              </li>
+              <li>
+                <strong>sola（Restaurant Sola）</strong> ベイサイドプレイスのレストラン
+                <a class="review-inline-link" href="https://sola-factory.com/" target="_blank" rel="noopener noreferrer">公式サイト ↗</a>
+              </li>
+            </ul>
+          </article>
+
+          <!-- ☆ よかった点 -->
+          <article class="review-card review-card--good" id="good-points">
+            <div class="review-card-head">
+              <h3 class="review-card-title">☆ よかった点</h3>
+              <span class="review-card-sub">楽しかった体験・発見</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>クリスマスイルミネーションコース</strong>（博多駅 → キャナルシティ → 中洲 → 天神中央公園 → 市役所前広場 → 大丸／17:00〜19:00の2時間コース）がよかった。人は多かったが、買い物はしなくても十分楽しめた。
+              </li>
+              <li>
+                途中、<strong>ミヤハラトモヤ 個展『きみに、わたしに。』</strong>で作者ご本人に出会えた。
+              </li>
+              <li>
+                途中、<strong>アクロス福岡</strong>で入江千春さんプロデュースの冬のオブジェ（あかりっ子クリスマス2026【Part.1】）に出会えた。
+              </li>
+              <li>
+                <strong>福岡アジア美術館</strong>で昼寝できた。さらに「ホキ美術館展」が山口県立美術館で開催されることが分かった（→ <a class="review-inline-link" href="../002-2027-03-yamaguchi-tsunoshima/index.html">旅ID 002 山口旅へ ›</a>）。
+              </li>
+              <li>
+                <strong>今泉</strong>で買ってもらった唐揚げがおいしかった。
+              </li>
+              <li>
+                <strong>博多ポートタワー</strong>と<strong>ベイサイドプレイスの水槽</strong>は地味に良かった。
+              </li>
+              <li>
+                呉服町の<strong>チョコレートショップ</strong>で白黒の「博多の石畳」を買えた。近くのマックスバリュで氷も買えた。
+              </li>
+              <li>
+                <strong>水たき長野</strong>、<strong>green bean to bar CHOCOLATE</strong>、<strong>パティスリー シェ シシ</strong> は予想通りよかった。
+              </li>
+              <li>
+                <strong>プチフールセック</strong>を予約注文できたのはよかった。
+              </li>
+            </ul>
+          </article>
+
+          <!-- ☆ 反省点 -->
+          <article class="review-card review-card--reflect" id="reflections">
+            <div class="review-card-head">
+              <h3 class="review-card-title">☆ 反省点</h3>
+              <span class="review-card-sub">次回に活かす改善ポイント</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                天神北から太宰府方面に向かうとき、間違えて呉服町で降りてしまった。
+              </li>
+              <li>
+                銭湯（吉野ヶ里温泉 卑弥呼乃湯）に閉店30分前の到着になってしまい、実質20分で出てきた。ぎりぎりの計画過ぎた。また、シャンプーの質が合わなかったため、持参の用意が必要。
+              </li>
+              <li>
+                車に置いてある保冷バッグは小さすぎる。<strong>10Lサイズ</strong>が欲しい。
+              </li>
+              <li>
+                博多駅の集合時間。遅れるときは余裕を持った集合時間に変更すべきだった（待ち時間が発生した）。
+              </li>
+              <li>
+                コインパーキングや今泉公園近くの路駐・一時停車場所を事前に調べていくべきだった（時間ロス）。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ④ 旅程（当日の記録・折りたたみ） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            当日の旅程
+          </h2>
+          <button type="button" class="section-action-btn" data-toggle-details="#itinerary details.day-card">すべて開く</button>
+        </div>
+
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">12/12（土）日帰りコース</span>
+              <span class="day-date">スイーツ・博多港・水たき・アート散策・イルミ・温泉</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:30</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">出発（自家用車）</p>
+              <p class="timeline-memo">福岡市内へ向けてドライブ（約1時間30分・65km）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:00</span>
+                <span class="timeline-tag">スイーツ</span>
+              </div>
+              <p class="timeline-title">パティスリー シェ シシ</p>
+              <p class="timeline-memo">滞在目安30分。予想通りの美味しさで、プチフールセックの予約注文も完了！その後、車でベイサイド方面へ（約15分・3.5km）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:45</span>
+                <span class="timeline-tag">観光</span>
+              </div>
+              <p class="timeline-title">博多ポートタワー ＆ ベイサイドプレイス博多</p>
+              <p class="timeline-memo">滞在目安1時間5分。博多ポートタワーとベイサイドプレイスの水槽が地味に良かった。同施設内のレストラン「sola」も次回候補にチェック。（次スポットへ車で約10分・1.5km）</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:00</span>
+                <span class="timeline-tag">昼食</span>
+              </div>
+              <p class="timeline-title">博多名代 水たき長野</p>
+              <p class="timeline-memo">滞在目安2時間。予想通り大満足のランチ。車は周辺駐車場に置いたまま徒歩で散策へ（対馬小路あたりは駐車料金高め・PMY神屋町川端パーキングは最大1,200円）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:10</span>
+                <span class="timeline-tag">自由行動・アート</span>
+              </div>
+              <p class="timeline-title">福岡アジア美術館・呉服町〜神屋町〜アクロス福岡散策</p>
+              <p class="timeline-memo">福岡アジア美術館で昼寝しつつ山口県立美術館の「ホキ美術館展」情報を入手。呉服町のチョコレートショップで白黒の「博多の石畳」と近くのマックスバリュで氷を購入。道中で「ART BASE KMY」のミヤハラトモヤ個展『きみに、わたしに。』やアクロス福岡の入江千春さん「あかりっ子クリスマス2026【Part.1】」にも出会えた。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">17:00 - 19:00</span>
+                <span class="timeline-tag">イルミ散策</span>
+              </div>
+              <p class="timeline-title">クリスマスイルミネーション 2時間コース</p>
+              <p class="timeline-memo">博多駅 → キャナルシティ博多 → 中洲 → 天神中央公園 → 市役所前広場 → 大丸へ歩いてめぐる2時間コース（当初計画16:20博多駅開始）。人は多かったが雰囲気たっぷりで大満足。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">19:00頃</span>
+                <span class="timeline-tag">スイーツ・今泉</span>
+              </div>
+              <p class="timeline-title">green bean to bar CHOCOLATE 福岡店 ＆ 今泉エリア</p>
+              <p class="timeline-memo">滞在目安30分。予想通り良かった本格チョコレート店。今泉で買ってもらった唐揚げも美味！別行動で車を回収して店舗付近で合流。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">20:45頃</span>
+                <span class="timeline-tag" data-type="stay">温泉</span>
+              </div>
+              <p class="timeline-title">吉野ヶ里温泉 卑弥呼乃湯</p>
+              <p class="timeline-memo">移動約1時間15分・45km（天神北から太宰府へ向かう際、呉服町で誤下車するハプニングあり）。閉店30分前の到着となり実質20分のスピード入浴に。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">22:25頃</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">帰着</p>
+              <p class="timeline-memo">移動約50分・35km。盛りだくさんのクリスマス日帰り旅、お疲れ様でした！</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- ⑤ 分類分けされたリンクのタイル -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">分類ごとに確認できます</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="next-art">次回・アート</button>
+          <button type="button" class="pill-btn" data-filter="food">グルメ・スイーツ</button>
+          <button type="button" class="pill-btn" data-filter="spot">観光・イルミ・温泉</button>
+          <button type="button" class="pill-btn" data-filter="parking">駐車・移動</button>
+        </div>
+
+        <!-- 次回行きたい・出会ったアート -->
+        <div class="link-category" data-filter-target="links" data-filter-value="next-art">
+          <h3 class="link-category-title">🎨 次回候補・出会ったアート</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://fukuoka-dgc.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌿</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">福岡大名ガーデンシティ</p>
+                <p class="link-tile-note">次に行きたい大名ガーデンテラス</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.akari-e.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🕯️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">入江千春「あかり絵の世界」</p>
+                <p class="link-tile-note">アクロス福岡で出会った冬のオブジェ作家</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://art-base-kmy-website.pages.dev/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🖼️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ART BASE KMY</p>
+                <p class="link-tile-note">Fukuoka Art Gallery（神屋町）公式サイト</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.instagram.com/tommiy.artwork/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🦊</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ミヤハラトモヤ（Instagram）</p>
+                <p class="link-tile-note">個展『きみに、わたしに。』作家アカウント</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://sola-factory.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍽️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">Restaurant Sola</p>
+                <p class="link-tile-note">ベイサイドプレイス博多のレストラン</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://faam.city.fukuoka.lg.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏛️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">福岡アジア美術館</p>
+                <p class="link-tile-note">昼寝できてホキ展情報も発見した美術館</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- グルメ・スイーツ -->
+        <div class="link-category" data-filter-target="links" data-filter-value="food">
+          <h3 class="link-category-title">🍰 グルメ・スイーツ</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://sites.google.com/view/patisserie-chez-chichi/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎂</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">パティスリー シェ・シシ</p>
+                <p class="link-tile-note">公式サイト（プチフールセック予約注文）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://mizutakinagano.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍲</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">博多名代 水たき長野</p>
+                <p class="link-tile-note">公式サイト（予想通り大満足のランチ）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://greenchocolate.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍫</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">green bean to bar CHOCOLATE</p>
+                <p class="link-tile-note">福岡店（今泉）公式サイト</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://chocolateshop.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎁</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">チョコレートショップ</p>
+                <p class="link-tile-note">呉服町本店（白黒の博多の石畳を購入）</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 観光・イルミネーション・温泉 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="spot">
+          <h3 class="link-category-title">🎄 観光・イルミ・温泉</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.city.fukuoka.lg.jp/kowan/somu/hakata-port/port_museum.html" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🗼</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">博多ポートタワー</p>
+                <p class="link-tile-note">福岡市公式ページ（展望＆ミュージアム）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.baysideplace.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐠</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ベイサイドプレイス博多</p>
+                <p class="link-tile-note">公式サイト（地味に良かったアクアリウム水槽）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://christmas-advent.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">✨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">クリスマスアドベント福岡</p>
+                <p class="link-tile-note">博多〜天神のイルミネーション公式案内</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://yutokuonsen.com/yoshinogari.html" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">♨️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">吉野ヶ里温泉 卑弥呼乃湯</p>
+                <p class="link-tile-note">公式サイト（次回は余裕を持って＆シャンプー持参）</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 駐車場・移動メモ -->
+        <div class="link-category" data-filter-target="links" data-filter-value="parking">
+          <h3 class="link-category-title">🚗 駐車場・移動メモ</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=PMY%E7%A5%9E%E5%B1%8B%E7%94%BA%E5%B7%9D%E7%AB%AF%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🅿️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">PMY神屋町川端パーキング</p>
+                <p class="link-tile-note">最大1,200円（対馬小路より割安・マップ）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://charichari.bike/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚲</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">チャリチャリ（Charichari）</p>
+                <p class="link-tile-note">事前ポート確認用（スタンド探しにくい）</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>家族の旅行計画共有ポータル（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

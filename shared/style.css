@@ -15,6 +15,19 @@
   --warm: #b5895a;
   --warm-soft: #f6efe6;
   --danger: #b4564c;
+  /* ポータル3分類・ステータスカラー（済 / 具体化 / 計画案） */
+  --status-done: #a46f43;
+  --status-done-dark: #7a4c28;
+  --status-done-border: #cfa077;
+  --status-done-soft: #f7ede2;
+  --status-concrete: #5d7a68;
+  --status-concrete-dark: #435d4d;
+  --status-concrete-border: #87a893;
+  --status-concrete-soft: #eaf1ec;
+  --status-idea: #51718f;
+  --status-idea-dark: #38536d;
+  --status-idea-border: #8aa8c2;
+  --status-idea-soft: #eaf1f7;
   --shadow-sm: 0 2px 8px rgba(52, 48, 43, 0.05);
   --shadow-md: 0 6px 20px rgba(52, 48, 43, 0.08);
   --radius-sm: 10px;
@@ -1365,6 +1378,479 @@ details.day-card[open] .day-chevron {
 .trip-status--template {
   background: var(--surface-soft);
   color: var(--text-muted);
+}
+
+.trip-status--done {
+  background: var(--status-done-soft);
+  color: var(--status-done-dark);
+  border: 1px solid var(--status-done-border);
+}
+
+.trip-status--concrete {
+  background: var(--status-concrete-soft);
+  color: var(--status-concrete-dark);
+  border: 1px solid var(--status-concrete-border);
+}
+
+.trip-status--idea {
+  background: var(--status-idea-soft);
+  color: var(--status-idea-dark);
+  border: 1px solid var(--status-idea-border);
+}
+
+/* ポータル 3分類ジャンプナビ */
+.portal-jump-bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding: 10px 14px;
+  background: rgba(247, 244, 238, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+
+.portal-jump-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.portal-jump-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 9px 6px 8px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border);
+  background: var(--surface);
+  text-decoration: none;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.14s, box-shadow 0.14s, background-color 0.14s;
+}
+
+.portal-jump-btn:active {
+  transform: scale(0.97);
+}
+
+.portal-jump-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.03em;
+}
+
+.portal-jump-meta {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  opacity: 0.88;
+}
+
+.portal-jump-btn--done {
+  border-color: var(--status-done-border);
+  background: var(--status-done-soft);
+  color: var(--status-done-dark);
+}
+
+.portal-jump-btn--done:hover {
+  border-color: var(--status-done);
+  box-shadow: 0 3px 10px rgba(164, 111, 67, 0.18);
+}
+
+.portal-jump-btn--concrete {
+  border-color: var(--status-concrete-border);
+  background: var(--status-concrete-soft);
+  color: var(--status-concrete-dark);
+}
+
+.portal-jump-btn--concrete:hover {
+  border-color: var(--status-concrete);
+  box-shadow: 0 3px 10px rgba(93, 122, 104, 0.18);
+}
+
+.portal-jump-btn--idea {
+  border-color: var(--status-idea-border);
+  background: var(--status-idea-soft);
+  color: var(--status-idea-dark);
+}
+
+.portal-jump-btn--idea:hover {
+  border-color: var(--status-idea);
+  box-shadow: 0 3px 10px rgba(81, 113, 143, 0.18);
+}
+
+/* ポータル 3分類グループ枠 */
+.portal-group {
+  scroll-margin-top: 76px;
+  margin: 18px 14px 0;
+  padding: 16px 14px 16px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border);
+  background: rgba(255, 255, 255, 0.52);
+  transition: box-shadow 0.25s;
+}
+
+.portal-group--done {
+  border-color: var(--status-done-border);
+  background: linear-gradient(180deg, rgba(247, 237, 226, 0.65) 0%, rgba(255, 255, 255, 0.62) 100%);
+}
+
+.portal-group--done:target {
+  box-shadow: 0 0 0 3px rgba(164, 111, 67, 0.22);
+}
+
+.portal-group--concrete {
+  border-color: var(--status-concrete-border);
+  background: linear-gradient(180deg, rgba(234, 241, 236, 0.62) 0%, rgba(255, 255, 255, 0.62) 100%);
+}
+
+.portal-group--concrete:target {
+  box-shadow: 0 0 0 3px rgba(93, 122, 104, 0.22);
+}
+
+.portal-group--idea {
+  border-color: var(--status-idea-border);
+  background: linear-gradient(180deg, rgba(234, 241, 247, 0.62) 0%, rgba(255, 255, 255, 0.62) 100%);
+}
+
+.portal-group--idea:target {
+  box-shadow: 0 0 0 3px rgba(81, 113, 143, 0.22);
+}
+
+.portal-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed rgba(52, 48, 43, 0.14);
+}
+
+.portal-group-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.portal-group-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.portal-group--done .portal-group-badge {
+  background: var(--status-done);
+  color: #fff;
+}
+
+.portal-group--concrete .portal-group-badge {
+  background: var(--status-concrete);
+  color: #fff;
+}
+
+.portal-group--idea .portal-group-badge {
+  background: var(--status-idea);
+  color: #fff;
+}
+
+.portal-group-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.portal-group--done .portal-group-title {
+  color: var(--status-done-dark);
+}
+
+.portal-group--concrete .portal-group-title {
+  color: var(--status-concrete-dark);
+}
+
+.portal-group--idea .portal-group-title {
+  color: var(--status-idea-dark);
+}
+
+.portal-group-top-link {
+  flex-shrink: 0;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  text-decoration: none;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid var(--border);
+}
+
+.portal-group-top-link:hover {
+  color: var(--text);
+}
+
+/* カードごとの分類枠色 */
+.trip-card--done {
+  border: 1.5px solid var(--status-done-border);
+}
+
+.trip-card--done:hover {
+  border-color: var(--status-done);
+}
+
+.trip-card--done .trip-card-title {
+  color: var(--status-done-dark);
+}
+
+.trip-card--done .trip-open-hint {
+  color: var(--status-done-dark);
+}
+
+.trip-card--concrete {
+  border: 1.5px solid var(--status-concrete-border);
+}
+
+.trip-card--concrete:hover {
+  border-color: var(--status-concrete);
+}
+
+.trip-card--idea {
+  border: 1.5px solid var(--status-idea-border);
+}
+
+.trip-card--idea:hover {
+  border-color: var(--status-idea);
+}
+
+.trip-card--idea .trip-open-hint {
+  color: var(--status-idea-dark);
+}
+
+.portal-group-empty {
+  margin: 0;
+  padding: 18px 14px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.portal-group--idea .portal-group-empty {
+  border-color: var(--status-idea-border);
+}
+
+/* --------------------------------------------------------------------------
+   済んだ旅（完了済み）専用テーマ＆振り返りセクション
+   -------------------------------------------------------------------------- */
+.trip-done .hero,
+.hero--done {
+  background:
+    radial-gradient(circle at 14% 12%, rgba(164, 111, 67, 0.16), transparent 50%),
+    radial-gradient(circle at 88% 24%, rgba(180, 95, 74, 0.10), transparent 45%),
+    linear-gradient(180deg, #f3e4d4 0%, var(--bg) 100%);
+  border-bottom: 2px solid var(--status-done-border);
+}
+
+.trip-done .hero-kicker,
+.hero--done .hero-kicker {
+  background: var(--status-done);
+  color: #fff;
+}
+
+.trip-done .hero-title,
+.hero--done .hero-title {
+  color: #7b4226;
+}
+
+.trip-done .hero-note,
+.hero--done .hero-note {
+  background: rgba(255, 252, 248, 0.85);
+  border-color: var(--status-done-border);
+}
+
+.trip-done .section-title-bar {
+  background: var(--status-done);
+}
+
+.trip-done .quick-nav a:hover,
+.trip-done .quick-nav a:active {
+  border-color: var(--status-done);
+  background: var(--status-done-soft);
+  color: var(--status-done-dark);
+}
+
+.trip-done .pill-btn.is-active {
+  background: var(--status-done);
+  border-color: var(--status-done);
+}
+
+.trip-done .day-label,
+.trip-done .timeline-time,
+.trip-done .link-category-title {
+  color: var(--status-done-dark);
+}
+
+.trip-done .timeline-item::before {
+  border-color: var(--status-done);
+}
+
+.trip-done .link-tile:hover {
+  border-color: var(--status-done);
+}
+
+/* 振り返り3カード（追加情報・よかった点・反省点） */
+.review-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.review-card {
+  scroll-margin-top: 64px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.review-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--border);
+}
+
+.review-card-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.review-card-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.review-list {
+  list-style: none;
+  margin: 0;
+  padding: 12px 15px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.review-list li {
+  position: relative;
+  padding-left: 15px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.review-list li::before {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* 追加情報カード */
+.review-card--extra {
+  border-color: var(--status-idea-border);
+}
+
+.review-card--extra .review-card-head {
+  background: var(--status-idea-soft);
+  border-bottom-color: rgba(81, 113, 143, 0.2);
+}
+
+.review-card--extra .review-card-title {
+  color: var(--status-idea-dark);
+}
+
+.review-card--extra .review-list li::before {
+  background: var(--status-idea);
+}
+
+/* よかった点カード */
+.review-card--good {
+  border-color: var(--status-concrete-border);
+}
+
+.review-card--good .review-card-head {
+  background: var(--status-concrete-soft);
+  border-bottom-color: rgba(93, 122, 104, 0.2);
+}
+
+.review-card--good .review-card-title {
+  color: var(--status-concrete-dark);
+}
+
+.review-card--good .review-list li::before {
+  background: var(--status-concrete);
+}
+
+/* 反省点カード */
+.review-card--reflect {
+  border-color: #d6a295;
+}
+
+.review-card--reflect .review-card-head {
+  background: #faefec;
+  border-bottom-color: rgba(180, 86, 76, 0.2);
+}
+
+.review-card--reflect .review-card-title {
+  color: #8f3e35;
+}
+
+.review-card--reflect .review-list li::before {
+  background: #b4564c;
+}
+
+.review-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--status-idea-soft);
+  border: 1px solid var(--status-idea-border);
+  color: var(--status-idea-dark);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-decoration: none;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.review-inline-link:hover {
+  background: var(--status-idea);
+  color: #fff;
 }
 
 .trip-id {
