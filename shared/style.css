@@ -1504,6 +1504,10 @@ details.day-card[open] .day-chevron {
   gap: 7px;
 }
 
+.todo-grid--stack {
+  grid-template-columns: 1fr;
+}
+
 .todo-item {
   margin: 0;
 }
@@ -1536,6 +1540,20 @@ details.day-card[open] .day-chevron {
   flex-shrink: 0;
   accent-color: var(--accent);
   cursor: pointer;
+}
+
+.todo-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.todo-note {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-muted);
+  text-decoration: none;
 }
 
 .todo-item.is-done .todo-label {
