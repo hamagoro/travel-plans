@@ -1485,6 +1485,71 @@ details.day-card[open] .day-chevron {
 }
 
 /* --------------------------------------------------------------------------
+   コンパクト ToDo チェックリスト
+   -------------------------------------------------------------------------- */
+.todo-card {
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.todo-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 7px;
+}
+
+.todo-item {
+  margin: 0;
+}
+
+.todo-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 10px;
+  border: 1px solid var(--warm);
+  border-radius: var(--radius-sm);
+  background: var(--warm-soft);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text);
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.todo-label:active {
+  transform: scale(0.98);
+}
+
+.todo-checkbox {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  flex-shrink: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.todo-item.is-done .todo-label {
+  border-color: var(--border);
+  background: var(--bg);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.todo-item.is-done .todo-text {
+  text-decoration: line-through;
+}
+
+/* --------------------------------------------------------------------------
    フッター
    -------------------------------------------------------------------------- */
 .site-footer {

@@ -597,6 +597,66 @@
   }
 
   /* ------------------------------------------------------------------------
+     5. コンパクト ToDo チェックリスト（タップ切替・端末保存）
+     ------------------------------------------------------------------------ */
+  function initTodoLists() {
+    document.querySelectorAll("[data-todo-list]").forEach((listEl) => {
+      const listId = listEl.getAttribute("data-todo-list");
+      const storageKey = `travel_plans_todo_${listId}`;
+      const checkboxes = Array.from(
+        listEl.querySelectorAll("input[type='checkbox'][data-todo-id]")
+      );
+      const countEl = document.querySelector(`[data-todo-count="${listId}"]`);
+
+      let saved = null;
+      try {
+        const raw = localStorage.getItem(storageKey);
+        if (raw) saved = JSON.parse(raw);
+      } catch (_) {}
+
+      const syncUI = () => {
+        let doneCount = 0;
+        checkboxes.forEach((cb) => {
+          const item = cb.closest(".todo-item");
+          if (item) item.classList.toggle("is-done", cb.checked);
+          if (cb.checked) doneCount++;
+        });
+        if (countEl) {
+          countEl.textContent = `済 ${doneCount} / ${checkboxes.length}`;
+        }
+      };
+
+      const persist = () => {
+        const state = {};
+        checkboxes.forEach((cb) => {
+          state[cb.getAttribute("data-todo-id")] = cb.checked;
+        });
+        try {
+          localStorage.setItem(storageKey, JSON.stringify(state));
+        } catch (_) {}
+      };
+
+      if (saved && typeof saved === "object") {
+        checkboxes.forEach((cb) => {
+          const id = cb.getAttribute("data-todo-id");
+          if (Object.prototype.hasOwnProperty.call(saved, id)) {
+            cb.checked = Boolean(saved[id]);
+          }
+        });
+      }
+
+      checkboxes.forEach((cb) => {
+        cb.addEventListener("change", () => {
+          syncUI();
+          persist();
+        });
+      });
+
+      syncUI();
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      初期化
      ------------------------------------------------------------------------ */
   let featuresInitialized = false;
@@ -605,6 +665,7 @@
       featuresInitialized = true;
       initFilters();
       initDetailsToggle();
+      initTodoLists();
       bindStaticThumbnails();
     }
     initPdfGalleries();
