@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <rect width="600" height="450" fill="#f6efe6"/>
+  <circle cx="300" cy="240" r="120" fill="#ffffff" stroke="#e5dfd3" stroke-width="4"/>
+  <ellipse cx="300" cy="250" rx="82" ry="56" fill="#d9c6b0"/>
+  <ellipse cx="300" cy="244" rx="72" ry="46" fill="#5d7a68" opacity="0.25"/>
+  <path d="M262 178 Q256 154 266 138" fill="none" stroke="#b5895a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 172 Q294 146 304 130" fill="none" stroke="#b5895a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M338 178 Q332 154 342 138" fill="none" stroke="#b5895a" stroke-width="5" stroke-linecap="round"/>
+  <text x="300" y="64" text-anchor="middle" font-family="serif" font-size="22" fill="#34302b" font-weight="600">旅のイラスト（サンプル）</text>
+  <text x="300" y="406" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#6e685f">温泉とご当地ごはんの思い出スケッチ</text>
+</svg>

@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>秋の温泉・家族旅行｜旅行計画しおり</title>
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+
+  <!-- 初回アクセス時の共通パスワードゲート（合言葉: daija） -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル -->
+    <header class="hero" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">家族の旅行計画</span>
+        <a class="hero-back" href="../index.html">← 旅行一覧へ</a>
+      </div>
+      <h1 class="hero-title">秋の温泉・家族旅行（テンプレート）</h1>
+      <p class="hero-meta">
+        <span>📅 2026年10月（2泊3日）</span>
+        <span>📍 温泉エリア</span>
+      </p>
+      <p class="hero-note">
+        のんびり温泉と紅葉を楽しむ家族旅行のしおりです。予約番号や細かい集合連絡はLINEを確認してください。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#itinerary">旅程</a>
+      <a href="#plan-pdf">旅行計画PDF</a>
+      <a href="#illustrations">イラスト</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算</a>
+    </nav>
+
+    <main>
+      <!-- ② 旅程 -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅程
+          </h2>
+          <p class="section-sub">日ごとに切り替えできます</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="itinerary" role="tablist" aria-label="日程絞り込み">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="day1">1日目</button>
+          <button type="button" class="pill-btn" data-filter="day2">2日目</button>
+          <button type="button" class="pill-btn" data-filter="day3">3日目</button>
+        </div>
+
+        <article class="day-card" data-filter-target="itinerary" data-filter-value="day1">
+          <div class="day-card-head">
+            <span class="day-label">1日目</span>
+            <span class="day-date">到着・渓谷散策・温泉</span>
+          </div>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:30</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">主要駅から特急で出発</p>
+              <p class="timeline-memo">車内で食べられる軽食とお茶を購入</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:00</span>
+                <span class="timeline-tag">食事</span>
+              </div>
+              <p class="timeline-title">駅前でお昼ごはん</p>
+              <p class="timeline-memo">名物のお蕎麦屋さん候補（リンク集参照）</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:30</span>
+                <span class="timeline-tag">観光</span>
+              </div>
+              <p class="timeline-title">渓谷の遊歩道と展望台</p>
+              <p class="timeline-memo">ゆっくり歩いて約1時間</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:30</span>
+                <span class="timeline-tag" data-type="stay">宿</span>
+              </div>
+              <p class="timeline-title">温泉宿チェックイン</p>
+              <p class="timeline-memo">夕方に温泉 → 18:30 夕食</p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="day-card" data-filter-target="itinerary" data-filter-value="day2">
+          <div class="day-card-head">
+            <span class="day-label">2日目</span>
+            <span class="day-date">美術館・カフェ・温泉街</span>
+          </div>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:00</span>
+                <span class="timeline-tag">食事</span>
+              </div>
+              <p class="timeline-title">宿で朝ごはん・ゆっくり出発</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:00</span>
+                <span class="timeline-tag">観光</span>
+              </div>
+              <p class="timeline-title">森の美術館</p>
+              <p class="timeline-memo">雨天でも安心の屋内展示あり</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:00</span>
+                <span class="timeline-tag">散策</span>
+              </div>
+              <p class="timeline-title">温泉街でお茶とお土産さがし</p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="day-card" data-filter-target="itinerary" data-filter-value="day3">
+          <div class="day-card-head">
+            <span class="day-label">3日目</span>
+            <span class="day-date">道の駅・帰路</span>
+          </div>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:00</span>
+                <span class="timeline-tag" data-type="stay">宿</span>
+              </div>
+              <p class="timeline-title">チェックアウト</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:00</span>
+                <span class="timeline-tag">買い物</span>
+              </div>
+              <p class="timeline-title">道の駅でお昼・お土産</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:30</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">帰りの電車で出発</p>
+            </li>
+          </ol>
+        </article>
+      </section>
+
+      <!-- ③ 旅行計画 PDF（複数ページ・サムネイル・タップで拡大） -->
+      <section class="section" id="plan-pdf">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅行計画 PDF
+          </h2>
+          <p class="section-sub">タップで拡大・左右スワイプ</p>
+        </div>
+
+        <!--
+          【使い方A：ページ画像を使う場合（ローカルでも即表示・おすすめ）】
+          下の button 要素の img と data-src を、各ページの画像（例: assets/plan-p1.jpg）に差し替えます。
+
+          【使い方B：複数ページPDFファイルをそのまま自動サムネイル化する場合（GitHub Pages向け）】
+          1. 下の div に id="trip-pdf-grid" data-pdf-src="assets/plan.pdf" を付与
+          2. ページ下部の PDF.js 読み込みコメントを有効化
+        -->
+        <p class="pdf-status" data-pdf-status="trip-pdf-grid" hidden></p>
+
+        <div id="trip-pdf-grid" class="thumb-grid">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="pdf"
+            data-src="assets/pdf-page-1.svg"
+            data-title="旅行計画PDF（P.1 表紙・もくじ）"
+          >
+            <div class="thumb-media thumb-media--pdf">
+              <img src="assets/pdf-page-1.svg" alt="旅行計画PDF 1ページ目">
+              <span class="thumb-page-badge">P.1</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">表紙・旅のポイント</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="pdf"
+            data-src="assets/pdf-page-2.svg"
+            data-title="旅行計画PDF（P.2 移動ルート・雨天案）"
+          >
+            <div class="thumb-media thumb-media--pdf">
+              <img src="assets/pdf-page-2.svg" alt="旅行計画PDF 2ページ目">
+              <span class="thumb-page-badge">P.2</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">移動ルート・雨天案</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="pdf"
+            data-src="assets/pdf-page-3.svg"
+            data-title="旅行計画PDF（P.3 持ち物チェック）"
+          >
+            <div class="thumb-media thumb-media--pdf">
+              <img src="assets/pdf-page-3.svg" alt="旅行計画PDF 3ページ目">
+              <span class="thumb-page-badge">P.3</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">持ち物チェックリスト</div>
+          </button>
+        </div>
+
+        <div class="pdf-actions">
+          <span>全3ページ（原本PDFを置くとこちらから保存できます）</span>
+          <!-- 実際のPDFを配置したら href="assets/plan.pdf" に変更 -->
+          <a class="pdf-download-link" href="#plan-pdf" aria-disabled="true">PDFファイル ↗</a>
+        </div>
+      </section>
+
+      <!-- ④ イラスト（サムネイル・タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            イラスト
+          </h2>
+          <p class="section-sub">タップで拡大できます</p>
+        </div>
+
+        <div class="thumb-grid">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-map.svg"
+            data-title="お散歩ルート・イラストマップ"
+          >
+            <div class="thumb-media thumb-media--illust">
+              <img src="assets/illust-map.svg" alt="お散歩ルート・イラストマップ">
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">お散歩ルートマップ</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-food.svg"
+            data-title="温泉とご当地ごはんスケッチ"
+          >
+            <div class="thumb-media thumb-media--illust">
+              <img src="assets/illust-food.svg" alt="温泉とご当地ごはんスケッチ">
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">温泉とごはんスケッチ</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ⑤ 分類分けされたリンクのタイル -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">分類ごとに確認できます</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="stay">宿泊</button>
+          <button type="button" class="pill-btn" data-filter="transport">交通</button>
+          <button type="button" class="pill-btn" data-filter="spot">観光・食事</button>
+          <button type="button" class="pill-btn" data-filter="info">天気・地図</button>
+        </div>
+
+        <div class="link-category" data-filter-target="links" data-filter-value="stay">
+          <h3 class="link-category-title">♨ 宿泊</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://example.com" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏡</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">温泉宿 公式サイト</p>
+                <p class="link-tile-note">送迎バス時刻・館内案内</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://maps.google.com" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">宿のGoogleマップ</p>
+                <p class="link-tile-note">駅からの道順確認</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="link-category" data-filter-target="links" data-filter-value="transport">
+          <h3 class="link-category-title">🚃 交通・移動</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://example.com" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚆</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">特急 時刻表・運行情報</p>
+                <p class="link-tile-note">当日の遅延チェック用</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://example.com" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚌</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">現地周遊バス時刻</p>
+                <p class="link-tile-note">美術館・展望台方面</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="link-category" data-filter-target="links" data-filter-value="spot">
+          <h3 class="link-category-title">🍁 観光・食事</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://example.com" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">森の美術館</p>
+                <p class="link-tile-note">開館時間・企画展情報</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://example.com" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍜</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">駅前のお蕎麦屋さん</p>
+                <p class="link-tile-note">1日目ランチ候補・定休日確認</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="link-category" data-filter-target="links" data-filter-value="info">
+          <h3 class="link-category-title">🌤 天気・周辺情報</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://example.com" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">☀️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">現地の週間天気</p>
+                <p class="link-tile-note">朝晩の気温・服装の目安</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://example.com" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🛍️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">道の駅 案内</p>
+                <p class="link-tile-note">3日目のお土産・足湯</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑥ シンプル予算（タップして詳細） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            シンプル予算
+          </h2>
+          <p class="section-sub">項目をタップで内訳表示</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">予算目安（合計）</span>
+          <span class="budget-summary-total">¥145,000</span>
+          <span class="budget-summary-meta">家族全員・2泊3日の概算（予備費ふくむ）</span>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🏡 宿泊費</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥72,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 50%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">温泉宿 1泊目（朝夕食つき）</span>
+                    <span class="budget-detail-note">家族全員分・入湯税べつ</span>
+                  </div>
+                  <span class="budget-detail-price">¥36,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">温泉宿 2泊目（朝夕食つき）</span>
+                    <span class="budget-detail-note">連泊プラン想定</span>
+                  </div>
+                  <span class="budget-detail-price">¥36,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚃 交通費</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥34,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 23%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">往復 特急・乗車券</span>
+                    <span class="budget-detail-note">早割利用の目安</span>
+                  </div>
+                  <span class="budget-detail-price">¥28,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">現地バス・タクシー等</span>
+                    <span class="budget-detail-note">周遊パス含む</span>
+                  </div>
+                  <span class="budget-detail-price">¥6,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🍽 食費・カフェ</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥22,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 15%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">お昼ごはん（3日分）</span>
+                    <span class="budget-detail-note">1日あたり約5,000円想定</span>
+                  </div>
+                  <span class="budget-detail-price">¥15,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">カフェ・食べ歩き・飲み物</span>
+                    <span class="budget-detail-note">温泉街の甘味など</span>
+                  </div>
+                  <span class="budget-detail-price">¥7,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🎫 観光・お土産・予備費</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥17,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 12%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">美術館・施設入館料</span>
+                  </div>
+                  <span class="budget-detail-price">¥5,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">お土産・予備費</span>
+                    <span class="budget-detail-note">コインロッカー等含む</span>
+                  </div>
+                  <span class="budget-detail-price">¥12,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <!--
+    複数ページPDFをそのまま自動サムネイル表示したい場合のみ以下2行を有効化:
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";</script>
+  -->
+  <script src="../shared/app.js"></script>
+</body>
+</html>

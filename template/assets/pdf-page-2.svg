@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 594" width="420" height="594">
+  <rect width="420" height="594" fill="#fbf9f5"/>
+  <rect x="24" y="24" width="372" height="546" rx="12" fill="#ffffff" stroke="#e5dfd3" stroke-width="2"/>
+  <rect x="44" y="48" width="120" height="24" rx="12" fill="#eaf0ec"/>
+  <text x="104" y="64" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#486252" font-weight="600">PAGE 2 / ルート</text>
+  <text x="44" y="114" font-family="serif" font-size="22" fill="#34302b" font-weight="600">移動ルート・乗り換えメモ</text>
+  <line x1="44" y1="134" x2="376" y2="134" stroke="#e5dfd3" stroke-width="1.5"/>
+  <rect x="44" y="156" width="332" height="84" rx="10" fill="#f7f4ee" stroke="#e5dfd3"/>
+  <text x="62" y="184" font-family="sans-serif" font-size="13" fill="#486252" font-weight="600">1日目 午前：特急で現地駅へ</text>
+  <text x="62" y="208" font-family="sans-serif" font-size="12.5" fill="#6e685f">09:30 出発 → 11:45 到着（所要 約2時間15分）</text>
+  <text x="62" y="228" font-family="sans-serif" font-size="12" fill="#6e685f">駅ナカでお弁当・お茶を購入予定</text>
+  <rect x="44" y="256" width="332" height="84" rx="10" fill="#f7f4ee" stroke="#e5dfd3"/>
+  <text x="62" y="284" font-family="sans-serif" font-size="13" fill="#486252" font-weight="600">1日目 午後：渓谷散策と宿チェックイン</text>
+  <text x="62" y="308" font-family="sans-serif" font-size="12.5" fill="#6e685f">13:30 展望台 → 15:30 温泉宿へ送迎バス</text>
+  <text x="62" y="328" font-family="sans-serif" font-size="12" fill="#6e685f">歩きやすい靴・羽織ものがあると安心</text>
+  <rect x="44" y="356" width="332" height="110" rx="10" fill="#f6efe6"/>
+  <text x="62" y="384" font-family="sans-serif" font-size="13" fill="#8a6237" font-weight="600">雨天時の代替プラン</text>
+  <text x="62" y="410" font-family="sans-serif" font-size="12.5" fill="#6e685f">・美術館（屋内展示・カフェ併設）</text>
+  <text x="62" y="434" font-family="sans-serif" font-size="12.5" fill="#6e685f">・道の駅でお土産めぐり＆足湯</text>
+  <text x="210" y="544" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#9a9389">- 2 -</text>
+</svg>

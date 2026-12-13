@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>箱根・東京 3泊4日 冬の旅｜家族の旅行しおり</title>
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+
+  <!-- 初回アクセス時の共通パスワードゲート（合言葉: daija） -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル -->
+    <header class="hero" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 001｜2027年 冬の家族旅行</span>
+        <a class="hero-back" href="../index.html">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">箱根・東京 3泊4日 冬の旅</h1>
+      <p class="hero-meta">
+        <span>📅 2027年2月11日（木・祝）〜 2月14日（日）</span>
+        <span>🏨 富士屋ホテル（宮ノ下）＋新大久保</span>
+        <span>👥 2名</span>
+      </p>
+      <p class="hero-note">
+        羽田から電車と箱根フリーパスでめぐる箱根・富士屋ホテル滞在と、下北沢の夜・丸の内コットンクラブのバレンタインJAZZライブ・新大久保グルメ・上野アートを楽しむ3泊4日のしおりです。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ（新セクション順） -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#links">リンク集</a>
+      <a href="#plan-pdf">PDF</a>
+      <a href="#budget">予算</a>
+      <a href="hakone.html">箱根ガイド ›</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（コンパクトサムネイル・タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-day1-2.jpg"
+            data-title="旅のしおり DAY 1 - DAY 2（箱根＆下北沢）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-day1-2.jpg" alt="旅のしおり DAY 1 - DAY 2 箱根＆下北沢" loading="lazy">
+              <span class="thumb-page-badge">DAY 1-2</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">箱根＆下北沢</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-day3-4.jpg"
+            data-title="旅のしおり DAY 3 - DAY 4（丸の内・新大久保・上野）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-day3-4.jpg" alt="旅のしおり DAY 3 - DAY 4 東京・丸の内＆新大久保・上野" loading="lazy">
+              <span class="thumb-page-badge">DAY 3-4</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">丸の内・新大久保・上野</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 旅程（デフォルト折りたたみ・タップで展開） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅程
+          </h2>
+          <button type="button" class="section-action-btn" data-toggle-details="#itinerary details.day-card">すべて開く</button>
+        </div>
+
+        <!-- 1日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">1日目｜2/11（木・祝）</span>
+              <span class="day-date">羽田 → 電車で箱根 → 宮ノ下・富士屋ホテル泊</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">05:15頃</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">出発 → タカパーキングへ</p>
+              <p class="timeline-memo">九州自動車道経由（約1時間15分目安）。タカパーキング入庫（6:00営業開始）→ 無料送迎で福岡空港国内線へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">06:35頃</span>
+                <span class="timeline-tag" data-type="move">空港</span>
+              </div>
+              <p class="timeline-title">福岡空港 到着</p>
+              <p class="timeline-memo">手荷物預け・保安検査を通過し搭乗口へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">07:25 - 09:00</span>
+                <span class="timeline-tag" data-type="move">飛行機</span>
+              </div>
+              <p class="timeline-title">JAL直行便（福岡 → 東京・羽田）</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:30 - 11:30頃</span>
+                <span class="timeline-tag" data-type="move">電車</span>
+              </div>
+              <p class="timeline-title">羽田空港 → 小田原 → 箱根湯本</p>
+              <p class="timeline-memo">ハイウェイバスは使わず電車移動（京急線・横浜乗換または品川経由で小田原へ）。小田原または箱根湯本からデジタル箱根フリーパスを有効化。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:30 - 15:00頃</span>
+                <span class="timeline-tag">観光</span>
+              </div>
+              <p class="timeline-title">箱根フリーパスで周遊（または宮ノ下へ直行）</p>
+              <p class="timeline-memo">当日の天気や気分に合わせて選択 → <a href="hakone.html#courses">箱根ガイドのコース候補（4ケース）を見る</a>。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:00〜16:00頃</span>
+                <span class="timeline-tag" data-type="stay">1泊目確定</span>
+              </div>
+              <p class="timeline-title">富士屋ホテル チェックイン（宮ノ下）</p>
+              <p class="timeline-memo">クラシック建築と温泉、ディナーをゆっくり堪能。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">2日目｜2/12（金）</span>
+              <span class="day-date">富士屋ホテル → 箱根散策 → 下北沢 → 新大久保泊</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:00 - 10:00</span>
+                <span class="timeline-tag" data-type="stay">宿</span>
+              </div>
+              <p class="timeline-title">富士屋ホテル 朝風呂・朝食・チェックアウト</p>
+              <p class="timeline-memo">手荷物は箱根キャリーサービス（箱根湯本駅へ直送）または駅ロッカーを活用。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:00 - 13:30</span>
+                <span class="timeline-tag">観光・アート</span>
+              </div>
+              <p class="timeline-title">箱根フリーパスで観光（彫刻の森／大涌谷／雨天時ポーラ美術館）</p>
+              <p class="timeline-memo">詳細は <a href="hakone.html#courses">箱根ガイドのコース候補</a> を参照。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:30 - 16:00</span>
+                <span class="timeline-tag">食べ歩き</span>
+              </div>
+              <p class="timeline-title">箱根湯本駅 周辺</p>
+              <p class="timeline-memo">遅めのランチ・食べ歩き・お土産購入。預けた荷物を回収。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:05 - 17:45</span>
+                <span class="timeline-tag" data-type="move">電車</span>
+              </div>
+              <p class="timeline-title">箱根湯本 → 下北沢駅</p>
+              <p class="timeline-memo">小田急線（箱根湯本→小田原、小田原始発の快速急行・新宿行）で直行。駅ロッカーへ荷物を預ける。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:00 - 20:30</span>
+                <span class="timeline-tag">ディナー</span>
+              </div>
+              <p class="timeline-title">下北沢エリアで夜ご飯</p>
+              <p class="timeline-memo">本多劇場・スズナリ周辺を散策しながら、演劇人御用達の大衆居酒屋や町中華へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">20:30 - 21:00</span>
+                <span class="timeline-tag" data-type="stay">2泊目</span>
+              </div>
+              <p class="timeline-title">下北沢 → 新大久保（ホテルチェックイン）</p>
+              <p class="timeline-memo">新宿乗換でJR山手線1駅。新大久保国際ホテル（ツイン・別館・禁煙・素泊まり）。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 3日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">3日目｜2/13（土）</span>
+              <span class="day-date">丸の内ブランチ・皇居・JAZZ → 新大久保泊</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:30 - 10:00</span>
+                <span class="timeline-tag" data-type="move">電車</span>
+              </div>
+              <p class="timeline-title">新大久保 → 東京駅</p>
+              <p class="timeline-memo">ゆっくり起床してJR線で東京駅へ（約20〜25分）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:30 - 12:00</span>
+                <span class="timeline-tag">ブランチ</span>
+              </div>
+              <p class="timeline-title">丸の内エリアでブランチ</p>
+              <p class="timeline-memo">丸ビル・新丸ビル・鉃鋼ビル周辺のカフェ＆レストラン候補から選択。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:30 - 15:00</span>
+                <span class="timeline-tag">国宝展</span>
+              </div>
+              <p class="timeline-title">皇居三の丸尚蔵館・皇居東御苑</p>
+              <p class="timeline-memo">特別展「国宝 動植綵絵 いろどりの世界」（完全日時指定予約制・3,000円）鑑賞＆散策。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:00 - 18:00</span>
+                <span class="timeline-tag">散策</span>
+              </div>
+              <p class="timeline-title">丸の内仲通り 周辺</p>
+              <p class="timeline-memo">街ブラ・ショッピング・カフェ休憩でライブ開場までゆっくり過ごす。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:30 - 21:00</span>
+                <span class="timeline-tag">ライブ</span>
+              </div>
+              <p class="timeline-title">丸の内 コットンクラブ（2ndステージ）</p>
+              <p class="timeline-memo">ブレナ・ウィテカー "Be My Valentine"（18:30開場／19:30開演）。ドリンク・軽食程度にしておくと後の夕食も楽しめる。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">21:30頃〜</span>
+                <span class="timeline-tag">ディナー</span>
+              </div>
+              <p class="timeline-title">新大久保エリアで韓国グルメ</p>
+              <p class="timeline-memo">JR山手線で戻り、深夜営業の韓国料理店で遅めの夜ご飯 → ホテル帰着（3泊目）。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 4日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">4日目｜2/14（日）</span>
+              <span class="day-date">新大久保朝食 → 上野アート → 羽田 → 帰路</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:30 - 09:45</span>
+                <span class="timeline-tag">朝食</span>
+              </div>
+              <p class="timeline-title">新大久保でモーニング</p>
+              <p class="timeline-memo">チェックアウト前に24時間営業のソルロンタン専門店・のり巻き・純喫茶などへ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:00</span>
+                <span class="timeline-tag" data-type="stay">宿</span>
+              </div>
+              <p class="timeline-title">新大久保国際ホテル チェックアウト</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:30 - 13:30</span>
+                <span class="timeline-tag">アート</span>
+              </div>
+              <p class="timeline-title">上野・国立西洋美術館＆ランチ</p>
+              <p class="timeline-memo">JR山手線で上野駅へ（約25分）。駅ロッカーに荷物を預けて鑑賞＆上野周辺ランチ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:30 - 15:15</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">上野駅 → 羽田空港</p>
+              <p class="timeline-memo">JR山手線＋東京モノレール（浜松町乗換）または京急線直通。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:15 - 16:55</span>
+                <span class="timeline-tag" data-type="move">空港</span>
+              </div>
+              <p class="timeline-title">羽田空港でお土産・保安検査</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:55 - 19:05</span>
+                <span class="timeline-tag" data-type="move">飛行機</span>
+              </div>
+              <p class="timeline-title">JAL直行便（羽田 → 福岡）</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">19:30 - 21:00</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">福岡空港 → タカパーキング → 帰路</p>
+              <p class="timeline-memo">送迎でタカパーキングへ戻り出庫（営業〜22:30）。九州自動車道経由で帰宅。お疲れ様でした！</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- ④ 分類分けされたリンクのタイル（箱根は地域別タイルでサブサイトの該当行へジャンプ） -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">箱根は地域タイルから詳細へ</p>
+        </div>
+
+        <!-- 箱根：地域別ジャンプタイル（サブサイトの該当エリア行へ直接移動） -->
+        <div class="area-banner">
+          <div class="area-banner-head">
+            <h3 class="area-banner-title">⛰ 箱根エリア別（サブサイトへジャンプ）</h3>
+            <a class="area-banner-all" href="hakone.html#courses">コース候補4案 ›</a>
+          </div>
+          <div class="area-tile-grid">
+            <a class="area-tile" href="hakone.html#area-yumoto">
+              <div class="area-tile-head">
+                <span class="area-tile-name">🚉 箱根湯本</span>
+                <span class="area-tile-arrow" aria-hidden="true">›</span>
+              </div>
+              <p class="area-tile-note">フリーパス・キャリー・食べ歩き</p>
+            </a>
+            <a class="area-tile" href="hakone.html#area-miyanoshita">
+              <div class="area-tile-head">
+                <span class="area-tile-name">🏨 宮ノ下（宿）</span>
+                <span class="area-tile-arrow" aria-hidden="true">›</span>
+              </div>
+              <p class="area-tile-note">富士屋ホテル・PICOT・足湯カフェ</p>
+            </a>
+            <a class="area-tile" href="hakone.html#area-gora">
+              <div class="area-tile-head">
+                <span class="area-tile-name">🗿 強羅・彫刻の森</span>
+                <span class="area-tile-arrow" aria-hidden="true">›</span>
+              </div>
+              <p class="area-tile-note">彫刻の森・強羅公園・銀かつ亭</p>
+            </a>
+            <a class="area-tile" href="hakone.html#area-owakudani">
+              <div class="area-tile-head">
+                <span class="area-tile-name">🚠 早雲山・大涌谷</span>
+                <span class="area-tile-arrow" aria-hidden="true">›</span>
+              </div>
+              <p class="area-tile-note">ロープウェイ・黒たまご・cu―mo</p>
+            </a>
+            <a class="area-tile" href="hakone.html#area-ashinoko">
+              <div class="area-tile-head">
+                <span class="area-tile-name">⛵ 芦ノ湖・元箱根</span>
+                <span class="area-tile-arrow" aria-hidden="true">›</span>
+              </div>
+              <p class="area-tile-note">海賊船・箱根神社・成川美術館</p>
+            </a>
+            <a class="area-tile" href="hakone.html#area-sengokuhara">
+              <div class="area-tile-head">
+                <span class="area-tile-name">🌲 仙石原（雨天）</span>
+                <span class="area-tile-arrow" aria-hidden="true">›</span>
+              </div>
+              <p class="area-tile-note">ポーラ美術館・ガラスの森</p>
+            </a>
+          </div>
+        </div>
+
+        <!-- 東京・共通リンク（分類フィルタ） -->
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="東京・共通リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="base">宿・空港</button>
+          <button type="button" class="pill-btn" data-filter="tokyo-spot">東京 観光・ライブ</button>
+          <button type="button" class="pill-btn" data-filter="tokyo-food">東京 食事候補</button>
+        </div>
+
+        <!-- 宿・空港 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="base">
+          <h3 class="link-category-title">🏨 宿泊（確定）・空港</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.fujiyahotel.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏛️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">富士屋ホテル（1泊目）</p>
+                <p class="link-tile-note">箱根・宮ノ下（確定・公式サイト）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D%E5%9B%BD%E9%9A%9B%E3%83%9B%E3%83%86%E3%83%AB" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">新大久保国際ホテル</p>
+                <p class="link-tile-note">2・3泊目確定（IN 15:00 / OUT 10:00）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://taka-parking.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🅿️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">タカパーキング（公式）</p>
+                <p class="link-tile-note">国内線無料送迎・営業 6:00〜22:30</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%AB%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0+%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E7%A9%BA%E6%B8%AF%E5%89%8D1-3-2" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">タカパーキング マップ</p>
+                <p class="link-tile-note">福岡空港前（当日のナビ用）</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 東京 観光・ライブ -->
+        <div class="link-category" data-filter-target="links" data-filter-value="tokyo-spot">
+          <h3 class="link-category-title">🎷 東京 観光・美術館・ライブ</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.cottonclubjapan.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎷</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">丸の内 コットンクラブ</p>
+                <p class="link-tile-note">2/13 2ndステージ予約・アクセス</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://shozokan.nich.go.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏛️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">皇居三の丸尚蔵館</p>
+                <p class="link-tile-note">国宝展・完全日時指定券の案内</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.nmwa.go.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">国立西洋美術館</p>
+                <p class="link-tile-note">2/14 上野・常設展500円</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 東京 食事候補 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="tokyo-food">
+          <h3 class="link-category-title">🍽 東京 食事候補（Googleマップ）</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E5%8C%97%E6%B2%A2+%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍺</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">下北沢｜ふるさと</p>
+                <p class="link-tile-note">2/12夜・本多劇場そば大衆居酒屋</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E5%8C%97%E6%B2%A2+%E5%92%8C%E6%A5%BD%E4%BA%92%E5%B0%8A" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍢</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">下北沢｜和楽互尊</p>
+                <p class="link-tile-note">2/12夜・博多串焼きの大衆酒場</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E5%8C%97%E6%B2%A2+%E6%96%B0%E9%9B%AA%E5%9C%92" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥟</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">下北沢｜中国料理 新雪園</p>
+                <p class="link-tile-note">2/12夜・本多劇場前の老舗町中華</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E5%8C%97%E6%B2%A2+%E9%88%B4%E3%81%AA%E3%82%8A%E6%A8%AA%E4%B8%81" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏮</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">下北沢｜鈴なり横丁</p>
+                <p class="link-tile-note">2/12夜・スズナリ1F 2軒目にも</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=THE+FRONT+ROOM+%E4%B8%B8%E3%83%93%E3%83%AB" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">☕</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">丸の内｜THE FRONT ROOM</p>
+                <p class="link-tile-note">2/13昼・丸ビル1F フレンチトースト</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=Sarabeth%27s+%E6%9D%B1%E4%BA%AC%E5%BA%97" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥞</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">丸の内｜Sarabeth's 東京店</p>
+                <p class="link-tile-note">2/13昼・鉃鋼ビル ブランチ定番</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=POINT+ET+LIGNE+%E6%96%B0%E4%B8%B8%E3%83%93%E3%83%AB" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">丸の内｜POINT ET LIGNE</p>
+                <p class="link-tile-note">2/13昼・新丸ビルB1F（10:30開店）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D%E9%9F%93%E5%9B%BD%E6%A8%AA%E4%B8%81" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥘</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">新大久保｜韓国横丁</p>
+                <p class="link-tile-note">2/13夜・翌5時営業の韓国屋台</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%B3%E3%82%AC%E3%83%B3%E3%83%9D%E3%83%81%E3%83%A3+%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍲</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">新大久保｜ハンガンポチャ</p>
+                <p class="link-tile-note">2/13夜・ホテル近くの韓国料理</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E6%B8%AF%E9%A3%AF%E5%BA%970410+%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D%E5%BA%97" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍜</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">新大久保｜香港飯店0410</p>
+                <p class="link-tile-note">2/13夜・ジャージャー麺＆ちゃんぽん</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%B4%9E%E3%81%AE%E3%82%8A%E5%B7%BB%E3%81%8D+%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍙</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">新大久保｜明洞のり巻き</p>
+                <p class="link-tile-note">2/14朝・24時間営業のキンパ軽食</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%8E%E3%82%BD%E3%83%AB%E3%83%AD%E3%83%B3%E3%82%BF%E3%83%B3+%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥣</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">新大久保｜ジョンノソルロンタン</p>
+                <p class="link-tile-note">2/14朝・24時間営業の温かい牛骨スープ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%A5%E3%83%99%E3%83%BC%E3%83%AB+%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">☕</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">新大久保｜シュベール</p>
+                <p class="link-tile-note">2/14朝・日曜9時開店の老舗純喫茶</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑤ 旅行計画 PDF（サムネイル不要・コンパクトタイル／タップで拡大表示） -->
+      <section class="section" id="plan-pdf">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅行計画 PDF
+          </h2>
+          <p class="section-sub">タップでページ拡大</p>
+        </div>
+
+        <div class="pdf-tile-grid">
+          <button
+            type="button"
+            class="pdf-tile"
+            data-lightbox-group="pdf"
+            data-src="assets/plan-p1.jpg"
+            data-title="旅行計画書（P.1 基本情報・1日目）"
+          >
+            <div class="pdf-tile-top">
+              <span class="pdf-tile-badge">P.1</span>
+              <span class="pdf-tile-hint">拡大 ↗</span>
+            </div>
+            <p class="pdf-tile-title">基本情報・1日目</p>
+          </button>
+
+          <button
+            type="button"
+            class="pdf-tile"
+            data-lightbox-group="pdf"
+            data-src="assets/plan-p2.jpg"
+            data-title="旅行計画書（P.2 2日目・3日目）"
+          >
+            <div class="pdf-tile-top">
+              <span class="pdf-tile-badge">P.2</span>
+              <span class="pdf-tile-hint">拡大 ↗</span>
+            </div>
+            <p class="pdf-tile-title">2日目・3日目詳細</p>
+          </button>
+
+          <button
+            type="button"
+            class="pdf-tile"
+            data-lightbox-group="pdf"
+            data-src="assets/plan-p3.jpg"
+            data-title="旅行計画書（P.3 4日目・箱根宿メモ）"
+          >
+            <div class="pdf-tile-top">
+              <span class="pdf-tile-badge">P.3</span>
+              <span class="pdf-tile-hint">拡大 ↗</span>
+            </div>
+            <p class="pdf-tile-title">4日目・箱根宿メモ</p>
+          </button>
+
+          <button
+            type="button"
+            class="pdf-tile"
+            data-lightbox-group="pdf"
+            data-src="assets/plan-p4.jpg"
+            data-title="旅行計画書（P.4 各日の食事店候補）"
+          >
+            <div class="pdf-tile-top">
+              <span class="pdf-tile-badge">P.4</span>
+              <span class="pdf-tile-hint">拡大 ↗</span>
+            </div>
+            <p class="pdf-tile-title">食事店 候補リスト</p>
+          </button>
+
+          <button
+            type="button"
+            class="pdf-tile"
+            data-lightbox-group="pdf"
+            data-src="assets/plan-p5.jpg"
+            data-title="旅行計画書（P.5 概算費用・事前手配）"
+          >
+            <div class="pdf-tile-top">
+              <span class="pdf-tile-badge">P.5</span>
+              <span class="pdf-tile-hint">拡大 ↗</span>
+            </div>
+            <p class="pdf-tile-title">概算費用・手配表</p>
+          </button>
+
+          <a
+            class="pdf-tile pdf-tile--download"
+            href="assets/plan.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="pdf-tile-top">
+              <span class="pdf-tile-badge">PDF</span>
+              <span class="pdf-tile-hint">開く ↗</span>
+            </div>
+            <p class="pdf-tile-title">原本PDFを開く（全5P）</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- ⑥ シンプル予算（タップして詳細） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            シンプル予算
+          </h2>
+          <p class="section-sub">項目をタップで内訳表示</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">概算総合計（2名分）</span>
+          <span class="budget-summary-total">¥243,500</span>
+          <span class="budget-summary-meta">1名あたり目安 ¥121,750（富士屋ホテル確定額に合わせ随時更新）</span>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">✈️ 航空券＋東京ホテル</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥105,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 43%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">JAL往復直行便＋新大久保国際ホテル2泊</span>
+                    <span class="budget-detail-note">福岡↔羽田＋素泊まりパック（1名 52,500円 × 2名）</span>
+                  </div>
+                  <span class="budget-detail-price">¥105,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🏛 1泊目 富士屋ホテル（確定）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥47,500</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 20%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">2/11（木・祝）宮ノ下・富士屋ホテル</span>
+                    <span class="budget-detail-note">当初予算枠を仮計上（確定プラン料金に差し替え可）</span>
+                  </div>
+                  <span class="budget-detail-price">¥47,500</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚃 現地交通費・駐車場</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥30,400</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 12%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">高速・タカパーキング4日分・電車・箱根フリーパス等</span>
+                    <span class="budget-detail-note">羽田→小田原電車、デジタル箱根フリーパス、小田原→下北沢片道、都内JR等（1名 15,200円目安 × 2名）</span>
+                  </div>
+                  <span class="budget-detail-price">¥30,400</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🍽 現地飲食費</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥30,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 12%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">4日間の昼食・夕食・カフェ等</span>
+                    <span class="budget-detail-note">2/11昼、2/12昼・下北沢夜、2/13ブランチ・ライブ飲食・新大久保夜、2/14朝・昼（1名 15,000円 × 2名）</span>
+                  </div>
+                  <span class="budget-detail-price">¥30,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🎷 コットンクラブ鑑賞</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥19,800</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 8%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">2/13（土）2ndステージ ミュージックチャージ</span>
+                    <span class="budget-detail-note">ブレナ・ウィテカー "Be My Valentine"（9,900円 × 2名）</span>
+                  </div>
+                  <span class="budget-detail-price">¥19,800</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🏛 美術館・観光入館料</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥10,800</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 5%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">彫刻の森美術館（割引適用）</span>
+                    <span class="budget-detail-note">1,900円 × 2名（雨天時：ポーラ美術館 2,000円 × 2名）</span>
+                  </div>
+                  <span class="budget-detail-price">¥3,800</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">皇居三の丸尚蔵館（特別展）</span>
+                    <span class="budget-detail-note">3,000円 × 2名（完全日時指定制）</span>
+                  </div>
+                  <span class="budget-detail-price">¥6,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">国立西洋美術館</span>
+                    <span class="budget-detail-note">500円 × 2名</span>
+                  </div>
+                  <span class="budget-detail-price">¥1,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <rect width="600" height="450" fill="#f3efe6"/>
+  <path d="M0 320 Q150 220 310 285 T600 260 L600 450 L0 450 Z" fill="#8aa392" opacity="0.45"/>
+  <path d="M0 360 Q200 290 420 345 T600 320 L600 450 L0 450 Z" fill="#5d7a68" opacity="0.55"/>
+  <circle cx="470" cy="110" r="46" fill="#d9b484" opacity="0.55"/>
+  <path d="M85 330 C160 280 260 320 350 265 S490 250 530 220" fill="none" stroke="#ffffff" stroke-width="6" stroke-dasharray="10 10" stroke-linecap="round"/>
+  <circle cx="115" cy="315" r="12" fill="#b5895a" stroke="#fff" stroke-width="4"/>
+  <circle cx="315" cy="285" r="12" fill="#5d7a68" stroke="#fff" stroke-width="4"/>
+  <circle cx="505" cy="232" r="12" fill="#b5895a" stroke="#fff" stroke-width="4"/>
+  <text x="115" y="352" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#fff" font-weight="600">駅</text>
+  <text x="315" y="264" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#34302b" font-weight="600">展望台</text>
+  <text x="505" y="210" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#34302b" font-weight="600">温泉宿</text>
+  <text x="36" y="54" font-family="serif" font-size="22" fill="#34302b" font-weight="600">お散歩ルート・イラストマップ（サンプル）</text>
+</svg>

@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>箱根エリアガイド＆コース候補｜箱根・東京 3泊4日</title>
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+
+  <!-- 初回アクセス時の共通パスワードゲート（合言葉: daija） -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">箱根ガイドを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される箱根サブサイト本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <header class="hero" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">箱根サブサイト</span>
+        <a class="hero-back" href="index.html">← しおり本体へ戻る</a>
+      </div>
+      <h1 class="hero-title">箱根エリアガイド＆コース候補</h1>
+      <p class="hero-meta">
+        <span>🏨 宿泊：富士屋ホテル（宮ノ下・確定）</span>
+        <span>🎫 移動：電車＋箱根フリーパス（2日間）</span>
+      </p>
+      <p class="hero-note">
+        ハイウェイバスは使わず、羽田から電車で箱根湯本・宮ノ下へ入る前提で、箱根フリーパスを活かした複数コース案とエリア別リンクをまとめました。
+      </p>
+    </header>
+
+    <!-- クイックナビ -->
+    <nav class="quick-nav" aria-label="箱根ガイド内メニュー">
+      <a href="#freepass">フリーパス要点</a>
+      <a href="#courses">コース候補</a>
+      <a href="#area-yumoto">箱根湯本</a>
+      <a href="#area-miyanoshita">宮ノ下</a>
+      <a href="#area-gora">強羅・彫刻の森</a>
+      <a href="#area-owakudani">大涌谷</a>
+      <a href="#area-ashinoko">芦ノ湖</a>
+      <a href="#area-sengokuhara">仙石原</a>
+    </nav>
+
+    <main>
+      <!-- フリーパス＆電車アクセス要点 -->
+      <section class="section" id="freepass">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            フリーパス＆アクセス要点
+          </h2>
+          <p class="section-sub">ハイウェイバスなし</p>
+        </div>
+
+        <div class="pass-card">
+          <strong>🚃 羽田空港からの電車アクセス＆フリーパス活用</strong>
+          <ul>
+            <li><strong>行き（2/11）</strong>：羽田空港 → 京急線（横浜乗換・JR東海道線）または品川経由で<strong>小田原駅</strong> → 箱根登山線で箱根湯本・宮ノ下へ。</li>
+            <li><strong>デジタル箱根フリーパス（2日間・現地券）</strong>：小田原または箱根湯本から利用開始。箱根登山電車・箱根登山バス・ケーブルカー・ロープウェイ・海賊船が乗り放題＋美術館等の優待あり。</li>
+            <li><strong>手荷物対策</strong>：箱根湯本駅の<strong>箱根キャリーサービス</strong>を使えば、宿（富士屋ホテル）⇔箱根湯本駅間で手ぶら観光も可能（受付時間要確認）。</li>
+            <li><strong>帰り（2/12）</strong>：箱根湯本 → 小田原（ここまでフリーパス）→ 小田原始発の快速急行（IC乗車）で下北沢へ直行。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 箱根フリーパスを使ったコース候補（複数ケース） -->
+      <section class="section" id="courses">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            フリーパス活用 コース候補
+          </h2>
+          <button type="button" class="section-action-btn" data-toggle-details="#courses .course-card">すべて開く</button>
+        </div>
+
+        <div class="course-list">
+          <!-- ケースA -->
+          <details class="course-card">
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">ケースA</span>
+                  <span class="course-badge course-badge--warm">晴天おすすめ・王道周遊</span>
+                </div>
+                <p class="course-title">時計回りゴールデンコース（芦ノ湖・大涌谷・彫刻の森）</p>
+                <p class="course-sub">海賊船・ロープウェイ・ケーブルカー・登山電車をフル活用</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">1日目（2/11）箱根湯本 → 芦ノ湖 → 大涌谷 → 宮ノ下泊</span>
+              <ol class="course-steps">
+                <li>箱根湯本駅で荷物をキャリーサービスへ預け（または駅ロッカー）、箱根登山バス（H路線）で元箱根港へ（約35分）。</li>
+                <li>箱根神社・芦ノ湖畔でランチ＆散策 → <strong>箱根海賊船</strong>で桃源台港へ（約30分）。</li>
+                <li><strong>箱根ロープウェイ</strong>で大涌谷へ（噴煙・黒たまご＆富士山ビュー）→ 早雲山へ。</li>
+                <li><strong>箱根登山ケーブルカー</strong>で強羅 → <strong>箱根登山電車</strong>で宮ノ下駅へ → <strong>富士屋ホテル</strong>チェックイン。</li>
+              </ol>
+              <span class="course-day-label">2日目（2/12）宮ノ下 → 彫刻の森 → 箱根湯本 → 下北沢</span>
+              <ol class="course-steps">
+                <li>富士屋ホテルを10時頃チェックアウト → 登山電車で<strong>彫刻の森美術館</strong>（フリーパス割引）。</li>
+                <li>登山電車で箱根湯本へ下り、遅めランチ・食べ歩き・お土産 → 小田原から快速急行で下北沢へ。</li>
+              </ol>
+              <p class="course-tip">💡 フリーパスの元を最大限に取れる王道ルート。晴れて富士山が見えそうな日にベストです。</p>
+            </div>
+          </details>
+
+          <!-- ケースB -->
+          <details class="course-card">
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">ケースB</span>
+                  <span class="course-badge course-badge--warm">富士屋ホテル満喫・1日目ゆったり</span>
+                </div>
+                <p class="course-title">1日目は宮ノ下直行＆クラシックホテル堪能 → 2日目周遊</p>
+                <p class="course-sub">早めチェックインで富士屋ホテルの館内・温泉をじっくり楽しむ</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">1日目（2/11）箱根湯本 → 宮ノ下散策 → 富士屋ホテル早めIN</span>
+              <ol class="course-steps">
+                <li>箱根湯本から登山電車（またはバス）で宮ノ下へ直行。先に富士屋ホテルへ荷物を預ける。</li>
+                <li>宮ノ下セピア通り散策、PICOTのパンやNARAYA CAFEの足湯でのんびりランチ＆お茶。</li>
+                <li>15:00に合わせて<strong>富士屋ホテル</strong>へチェックイン。歴史的建築の見学・ホテル・ミュージアム・温泉を優雅に満喫。</li>
+              </ol>
+              <span class="course-day-label">2日目（2/12）宮ノ下 → 大涌谷 → 芦ノ湖 → 箱根湯本 → 下北沢</span>
+              <ol class="course-steps">
+                <li>朝早めにチェックアウト（荷物はキャリーサービスで箱根湯本駅へ直送すると楽）。</li>
+                <li>宮ノ下 → 強羅 → ケーブルカー＆ロープウェイで<strong>大涌谷</strong> → 桃源台から<strong>海賊船</strong>で元箱根港へ。</li>
+                <li>箱根登山バスで箱根湯本へ下り、食べ歩き＆荷物回収 → 小田原経由で下北沢へ。</li>
+              </ol>
+              <p class="course-tip">💡 せっかくの富士屋ホテル滞在を最優先しつつ、2日目に箱根の絶景もしっかり押さえるバランス型。</p>
+            </div>
+          </details>
+
+          <!-- ケースC -->
+          <details class="course-card">
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">ケースC</span>
+                  <span class="course-badge course-badge--warm">雨天・雪天・強風時も安心</span>
+                </div>
+                <p class="course-title">屋内アート＆クラシック建築めぐりコース</p>
+                <p class="course-sub">ロープウェイ運休や冬の雪でも無理なく楽しめる屋内重視ルート</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">1日目（2/11）箱根湯本 → 宮ノ下・富士屋ホテル</span>
+              <ol class="course-steps">
+                <li>箱根湯本でアーケード商店街のお土産・ランチを楽しみ、登山電車で宮ノ下へ。</li>
+                <li><strong>富士屋ホテル</strong>のティーラウンジ「オーキッド」や館内ミュージアム、温泉で天候を気にせずゆったり過ごす。</li>
+              </ol>
+              <span class="course-day-label">2日目（2/12）宮ノ下 → 仙石原（ポーラ美術館）→ 箱根湯本</span>
+              <ol class="course-steps">
+                <li>登山電車で強羅駅へ → 無料送迎バス（約8分）で全館屋内型の<strong>ポーラ美術館</strong>へ（フリーパス割引あり）。</li>
+                <li>時間があれば近くの<strong>箱根ガラスの森美術館</strong>や強羅の<strong>田むら銀かつ亭</strong>（豆腐かつ煮）へ立ち寄り。</li>
+                <li>箱根登山バス（または登山電車）で箱根湯本 → 小田原経由で下北沢へ。</li>
+              </ol>
+              <p class="course-tip">💡 2月の箱根は雪・濃霧・強風でロープウェイが止まることもあるため、悪天候時の切替先として安心です。</p>
+            </div>
+          </details>
+
+          <!-- ケースD -->
+          <details class="course-card">
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">ケースD</span>
+                  <span class="course-badge course-badge--warm">歩く距離ひかえめ・鉄道メイン</span>
+                </div>
+                <p class="course-title">彫刻の森＋強羅公園＋大涌谷ピストンコース</p>
+                <p class="course-sub">海賊船を省いて鉄道＆ロープウェイ中心で体力を温存</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">1日目（2/11）箱根湯本ランチ → 宮ノ下・富士屋ホテル泊</span>
+              <ol class="course-steps">
+                <li>箱根湯本でゆっくり昼食＆甘味を楽しんでから、登山電車で宮ノ下・<strong>富士屋ホテル</strong>へ。</li>
+              </ol>
+              <span class="course-day-label">2日目（2/12）宮ノ下 → 彫刻の森 → 強羅公園 → 大涌谷往復</span>
+              <ol class="course-steps">
+                <li>宮ノ下 → <strong>彫刻の森美術館</strong>（登山電車2駅）→ 強羅へ。</li>
+                <li><strong>箱根強羅公園</strong>（フリーパス提示で入園無料！）や早雲山<strong>cu―mo箱根</strong>の展望足湯へ。</li>
+                <li>天気が良ければロープウェイで大涌谷まで往復して黒たまご → 登山電車で箱根湯本 → 下北沢へ。</li>
+              </ol>
+              <p class="course-tip">💡 翌日の東京観光（皇居・コットンクラブ）に向けて体力を残したいときの穏やかプラン。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 地域別リンク集（メインページの地域タイルから直接ジャンプする行） -->
+      <section class="section" id="areas">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            地域別リンク集
+          </h2>
+          <p class="section-sub">エリアごとに整理</p>
+        </div>
+
+        <!-- 1. 箱根湯本エリア -->
+        <div class="area-section" id="area-yumoto">
+          <div class="area-section-head">
+            <h3 class="area-section-title">🚉 箱根湯本エリア</h3>
+            <p class="area-section-sub">玄関口・食べ歩き・手荷物直送</p>
+          </div>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.odakyu-freepass.jp/hakone/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎫</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">箱根フリーパス公式</p>
+                <p class="link-tile-note">2日間乗り放題＆施設優待一覧</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.hakonenavi.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚆</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">箱根ナビ（運行情報）</p>
+                <p class="link-tile-note">電車・バス・ロープウェイの当日運行</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.hakonetozanbus.co.jp/carry-reserve" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🧳</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">箱根キャリーサービス</p>
+                <p class="link-tile-note">湯本駅⇔宿の手荷物配送（予約可）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E6%B9%AF%E6%9C%AC%E9%A7%85+%E9%A3%9F%E3%81%B9%E6%AD%A9%E3%81%8D" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍡</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">湯本駅前 食べ歩きマップ</p>
+                <p class="link-tile-note">ランチ・和菓子・お土産商店街</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 2. 宮ノ下エリア（宿泊拠点） -->
+        <div class="area-section" id="area-miyanoshita">
+          <div class="area-section-head">
+            <h3 class="area-section-title">🏨 宮ノ下エリア（宿泊拠点）</h3>
+            <p class="area-section-sub">富士屋ホテル・クラシック散策</p>
+          </div>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.fujiyahotel.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏛️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">富士屋ホテル 公式サイト</p>
+                <p class="link-tile-note">1泊目確定・温泉・館内案内・アクセス</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E5%A3%AB%E5%B1%8B%E3%83%9B%E3%83%86%E3%83%AB+%E7%AE%B1%E6%A0%B9" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">富士屋ホテル マップ</p>
+                <p class="link-tile-note">宮ノ下駅から徒歩約7分</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC+%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84+%E3%83%94%E3%82%B3%E3%83%83%E3%83%88+%E5%AF%8C%E5%A3%AB%E5%B1%8B%E3%83%9B%E3%83%86%E3%83%AB" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ベーカリー＆スイーツ PICOT</p>
+                <p class="link-tile-note">富士屋ホテル直営の名物カレーパン等</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=NARAYA+CAFE+%E5%AE%AE%E3%83%8E%E4%B8%8B" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">♨️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">NARAYA CAFE（足湯）</p>
+                <p class="link-tile-note">宮ノ下駅すぐ・足湯つき古民家カフェ</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3. 強羅・彫刻の森エリア -->
+        <div class="area-section" id="area-gora">
+          <div class="area-section-head">
+            <h3 class="area-section-title">🗿 強羅・彫刻の森エリア</h3>
+            <p class="area-section-sub">美術館・公園・ケーブルカー起点</p>
+          </div>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.hakone-oam.or.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🗿</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">彫刻の森美術館</p>
+                <p class="link-tile-note">屋外彫刻＆天然足湯（フリーパス割引）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.hakonenavi.jp/gorapark/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌿</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">箱根強羅公園</p>
+                <p class="link-tile-note">フリーパス提示で入園無料・温室カフェ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E7%94%B0%E3%82%80%E3%82%89%E9%8A%80%E3%81%8B%E3%81%A4%E4%BA%AD+%E5%BC%B7%E7%BE%85" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍲</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">田むら銀かつ亭（強羅）</p>
+                <p class="link-tile-note">強羅名物・豆腐かつ煮の老舗</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%BC%B7%E7%BE%85%E9%A7%85" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚃</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">強羅駅 周辺マップ</p>
+                <p class="link-tile-note">ケーブルカー＆ポーラ送迎バス乗換</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 4. 早雲山・大涌谷エリア -->
+        <div class="area-section" id="area-owakudani">
+          <div class="area-section-head">
+            <h3 class="area-section-title">🚠 早雲山・大涌谷エリア</h3>
+            <p class="area-section-sub">ロープウェイ・噴煙・黒たまご</p>
+          </div>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.hakonenavi.jp/spot/1210" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚠</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">箱根ロープウェイ</p>
+                <p class="link-tile-note">運行状況・営業時間・フリーパス可</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://owakudani.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥚</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">大涌谷くろたまご館</p>
+                <p class="link-tile-note">名物黒たまご・売店・現地情報</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=cu-mo%E7%AE%B1%E6%A0%B9+%E6%97%A9%E9%9B%B2%E5%B1%B1%E9%A7%85" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">☁️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">cu―mo箱根（早雲山駅）</p>
+                <p class="link-tile-note">絶景展望テラス＆無料の足湯</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%B6%8C%E8%B0%B7" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌋</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">大涌谷 マップ</p>
+                <p class="link-tile-note">噴煙地・富士山展望スポット</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 5. 芦ノ湖・桃源台・元箱根エリア -->
+        <div class="area-section" id="area-ashinoko">
+          <div class="area-section-head">
+            <h3 class="area-section-title">⛵ 芦ノ湖・元箱根・桃源台</h3>
+            <p class="area-section-sub">海賊船・箱根神社・湖畔展望</p>
+          </div>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.hakonenavi.jp/hakone-kankosen/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛵</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">箱根海賊船（公式）</p>
+                <p class="link-tile-note">桃源台⇔元箱根・フリーパス乗船可</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://hakonejinja.or.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛩️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">箱根神社（公式）</p>
+                <p class="link-tile-note">元箱根港から徒歩約10分・平和の鳥居</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.narukawamuseum.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🖼️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">成川美術館（公式）</p>
+                <p class="link-tile-note">芦ノ湖と富士山を一望する展望ラウンジ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7%AE%B1%E6%A0%B9%E6%B8%AF" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">元箱根港 周辺マップ</p>
+                <p class="link-tile-note">湖畔ベーカリー・ランチ・バス停</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 6. 仙石原エリア -->
+        <div class="area-section" id="area-sengokuhara">
+          <div class="area-section-head">
+            <h3 class="area-section-title">🌲 仙石原エリア</h3>
+            <p class="area-section-sub">雨天・雪天安心の美術館ゾーン</p>
+          </div>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.polamuseum.or.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🖼️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ポーラ美術館（公式）</p>
+                <p class="link-tile-note">全館屋内・強羅駅から無料送迎バス</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.hakone-garasunomori.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">✨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">箱根ガラスの森美術館</p>
+                <p class="link-tile-note">ヴェネチアンガラス＆庭園（割引あり）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E7%AE%B1%E6%A0%B9%E3%83%A9%E3%83%AA%E3%83%83%E3%82%AF%E7%BE%8E%E8%A1%93%E9%A4%A8" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚂</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">箱根ラリック美術館</p>
+                <p class="link-tile-note">オリエント急行ティーサロンあり</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E4%BB%99%E7%9F%B3%E5%8E%9F+%E7%AE%B1%E6%A0%B9" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">仙石原エリア マップ</p>
+                <p class="link-tile-note">箱根登山バス（S/T路線）アクセス</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><a href="index.html">← 箱根・東京 3泊4日 しおり本体へ戻る</a></p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

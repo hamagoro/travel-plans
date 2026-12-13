@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>山口・角島・川棚温泉 1泊2日ドライブ旅｜家族の旅行しおり</title>
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+
+  <!-- 初回アクセス時の共通パスワードゲート（合言葉: daija） -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル -->
+    <header class="hero" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 002｜2027年 春の家族ドライブ旅行</span>
+        <a class="hero-back" href="../index.html">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">山口・角島・川棚温泉 1泊2日ドライブ旅</h1>
+      <p class="hero-meta">
+        <span>📅 2027年3月26日（金）19:00発 〜 3月27日（土）23:00帰着</span>
+        <span>🏨 グリーンリッチホテル山口湯田温泉</span>
+        <span>🚗 自家用車 ／ 👥 3名</span>
+      </p>
+      <p class="hero-note">
+        金曜夜に出発して湯田温泉に前泊＆ご当地グルメを満喫。土曜は焼きたてパンの朝食から山口県立美術館の特別展、桜ほころぶ瑠璃光寺五重塔、角島大橋の絶景ドライブ（雨天切替案あり）、元祖瓦そば「たかせ」＆川棚温泉の立ち寄り湯までめぐる1泊2日のしおりです。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#links">リンク集</a>
+      <a href="#plan-pdf">PDF</a>
+      <a href="#budget">予算</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（コンパクトサムネイル・タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-shiori.jpg"
+            data-title="山口・角島・川棚温泉 1泊2日 ドライブ旅のしおり"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-shiori.jpg" alt="山口・角島・川棚温泉 1泊2日 ドライブ旅のしおり" loading="lazy">
+              <span class="thumb-page-badge">しおり</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">ドライブ旅のしおり</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="旅のイメージイラスト（角島大橋・瑠璃光寺五重塔・温泉・瓦そば）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.jpg" alt="角島大橋・瑠璃光寺五重塔・露天風呂・瓦そばの水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">イメージ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">角島・五重塔・温泉</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 旅程（デフォルト折りたたみ・タップで展開） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅程
+          </h2>
+          <button type="button" class="section-action-btn" data-toggle-details="#itinerary details.day-card">すべて開く</button>
+        </div>
+
+        <!-- 1日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">1日目｜3/26（金）</span>
+              <span class="day-date">夜出発 → 湯田温泉泊＆夜B級グルメ</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">19:00</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">出発（高速道路ドライブ）</p>
+              <p class="timeline-memo">九州自動車道〜中国自動車道・小郡IC経由（約2時間〜2時間15分目安）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">21:15頃</span>
+                <span class="timeline-tag" data-type="stay">宿泊</span>
+              </div>
+              <p class="timeline-title">グリーンリッチホテル山口湯田温泉 チェックイン</p>
+              <p class="timeline-memo">23:00到着目標クリア。荷物を置いて、徒歩で湯田温泉街の夕食へ出発（山口市湯田温泉4丁目）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">21:30 - 22:30</span>
+                <span class="timeline-tag">夕食ケースA</span>
+              </div>
+              <p class="timeline-title">春来館（しゅんらいかん）山口名物「ばりそば」</p>
+              <p class="timeline-memo">ホテルから徒歩約7〜8分。揚げた太麺に熱々の鶏ガラ野菜あんかけスープがかかる王道ソウルフード。途中から酢醤油で味変が定番。（営業 19:00〜25:00／日祝定休／湯田温泉1-7-31）</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">21:30 - 22:45</span>
+                <span class="timeline-tag">夕食ケースB</span>
+              </div>
+              <p class="timeline-title">やまぐち料理と地酒 福の花 湯田本店「チキンチキンごぼう」</p>
+              <p class="timeline-memo">ホテルから徒歩数分。学校給食発祥の甘辛グルメ「チキンチキンごぼう」や山口の地酒・郷土料理を堪能。金曜夜は事前席予約が安心。（営業 17:00〜23:00・料理L.O.22:00／湯田温泉4-1-7）</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">22:45〜</span>
+                <span class="timeline-tag" data-type="stay">温泉</span>
+              </div>
+              <p class="timeline-title">ホテル天然温泉大浴場・就寝</p>
+              <p class="timeline-memo">宿の天然温泉大浴場（入浴料：600円／人）で移動の疲れを癒やして就寝。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">2日目｜3/27（土）</span>
+              <span class="day-date">山口市内観光 → 角島大橋（雨天切替）→ 瓦そば＆川棚温泉</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:00 - 10:30</span>
+                <span class="timeline-tag">朝食・散策</span>
+              </div>
+              <p class="timeline-title">THE BAKERS LOAF ＆ 湯田温泉街散策</p>
+              <p class="timeline-memo">開店（9:00）に合わせて焼きたてパンの朝食。食後に湯田温泉街の足湯などを散策し、10:30までに宿へ戻りチェックアウト。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:30 - 10:45</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">移動（山口市内）</p>
+              <p class="timeline-memo">車で約10〜15分。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:45 - 12:45</span>
+                <span class="timeline-tag">アート</span>
+              </div>
+              <p class="timeline-title">山口県立美術館（ホキ美術館所蔵名品展）</p>
+              <p class="timeline-memo">特別展「超絶リアリズム絵画 ホキ美術館所蔵名品展」を約2時間じっくり鑑賞（一般1,600円×2名・学生1,400円×1名＝4,600円）。※学生証の持参必須！</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:45 - 12:55</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">移動（香山公園へ）</p>
+              <p class="timeline-memo">車で約5〜10分。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:55 - 13:45</span>
+                <span class="timeline-tag">観光</span>
+              </div>
+              <p class="timeline-title">瑠璃光寺 五重塔（香山公園）</p>
+              <p class="timeline-memo">桜が咲き始める庭園と五重塔を約50分散策。※13時前後は花見客ピークのため駐車場待ち10〜15分程度に注意。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:45 - 15:05</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">移動（日本海側へ絶景ドライブ）</p>
+              <p class="timeline-memo">車で約1時間20分（美祢西IC方面・国道435号／国道191号経由）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:05 - 16:15</span>
+                <span class="timeline-tag">晴れ〜薄曇り</span>
+              </div>
+              <p class="timeline-title">角島大橋・島内散策</p>
+              <p class="timeline-memo">エメラルドグリーンの海にかかる絶景ブリッジを渡り、展望台や島内を約1時間10分散策。<strong>16:15出発厳守！</strong></p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:40 - 16:45</span>
+                <span class="timeline-tag" data-type="stay">雨天・悪天候時</span>
+              </div>
+              <p class="timeline-title">代替案：雪舟庭 ＆ 響灘・厚島展望公園</p>
+              <p class="timeline-memo">本曇り・雨天・強風時は角島を見送り川棚へ直行（約55分）。室町時代の庭園「雪舟庭（妙青寺）」や「響灘・厚島展望公園」をゆったり散策。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:15 - 17:00</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">移動（川棚温泉へ）</p>
+              <p class="timeline-memo">角島から海岸線を南下して車で約45分。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">17:00 - 18:15</span>
+                <span class="timeline-tag">夕食</span>
+              </div>
+              <p class="timeline-title">元祖瓦そば たかせ 川棚南本館</p>
+              <p class="timeline-memo">早めの夕食で熱々の瓦そば・うなめしを堪能。※本館は土曜15:00閉店の為、20:00まで営業の南本館を利用。17:00到着が混雑回避のカギ！</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:30 - 20:15</span>
+                <span class="timeline-tag" data-type="stay">温泉</span>
+              </div>
+              <p class="timeline-title">川棚グランドホテル 立ち寄り湯（山頭火）</p>
+              <p class="timeline-memo">大浴場・露天風呂でゆったり入浴（土日祝料金：大人1,150円・小人550円）。※タオルは料金に含まれないため持参推奨。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">20:30 - 23:00</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">川棚温泉 出発 → 帰路</p>
+              <p class="timeline-memo">下関ICから関門橋・九州自動車道経由（約2時間15分〜2時間30分）。22:45〜23:00頃に帰着。お疲れ様でした！</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 旅の重要ポイント（折りたたみ） -->
+        <details class="info-box">
+          <summary>
+            <span>⭐ 旅の重要ポイント・混雑対策・持ち物</span>
+            <span class="budget-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <div class="info-box-body">
+            <ul>
+              <li><strong>美術館の学生証持参：</strong>「ホキ美術館所蔵名品展」は学生料金（1,400円／一般1,600円）の適用に学生証提示が必要です。</li>
+              <li><strong>最大のカギは「17:00のたかせ川棚南本館到着」：</strong>土曜夜は本館が閉まっているため南本館に集中します。18:00を過ぎると30〜60分待ちになるため、角島は<strong>16:15出発厳守</strong>がおすすめです。</li>
+              <li><strong>瑠璃光寺周辺の昼ピーク：</strong>13:00前後は桜シーズンの土曜と重なり駐車場が混雑します。10〜15分程度の空き待ちを見込んでおくと安心です。</li>
+              <li><strong>2日目の昼食と持ち物：</strong>9:00にパンの朝食、17:00に早めの夕食のため昼食は省略（小腹が空いたらSA・PA等で軽食）。川棚立ち寄り湯用の<strong>タオル持参</strong>をおすすめします。</li>
+              <li><strong>1日目夜の予約メモ：</strong>夕食ケースB（福の花 湯田本店）を選ぶ場合、金曜夜のため事前席予約が安心です。</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <!-- ④ 分類分けされたリンクのタイル -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">分類ごとに確認できます</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="stay">宿・温泉</button>
+          <button type="button" class="pill-btn" data-filter="spot">観光・アート</button>
+          <button type="button" class="pill-btn" data-filter="food">食事・グルメ</button>
+          <button type="button" class="pill-btn" data-filter="drive">ドライブ・天気</button>
+        </div>
+
+        <!-- 宿・温泉 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="stay">
+          <h3 class="link-category-title">♨ 宿泊・温泉</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://greenrichhotels.jp/yuda/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">グリーンリッチホテル山口湯田温泉</p>
+                <p class="link-tile-note">公式サイト（大浴場600円／人）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%AA%E3%83%83%E3%83%81%E3%83%9B%E3%83%86%E3%83%AB%E5%B1%B1%E5%8F%A3%E6%B9%AF%E7%94%B0%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">湯田温泉ホテル マップ</p>
+                <p class="link-tile-note">山口市湯田温泉4丁目（ナビ用）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://yudaonsen.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🦊</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">湯田温泉旅館協同組合</p>
+                <p class="link-tile-note">2日目朝の足湯めぐり・街歩き案内</p>
+              </div>
+            </a>
+            <a class="link-tile" href="http://www.kgh-otafuku.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">♨️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">川棚グランドホテルお多福</p>
+                <p class="link-tile-note">立ち寄り湯「山頭火」公式サイト</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E6%A3%9A%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9B%E3%83%86%E3%83%AB%E3%81%8A%E5%A4%9A%E7%A6%8F" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">川棚グランドホテル マップ</p>
+                <p class="link-tile-note">立ち寄り湯ナビ（タオル持参推奨）</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 観光・アート -->
+        <div class="link-category" data-filter-target="links" data-filter-value="spot">
+          <h3 class="link-category-title">🎨 観光・アート・雨天代替</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://y-pam.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🖼️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">山口県立美術館（公式）</p>
+                <p class="link-tile-note">ホキ美術館所蔵名品展・開館情報</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E5%8F%A3%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">山口県立美術館 マップ</p>
+                <p class="link-tile-note">2日目 10:45〜12:45（学生証持参）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E7%91%A0%E7%92%83%E5%85%89%E5%AF%BA+%E4%BA%94%E9%87%8D%E5%A1%94+%E9%A6%99%E5%B1%B1%E5%85%AC%E5%9C%92" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌸</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">瑠璃光寺 五重塔・香山公園</p>
+                <p class="link-tile-note">桜シーズン・昼は駐車場待ち注意</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E8%A7%92%E5%B3%B6%E5%A4%A7%E6%A9%8B+%E6%B5%B7%E5%A3%AB%E3%82%B1%E7%80%AC%E5%85%AC%E5%9C%92" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌊</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">角島大橋・海士ヶ瀬公園</p>
+                <p class="link-tile-note">晴れ時ルート・16:15出発厳守</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%A6%99%E9%9D%92%E5%AF%BA+%E9%9B%AA%E8%88%9F%E5%BA%AD+%E4%B8%8B%E9%96%A2" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">☔</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【雨天代替】雪舟庭（妙青寺）</p>
+                <p class="link-tile-note">川棚近くの室町時代庭園（無料）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E9%9F%BF%E7%81%98%E3%83%BB%E5%8E%9A%E5%B3%B6%E5%B1%95%E6%9C%9B%E5%85%AC%E5%9C%92" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌿</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【雨天代替】響灘・厚島展望公園</p>
+                <p class="link-tile-note">悪天候時に川棚周辺でゆったり散策</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 食事・グルメ -->
+        <div class="link-category" data-filter-target="links" data-filter-value="food">
+          <h3 class="link-category-title">🍽 食事・ご当地グルメ</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%98%A5%E6%9D%A5%E9%A4%A8+%E6%B9%AF%E7%94%B0%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍜</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【1日目夜A】春来館</p>
+                <p class="link-tile-note">山口名物ばりそば（19:00〜25:00）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://r.gnavi.co.jp/4zgdkgm20000/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍗</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【1日目夜B】福の花 湯田本店</p>
+                <p class="link-tile-note">チキンチキンごぼう・事前予約推奨</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E3%81%AE%E8%8A%B1+%E6%B9%AF%E7%94%B0%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">福の花 湯田本店 マップ</p>
+                <p class="link-tile-note">ホテルから徒歩数分（L.O.22:00）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=THE+BAKERS+LOAF+%E6%B9%AF%E7%94%B0%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【2日目朝】THE BAKERS LOAF</p>
+                <p class="link-tile-note">9:00開店の焼きたてパン朝食</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.kawarasoba.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥢</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【2日目夕】元祖瓦そば たかせ</p>
+                <p class="link-tile-note">公式サイト（土曜夜は南本館へ）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7%A5%96%E7%93%A6%E3%81%9D%E3%81%B0+%E3%81%9F%E3%81%8B%E3%81%9B+%E5%B7%9D%E6%A3%9A%E5%8D%97%E6%9C%AC%E9%A4%A8" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">たかせ 川棚南本館 マップ</p>
+                <p class="link-tile-note">17:00到着目標（20:00まで営業）</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- ドライブ・天気 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="drive">
+          <h3 class="link-category-title">🚗 ドライブ・天気情報</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://ihighway.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🛣️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">NEXCO西日本 iHighway</p>
+                <p class="link-tile-note">九州道・中国道・関門橋の交通情報</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=350000" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌤️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">山口県の天気予報（気象庁）</p>
+                <p class="link-tile-note">角島・雨天切替の判断チェック用</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑤ 旅行計画 PDF（コンパクトタイル／タップで拡大表示） -->
+      <section class="section" id="plan-pdf">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅行計画 PDF
+          </h2>
+          <p class="section-sub">タップでページ拡大</p>
+        </div>
+
+        <div class="pdf-tile-grid">
+          <button
+            type="button"
+            class="pdf-tile"
+            data-lightbox-group="pdf"
+            data-src="assets/plan-p1.jpg"
+            data-title="旅行計画書（P.1 1日目・2日目前半）"
+          >
+            <div class="pdf-tile-top">
+              <span class="pdf-tile-badge">P.1</span>
+              <span class="pdf-tile-hint">拡大 ↗</span>
+            </div>
+            <p class="pdf-tile-title">1日目・2日目前半</p>
+          </button>
+
+          <button
+            type="button"
+            class="pdf-tile"
+            data-lightbox-group="pdf"
+            data-src="assets/plan-p2.jpg"
+            data-title="旅行計画書（P.2 2日目後半・重要ポイント）"
+          >
+            <div class="pdf-tile-top">
+              <span class="pdf-tile-badge">P.2</span>
+              <span class="pdf-tile-hint">拡大 ↗</span>
+            </div>
+            <p class="pdf-tile-title">2日目後半・ポイント</p>
+          </button>
+
+          <button
+            type="button"
+            class="pdf-tile"
+            data-lightbox-group="pdf"
+            data-src="assets/plan-p3.jpg"
+            data-title="旅行計画書（P.3 概算費用目安）"
+          >
+            <div class="pdf-tile-top">
+              <span class="pdf-tile-badge">P.3</span>
+              <span class="pdf-tile-hint">拡大 ↗</span>
+            </div>
+            <p class="pdf-tile-title">概算費用目安</p>
+          </button>
+
+          <a
+            class="pdf-tile pdf-tile--download"
+            href="assets/plan.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="pdf-tile-top">
+              <span class="pdf-tile-badge">PDF</span>
+              <span class="pdf-tile-hint">開く ↗</span>
+            </div>
+            <p class="pdf-tile-title">原本PDFを開く（全3P）</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- ⑥ シンプル予算（タップして詳細） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            シンプル予算
+          </h2>
+          <p class="section-sub">項目をタップで内訳表示</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">概算総合計（3名分）</span>
+          <span class="budget-summary-total">¥45,850〜¥57,350</span>
+          <span class="budget-summary-meta">1名あたり目安 ¥15,280〜¥19,120（1日目夕食の選択や高速・ガソリン代で変動／お土産・軽食は別途）</span>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🍽 現地飲食費</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥13,000〜¥22,500</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 34%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">1日目 夕食代</span>
+                    <span class="budget-detail-note">ケースA 春来館ばりそば等（約3,500〜4,500円）／ケースB 福の花 チキンチキンごぼう等（約7,000〜10,000円）</span>
+                  </div>
+                  <span class="budget-detail-price">¥3,500〜¥10,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">2日目 朝食代</span>
+                    <span class="budget-detail-note">THE BAKERS LOAF（パン・ドリンク × 3名分）</span>
+                  </div>
+                  <span class="budget-detail-price">¥3,000〜¥4,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">2日目 夕食代（瓦そば）</span>
+                    <span class="budget-detail-note">元祖瓦そば たかせ 川棚南本館（瓦そば・うなめし等 × 3名分）</span>
+                  </div>
+                  <span class="budget-detail-price">¥6,500〜¥8,500</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚗 高速道路・ガソリン代</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥13,000〜¥15,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 27%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">高速道路料金（往復・ETC利用目安）</span>
+                    <span class="budget-detail-note">往路：小郡ICまで ／ 復路：下関ICから</span>
+                  </div>
+                  <span class="budget-detail-price">¥8,500〜¥10,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">ガソリン代</span>
+                    <span class="budget-detail-note">総走行距離 約370〜400km想定（燃費15km/L・レギュラー175円/L換算）</span>
+                  </div>
+                  <span class="budget-detail-price">¥4,500〜¥5,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🏨 宿泊費・ホテル大浴場</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥11,800</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 23%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">グリーンリッチホテル山口湯田温泉</span>
+                    <span class="budget-detail-note">素泊まり・3名1室</span>
+                  </div>
+                  <span class="budget-detail-price">¥10,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">ホテル天然温泉大浴場 入浴料</span>
+                    <span class="budget-detail-note">600円 × 3名</span>
+                  </div>
+                  <span class="budget-detail-price">¥1,800</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🎨 美術館・川棚立ち寄り湯</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥8,050</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 16%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">山口県立美術館（ホキ美術館所蔵名品展）</span>
+                    <span class="budget-detail-note">一般1,600円×2名＋学生1,400円×1名（※要学生証）</span>
+                  </div>
+                  <span class="budget-detail-price">¥4,600</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">川棚グランドホテル 立ち寄り湯（山頭火）</span>
+                    <span class="budget-detail-note">土日祝 大人1,150円 × 3名（タオル持参推奨）</span>
+                  </div>
+                  <span class="budget-detail-price">¥3,450</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">瑠璃光寺・角島大橋・雪舟庭</span>
+                    <span class="budget-detail-note">観覧・通行料なし</span>
+                  </div>
+                  <span class="budget-detail-price">¥0</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

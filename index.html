@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>家族の旅行しおり｜ポータル</title>
+  <link rel="stylesheet" href="shared/style.css">
+</head>
+<body>
+
+  <!-- 初回アクセス時の共通パスワードゲート（合言葉: daija） -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">ポータルを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示されるポータル本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <header class="portal-hero">
+      <div class="portal-emblem" aria-hidden="true">🧳</div>
+      <h1 class="portal-title">家族の旅行しおり</h1>
+      <p class="portal-lead">
+        これからの旅行計画と、これまでの思い出のしおりをまとめています。
+      </p>
+      <div class="portal-stats" aria-label="掲載件数">
+        <span>予定 <strong id="count-upcoming">0</strong> 件</span>
+        <span class="portal-stats-sep" aria-hidden="true">|</span>
+        <span>これまでの旅 <strong id="count-past">0</strong> 件</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="trips">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおり一覧
+          </h2>
+          <p class="section-sub">タップして開く</p>
+        </div>
+
+        <!-- ステータス絞り込みタブ -->
+        <div class="filter-pills" data-filter-group="trips" role="tablist" aria-label="旅行の絞り込み">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="upcoming">これからの旅</button>
+          <button type="button" class="pill-btn" data-filter="past">これまでの旅</button>
+          <button type="button" class="pill-btn" data-filter="template">テンプレート</button>
+        </div>
+
+        <div class="trip-list" id="trip-list">
+          <!--
+            ▼ 新しい旅行を追加するときは、以下のカードをコピーして上に追加してください
+            data-filter-value は "upcoming"（これから）または "past"（これまでの旅）を指定
+
+            <a class="trip-card" href="003-2027-04-kyoto/index.html" data-filter-target="trips" data-filter-value="upcoming">
+              <div class="trip-card-thumb">
+                <img src="003-2027-04-kyoto/assets/cover.jpg" alt="春の京都・家族旅行">
+              </div>
+              <div class="trip-card-body">
+                <div class="trip-card-meta">
+                  <span class="trip-id">旅ID 003</span>
+                  <span class="trip-status trip-status--upcoming">これからの旅</span>
+                  <span class="trip-card-date">2027年4月（2泊3日）</span>
+                </div>
+                <h3 class="trip-card-title">春の京都・家族旅行</h3>
+                <p class="trip-card-desc">桜めぐりと町家カフェを楽しむのんびり旅。</p>
+                <div class="trip-card-foot">
+                  <div class="trip-tags">
+                    <span class="trip-tag">旅程</span>
+                    <span class="trip-tag">PDF</span>
+                    <span class="trip-tag">イラスト</span>
+                    <span class="trip-tag">リンク</span>
+                    <span class="trip-tag">予算</span>
+                  </div>
+                  <span class="trip-open-hint">しおりを開く ›</span>
+                </div>
+              </div>
+            </a>
+          -->
+
+          <!-- これからの旅：旅ID 001（2027年2月 箱根・東京） -->
+          <a class="trip-card" href="001-2027-02-hakone-tokyo/index.html" data-filter-target="trips" data-filter-value="upcoming">
+            <div class="trip-card-thumb">
+              <img src="001-2027-02-hakone-tokyo/assets/portal-cover.webp" width="1200" height="675" alt="箱根・東京 3泊4日 冬の旅">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">旅ID 001</span>
+                <span class="trip-status trip-status--upcoming">これからの旅</span>
+                <span class="trip-card-date">2027年2月11日〜14日（3泊4日）</span>
+              </div>
+              <h3 class="trip-card-title">箱根・東京 3泊4日 冬の旅</h3>
+              <p class="trip-card-desc">宮ノ下・富士屋ホテル＆箱根フリーパス周遊、下北沢の夜、丸の内JAZZライブ、新大久保・上野アートめぐり。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">イラスト</span>
+                  <span class="trip-tag">旅程</span>
+                  <span class="trip-tag">箱根ガイド</span>
+                  <span class="trip-tag">PDF</span>
+                  <span class="trip-tag">予算</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- これからの旅：旅ID 002（2027年3月 山口・角島・川棚温泉） -->
+          <a class="trip-card" href="002-2027-03-yamaguchi-tsunoshima/index.html" data-filter-target="trips" data-filter-value="upcoming">
+            <div class="trip-card-thumb">
+              <img src="002-2027-03-yamaguchi-tsunoshima/assets/portal-cover.jpg" width="1200" height="675" alt="山口・角島・川棚温泉 1泊2日ドライブ旅">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">旅ID 002</span>
+                <span class="trip-status trip-status--upcoming">これからの旅</span>
+                <span class="trip-card-date">2027年3月26日〜27日（1泊2日）</span>
+              </div>
+              <h3 class="trip-card-title">山口・角島・川棚温泉 1泊2日ドライブ旅</h3>
+              <p class="trip-card-desc">湯田温泉泊＆山口B級グルメ、山口県立美術館の特別展、桜の瑠璃光寺五重塔、角島大橋ドライブ、元祖瓦そば＆川棚温泉めぐり。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">イラスト</span>
+                  <span class="trip-tag">旅程</span>
+                  <span class="trip-tag">リンク</span>
+                  <span class="trip-tag">PDF</span>
+                  <span class="trip-tag">予算</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- サンプル・テンプレートカード -->
+          <a class="trip-card" href="template/index.html" data-filter-target="trips" data-filter-value="template">
+            <div class="trip-card-thumb">
+              <img src="template/assets/illust-map.svg" alt="テンプレートのイメージ">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-status trip-status--template">テンプレート</span>
+                <span class="trip-card-date">2泊3日・構成サンプル</span>
+              </div>
+              <h3 class="trip-card-title">秋の温泉・家族旅行（見本）</h3>
+              <p class="trip-card-desc">旅程・計画PDF・イラスト・リンク集・シンプル予算の標準レイアウト確認用です。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">旅程</span>
+                  <span class="trip-tag">PDF</span>
+                  <span class="trip-tag">イラスト</span>
+                  <span class="trip-tag">リンク</span>
+                  <span class="trip-tag">予算</span>
+                </div>
+                <span class="trip-open-hint">開く ›</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <p class="portal-empty" id="portal-empty" hidden>
+          この分類の旅行しおりはまだありません。
+        </p>
+      </section>
+
+      <!-- 家族向けのごあんない（折りたたみ） -->
+      <section class="section" id="guide">
+        <details class="info-box">
+          <summary>
+            <span>📖 このポータルのごあんない</span>
+            <span class="budget-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <div class="info-box-body">
+            <ul>
+              <li>一度合言葉を入力したスマホでは、次回からそのまま各しおりを開けます。</li>
+              <li>予約番号や個人を特定できる情報は載せていません。細かい連絡は家族LINEをご確認ください。</li>
+              <li>スマホのブラウザメニューから「ホーム画面に追加」をしておくと、旅行中すぐ開けて便利です。</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>家族の旅行計画共有ポータル（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="shared/app.js"></script>
+  <script>
+    // ポータルの件数表示と絞り込み時の空表示を更新
+    document.addEventListener("DOMContentLoaded", () => {
+      const cards = Array.from(document.querySelectorAll("#trip-list .trip-card"));
+      const upcomingEl = document.getElementById("count-upcoming");
+      const pastEl = document.getElementById("count-past");
+      const emptyEl = document.getElementById("portal-empty");
+
+      if (upcomingEl) {
+        upcomingEl.textContent = cards.filter(
+          (c) => c.getAttribute("data-filter-value") === "upcoming"
+        ).length;
+      }
+      if (pastEl) {
+        pastEl.textContent = cards.filter(
+          (c) => c.getAttribute("data-filter-value") === "past"
+        ).length;
+      }
+
+      const updateEmptyState = () => {
+        if (!emptyEl) return;
+        const visibleCount = cards.filter((c) => !c.hidden).length;
+        emptyEl.hidden = visibleCount > 0;
+      };
+
+      document.querySelectorAll('[data-filter-group="trips"] [data-filter]').forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setTimeout(updateEmptyState, 0);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
