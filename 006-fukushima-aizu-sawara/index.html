@@ -68,52 +68,61 @@
     </nav>
 
     <main>
-      <!-- ② しおりイラスト（後から追加するためのスペースを準備） -->
+      <!-- ② しおりイラスト（タップで拡大） -->
       <section class="section" id="illustrations">
         <div class="section-header">
           <h2 class="section-title">
             <span class="section-title-bar" aria-hidden="true"></span>
             しおりイラスト
           </h2>
-          <p class="section-sub">イラスト追加予定スペース（3枠）</p>
+          <p class="section-sub">タップで大きく表示</p>
         </div>
 
         <div class="thumb-grid thumb-grid--mini thumb-grid--3col">
-          <!-- 枠1：assets/illust-day1-2.jpg を追加後、button + img に差し替え -->
-          <div class="thumb-card thumb-card--placeholder" aria-label="1〜2日目しおりイラスト（準備中）">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-day1-2.jpg"
+            data-title="1〜2日目しおりイラスト（宇都宮餃子・猪苗代・裏磐梯）"
+          >
             <div class="thumb-media thumb-media--mini">
-              <div class="thumb-placeholder">
-                <span class="thumb-placeholder-icon" aria-hidden="true">🖼️</span>
-                <span class="thumb-placeholder-label">イラスト準備中<br>（1〜2日目しおり）</span>
-              </div>
+              <img src="assets/illust-day1-2.jpg" alt="1〜2日目しおりイラスト：宇都宮餃子・猪苗代湖・諸橋近代美術館・五色沼・東山温泉" loading="lazy">
               <span class="thumb-page-badge">1〜2日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
             </div>
             <div class="thumb-caption">宇都宮餃子・猪苗代・裏磐梯</div>
-          </div>
+          </button>
 
-          <!-- 枠2：assets/illust-day3-4.jpg を追加後、button + img に差し替え -->
-          <div class="thumb-card thumb-card--placeholder" aria-label="3〜4日目しおりイラスト（準備中）">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-day3-4.jpg"
+            data-title="3〜4日目しおりイラスト（喜多方・会津・大内宿・佐原）"
+          >
             <div class="thumb-media thumb-media--mini">
-              <div class="thumb-placeholder">
-                <span class="thumb-placeholder-icon" aria-hidden="true">🗺️</span>
-                <span class="thumb-placeholder-label">イラスト準備中<br>（3〜4日目しおり）</span>
-              </div>
+              <img src="assets/illust-day3-4.jpg" alt="3〜4日目しおりイラスト：喜多方朝ラー・鶴ヶ城・大内宿・佐原の街並み" loading="lazy">
               <span class="thumb-page-badge">3〜4日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
             </div>
             <div class="thumb-caption">喜多方・会津・大内宿・佐原</div>
-          </div>
+          </button>
 
-          <!-- 枠3：assets/portal-cover.jpg を追加後、button + img に差し替え -->
-          <div class="thumb-card thumb-card--placeholder" aria-label="旅のイメージイラスト（準備中）">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="旅のイメージイラスト（磐梯山・鶴ヶ城・佐原・餃子）"
+          >
             <div class="thumb-media thumb-media--mini">
-              <div class="thumb-placeholder">
-                <span class="thumb-placeholder-icon" aria-hidden="true">🎨</span>
-                <span class="thumb-placeholder-label">イラスト準備中<br>（ポータルカバー兼用）</span>
-              </div>
+              <img src="assets/portal-cover.jpg" alt="磐梯山と猪苗代湖・鶴ヶ城・小江戸佐原・宇都宮餃子・喜多方ラーメン・ねぎそばの水彩イラスト" loading="lazy">
               <span class="thumb-page-badge">イメージ</span>
+              <span class="thumb-zoom-hint">拡大</span>
             </div>
             <div class="thumb-caption">磐梯山・鶴ヶ城・佐原・餃子</div>
-          </div>
+          </button>
         </div>
       </section>
 
