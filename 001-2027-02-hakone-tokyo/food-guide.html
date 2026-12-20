@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>3万円に近づける食事ポイント特集｜箱根・東京 3泊4日</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">食事ガイドを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される食事ポイント特集サブページ -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <header class="hero" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">食事ポイント特集</span>
+        <a class="hero-back" href="index.html">← しおり本体へ戻る</a>
+      </div>
+      <h1 class="hero-title">3万円に近づける食事ガイド</h1>
+      <p class="hero-meta">
+        <span>🍽 目標予算：¥30,000（2名・4日間）</span>
+        <span>🍺 お酒は各店1杯まで</span>
+      </p>
+      <p class="hero-note">
+        満足度を落とさずに4日間の現地飲食費を¥30,000に近づけるための、具体的な注文のコツと途中調達のポイントをまとめました。
+      </p>
+    </header>
+
+    <!-- クイックナビ -->
+    <nav class="quick-nav" aria-label="食事ガイド内メニュー">
+      <a href="#rules">基本ルール</a>
+      <a href="#hakone-dinner">箱根の晩御飯</a>
+      <a href="#korean-food">韓国料理</a>
+      <a href="#kebab-tacos">タコス・バル</a>
+      <a href="#other-tips">その他コツ</a>
+      <a href="index.html#budget">予算表へ ›</a>
+    </nav>
+
+    <main>
+      <!-- ① 全体ルール -->
+      <section class="section" id="rules">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            3万円に近づける基本ルール
+          </h2>
+          <p class="section-sub">無理なく守る5つの約束</p>
+        </div>
+
+        <div class="pass-card">
+          <strong>💡 満足度を保ったまま予算を抑えるコツ</strong>
+          <ul>
+            <li><strong>お酒は各店1杯まで</strong>：にしんば・スズナリ横丁・コットンクラブ・TGI FRIDAYSで1杯ずつに絞ると大幅節約。</li>
+            <li><strong>シェア前提で頼む</strong>：ケバブ・キンパ・タコスなど、2人で1品を分け合えば色々な味を楽しめてお腹もちょうど良い。</li>
+            <li><strong>コットンクラブはドリンク1杯でもOK</strong>：ワンオーダー制のためフード注文は必須ではありません（小腹が空いたらチーズ1皿をシェア）。</li>
+            <li><strong>羽田空港では軽食を食べない</strong>：上野でのタコスランチ後、そのまま保安検査・搭乗へ。</li>
+            <li><strong>1日目の夕食は「途中調達＋部屋食」</strong>：観光地価格のディナーを避け、小田原駅でお得に揃える。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ② 箱根の晩御飯（1日目夜） -->
+      <section class="section" id="hakone-dinner">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            箱根の晩御飯（2/11 部屋食）
+          </h2>
+          <p class="section-sub">目安 ¥2,500〜¥3,500</p>
+        </div>
+
+        <div class="course-list">
+          <details class="course-card" open>
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">1日目夜</span>
+                  <span class="course-badge course-badge--warm">富士屋ホテル 夕食なしプラン</span>
+                </div>
+                <p class="course-title">小田原駅「ラスカ小田原 1F」＋「PICOT」で部屋食調達</p>
+                <p class="course-sub">宮ノ下周辺は夜閉まる店が多いため、乗り換えの小田原駅で買うのが一番お得で確実</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">おすすめの買い方・組み合わせ</span>
+              <ol class="course-steps">
+                <li><strong>東華軒（ラスカ小田原 1F）</strong>：明治21年創業の老舗駅弁。定番の<strong>「鯛めし」</strong>や<strong>「小鰺押寿司」</strong>は旅情たっぷり。</li>
+                <li><strong>肉処 壱丁田（ラスカ小田原 1F）</strong>：お肉派なら<strong>「牛うま煮＆ステーキ弁当」</strong>や肉系惣菜で満足感アップ。</li>
+                <li><strong>鈴廣かまぼこ・惣菜店（ラスカ小田原 1F）</strong>：名物の板わさ用かまぼこ、焼き鳥・唐揚げ＋部屋飲み用のお酒を調達。</li>
+                <li><strong>PICOT（富士屋ホテル敷地内／〜17:00）</strong>：チェックイン前後に立ち寄り、<strong>クラシックカレーパン</strong>や<strong>アップルパイ</strong>を1〜2個買い足し。</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ③ 韓国料理（3日目夜・4日目朝） -->
+      <section class="section" id="korean-food">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            韓国料理（新大久保）
+          </h2>
+          <p class="section-sub">2食で目安 ¥3,300〜¥4,200</p>
+        </div>
+
+        <div class="course-list">
+          <details class="course-card" open>
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">3日目夜 21:45頃〜</span>
+                  <span class="course-badge course-badge--warm">目安 ¥1,500〜¥2,000</span>
+                </div>
+                <p class="course-title">明洞のり巻き 新大久保店（夜ご飯）</p>
+                <p class="course-sub">コットンクラブ後の遅めディナー。キンパ＋スープをシェアして軽やかに</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">おすすめオーダー</span>
+              <ol class="course-steps">
+                <li><strong>キンパ（1本 ¥700〜¥900前後）</strong>：定番の明洞のり巻きやツナキンパなどを1本頼んで2人でシェア。</li>
+                <li><strong>温かいスープ・麺類を1品シェア</strong>：スンドゥブチゲ、トッポギ、辛ラーメンなどから1品選ぶと夜でも重くなりすぎず温まります。</li>
+                <li><strong>ドリンクはお水・お茶ベース</strong>：ライブで1杯飲んでいるため、ここではお酒を控えると2人で¥1,500〜¥2,000に収まります。</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="course-card" open>
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">4日目朝 08:30〜</span>
+                  <span class="course-badge course-badge--warm">目安 ¥1,800〜¥2,200</span>
+                </div>
+                <p class="course-title">ジョンノソルロンタン 新大久保1号店（朝食）</p>
+                <p class="course-sub">24時間営業。チェックアウト前に温かい牛骨スープで朝ごはん</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">おすすめオーダー</span>
+              <ol class="course-steps">
+                <li><strong>ソルロンタン（各1杯）</strong>：ライス・キムチ付きで1人¥900〜¥1,100前後。塩・胡椒で自分好みに味を整えて楽しめます。</li>
+                <li><strong>サイドメニューは追加しない</strong>：昼にアメ横ケバブ＆タコスが控えているため、朝はスープとご飯だけで十分満足できます。</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ④ タコス・バル（4日目昼） -->
+      <section class="section" id="kebab-tacos">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            根津タコス ／ 下町バル ながおか屋（2/14 昼）
+          </h2>
+          <p class="section-sub">目安 ¥2,700〜¥3,500</p>
+        </div>
+
+        <div class="course-list">
+          <details class="course-card" open>
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">4日目昼 12:30〜13:50</span>
+                  <span class="course-badge course-badge--warm">2店舗から選択</span>
+                </div>
+                <p class="course-title">BINGO TACOS KITCHEN（根津）／ 下町バル ながおか屋（上野）</p>
+                <p class="course-sub">本格手作りタコスか、日曜12時開店の名物ラムチョップ＆スペインバルかを選べる</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">それぞれの特徴＆おすすめオーダー</span>
+              <ol class="course-steps">
+                <li><strong>① BINGO TACOS KITCHEN（根津駅すぐ・11:30〜14:00）</strong>：注文後に1枚ずつ焼くトウモロコシ粉100%の手作りトルティーヤと「カルニータス（豚肉煮込み）」が絶品。タコス数種類をシェア＋ドリンク各1杯で本格派におすすめ。</li>
+                <li><strong>② 下町バル ながおか屋（上野・日曜12:00〜通し営業）</strong>：名物の炭火焼き<strong>「ラムチョップ（タレ・シオ）」</strong>（1本ずつ頼みやすくシェアに最適）＋タパス1〜2品＋ドリンク各1杯（お酒は1杯まで）。</li>
+                <li><strong>ポイント</strong>：BINGO TACOSは日曜の営業状況を直前に確認しておくと安心です。</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ⑤ その他の食事ポイント -->
+      <section class="section" id="other-tips">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            その他の食事ポイント（2日目・3日目）
+          </h2>
+        </div>
+
+        <div class="pass-card">
+          <strong>📝 下北沢・丸の内でのスマートな楽しみ方</strong>
+          <ul>
+            <li><strong>2日目夜｜居酒屋 にしんば</strong>：お酒は各1杯。名物のお刺身盛り合わせ＋おつまみ2〜3品に絞ると¥5,500〜¥6,500前後。</li>
+            <li><strong>2日目夜｜スズナリ横丁</strong>：2軒目は各1杯だけ楽しんで雰囲気を味わう（¥2,000〜¥2,500目安）。</li>
+            <li><strong>3日目昼｜THE FRONT ROOM ＆ 丸の内カフェ</strong>：ブランチは名物フレンチトースト＋ドリンク、午後は丸の内のカフェで1杯ずつ休憩。</li>
+            <li><strong>3日目夜｜コットンクラブ</strong>：ワンオーダー制のため<strong>ドリンク1杯のみでもOK</strong>。つまみたければチーズ1皿を2人でシェア。</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p><a href="index.html">← しおり本体へ戻る</a></p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>東京駅・丸の内ガイド｜箱根・東京 3泊4日</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">東京・丸の内ガイドを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される東京駅・丸の内ガイド -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <header class="hero" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">東京駅・丸の内サブサイト</span>
+        <a class="hero-back" href="index.html">← しおり本体へ戻る</a>
+      </div>
+      <h1 class="hero-title">東京駅・丸の内 1日ガイド</h1>
+      <p class="hero-meta">
+        <span>📅 3日目：2027年2月13日（土）</span>
+        <span>🏛️ 国宝展・皇居・JAZZ</span>
+      </p>
+      <p class="hero-note">
+        丸の内駅舎から皇居東御苑・三の丸尚蔵館、丸の内仲通りのカフェ、KITTEの夜景、コットンクラブまで徒歩で無理なくめぐる1日ガイドです。
+      </p>
+    </header>
+
+    <!-- クイックナビ -->
+    <nav class="quick-nav" aria-label="東京・丸の内ガイド内メニュー">
+      <a href="#route">徒歩ルート</a>
+      <a href="#morning">午前・駅舎</a>
+      <a href="#imperial">皇居・国宝展</a>
+      <a href="#afternoon">仲通り・夜景</a>
+      <a href="#jazz">コットンクラブ</a>
+      <a href="#tokyo-links">マップ集</a>
+    </nav>
+
+    <main>
+      <!-- ① 全体徒歩ルート要点 -->
+      <section class="section" id="route">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            1日の歩き方（すべて徒歩圏内）
+          </h2>
+          <p class="section-sub">丸の内〜皇居｜1日計 約4.5〜5.5km</p>
+        </div>
+
+        <div class="pass-card">
+          <strong>🚶 移動のコツ＆歩行距離の目安（すべて徒歩圏内）</strong>
+          <ul>
+            <li><strong>1日トータル歩行距離：約 4.5〜5.5 km</strong>（駅舎散策 約1.2km／丸ビル〜二重橋〜大手門〜尚蔵館 約1.3km／仲通り散策 約1.3km／KITTE〜TOKIA〜東京駅 約0.9km）。</li>
+            <li><strong>すべて徒歩5〜10分圏内</strong>：東京駅丸の内口・丸ビル・皇居大手門・丸の内仲通り・KITTE・東京ビルTOKIAはすぐ近くで繋がっています。</li>
+            <li><strong>皇居の馬車・馬の確認</strong>：12:05頃の皇居散策前に、宮内庁公式サイトで当日の運行予定をチェックしておくと◎。</li>
+            <li><strong>夕方以降の冷え込み対策</strong>：KITTEガーデン（6F屋外テラス）は風があるため、マフラーや手袋があると安心です。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ② 午前：東京駅・ブランチ -->
+      <section class="section" id="morning">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            午前｜駅舎散策・ブランチ
+          </h2>
+          <p class="section-sub">09:35〜12:00</p>
+        </div>
+
+        <div class="course-list">
+          <details class="course-card" open>
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">09:35〜10:50</span>
+                  <span class="course-badge course-badge--warm">見どころ散策</span>
+                </div>
+                <p class="course-title">東京駅丸の内駅舎・グランスタ東京</p>
+                <p class="course-sub">南北ドーム天井の干支レリーフ、赤レンガ駅舎、行幸通り</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">チェックポイント</span>
+              <ol class="course-steps">
+                <li><strong>丸の内南北ドーム天井</strong>：見上げると干支や鷲の美しい彫刻レリーフが広がります。</li>
+                <li><strong>丸の内駅前広場・行幸通り</strong>：赤レンガ駅舎の正面全体が撮れる定番フォトスポット。</li>
+                <li><strong>グランスタ東京</strong>：駅ナカのショップや限定スイーツを下見（11:00のブランチに向けて食べすぎ注意）。</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="course-card" open>
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">11:00〜12:00</span>
+                  <span class="course-badge course-badge--warm">予約済み・席のみ</span>
+                </div>
+                <p class="course-title">THE FRONT ROOM（丸ビル 1F）</p>
+                <p class="course-sub">11:00予約済み（Webサイトより席のみ予約・2名）</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">楽しみ方</span>
+              <ol class="course-steps">
+                <li>東京駅丸の内南口からすぐの丸ビル1F。</li>
+                <li>名物の<strong>丸の内フレンチトースト</strong>（ホイップバターが絶品）とドリンクでブランチ。</li>
+                <li>12:00頃にお店を出て、そのまま皇居のお堀方面へ歩いて向かいます。</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ③ 昼：皇居東御苑・三の丸尚蔵館 -->
+      <section class="section" id="imperial">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            昼｜皇居東御苑・三の丸尚蔵館
+          </h2>
+          <p class="section-sub">12:05〜14:15</p>
+        </div>
+
+        <div class="course-list">
+          <details class="course-card" open>
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">12:05〜12:55</span>
+                  <span class="course-badge course-badge--warm">お堀〜大手門</span>
+                </div>
+                <p class="course-title">二重橋・皇居東御苑散策</p>
+                <p class="course-sub">入園無料・大手門から入園して三の丸尚蔵館へ</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">散策のポイント</span>
+              <ol class="course-steps">
+                <li>丸ビルから皇居前広場（二重橋）へ出て記念撮影 → お堀沿いを北上して大手門へ向かいます。</li>
+                <li>大手門で手荷物検査を受けて入園（入園票を受け取る）。※移動だけで15〜20分かかるため、13:00予約に遅れないよう本丸広場など奥までは入らず<strong>大手門〜三の丸尚蔵館周辺に絞る</strong>のが安心です。</li>
+                <li><strong>皇居の馬（主馬班）</strong>を見かけたらラッキー。直前に宮内庁サイトで運行予定を確認。</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="course-card" open>
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">13:00〜14:15</span>
+                  <span class="course-badge course-badge--warm">13:00予約・支払済</span>
+                </div>
+                <p class="course-title">皇居三の丸尚蔵館（国宝展）</p>
+                <p class="course-sub">特別展「国宝 動植綵絵 いろどりの世界」</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">鑑賞メモ</span>
+              <ol class="course-steps">
+                <li>大手門からすぐ。アートスペースにて支払い済みの13:00日時指定券を提示して入館。</li>
+                <li>伊藤若冲『動植綵絵』をはじめとする国宝・名品を約1時間15分じっくり鑑賞。</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ④ 午後・夕方：丸の内仲通り・KITTE夜景 -->
+      <section class="section" id="afternoon">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            午後〜夕方｜仲通りカフェ・KITTE夜景
+          </h2>
+          <p class="section-sub">14:30〜18:10</p>
+        </div>
+
+        <div class="course-list">
+          <details class="course-card" open>
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">14:30〜17:15</span>
+                  <span class="course-badge course-badge--warm">街ブラ＆カフェ</span>
+                </div>
+                <p class="course-title">丸の内仲通り・カフェ休憩</p>
+                <p class="course-sub">石畳のショッピングストリートを散策＆午後のティータイム</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">過ごし方</span>
+              <ol class="course-steps">
+                <li>丸の内ブリックスクエア（中庭）や、赤レンガ洋館と緑が美しい<strong>三菱一号館美術館の中庭（一号館広場・入場無料）</strong>、仲通りのショップを散策。</li>
+                <li>歩き疲れたら丸の内のカフェに入って、温かいドリンクでゆっくり休憩。</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="course-card" open>
+            <summary>
+              <div>
+                <div class="course-badges">
+                  <span class="course-badge">17:30〜18:10</span>
+                  <span class="course-badge course-badge--warm">無料展望テラス</span>
+                </div>
+                <p class="course-title">KITTE ガーデン（JPタワー 6F）</p>
+                <p class="course-sub">日没後の東京駅丸の内駅舎ライトアップを一望</p>
+              </div>
+              <span class="day-chevron" aria-hidden="true">▼</span>
+            </summary>
+            <div class="course-body">
+              <span class="course-day-label">夜景ポイント</span>
+              <ol class="course-steps">
+                <li>6F屋上庭園「KITTE ガーデン」は入場無料。</li>
+                <li>ライトアップされた赤レンガ駅舎と新幹線・在来線のホームを上から眺められます。</li>
+                <li>18:10頃に出発すれば、隣の「東京ビルTOKIA」へ徒歩2〜3分で着きます。</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ⑤ 夜：コットンクラブ -->
+      <section class="section" id="jazz">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            夜｜丸の内 コットンクラブ
+          </h2>
+          <p class="section-sub">18:15〜21:15（予約済）</p>
+        </div>
+
+        <div class="pass-card">
+          <strong>🎷 ブレナ・ウィテカー "Be My Valentine"（2ndステージ）</strong>
+          <ul>
+            <li><strong>場所</strong>：東京ビルTOKIA 2F（KITTEから徒歩2〜3分）。</li>
+            <li><strong>時間</strong>：18:15〜18:45 入場・着席（18:30オープン）／19:30開演 〜 21:00頃終演。</li>
+            <li><strong>注文ルール</strong>：ワンオーダー制のため、<strong>ドリンク1杯のみでもOK</strong>（小腹が空いていればチーズ1皿を2人でシェア）。</li>
+            <li><strong>終演後</strong>：東京駅からJR中央線快速などで新宿・新大久保方面へ（明洞のり巻きで夜ご飯）。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ⑥ マップ・公式リンク集 -->
+      <section class="section" id="tokyo-links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            東京駅・丸の内 マップ＆公式リンク
+          </h2>
+        </div>
+
+        <div class="link-grid">
+          <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%A7%85+%E4%B8%B8%E3%81%AE%E5%86%85%E9%A7%85%E8%88%8E" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">🚉</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <p class="link-tile-name">東京駅 丸の内駅舎</p>
+              <p class="link-tile-note">南北ドーム・駅前広場・行幸通り</p>
+            </div>
+          </a>
+          <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=THE+FRONT+ROOM+%E4%B8%B8%E3%83%93%E3%83%AB" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">☕</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <p class="link-tile-name">THE FRONT ROOM</p>
+              <p class="link-tile-note">丸ビル1F（11:00予約済）</p>
+            </div>
+          </a>
+          <a class="link-tile" href="https://www.kunaicho.go.jp/" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">🐎</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <p class="link-tile-name">宮内庁公式サイト</p>
+              <p class="link-tile-note">皇居の馬・東御苑の開園確認</p>
+            </div>
+          </a>
+          <a class="link-tile" href="https://shozokan.nich.go.jp/" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">🏛️</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <p class="link-tile-name">皇居三の丸尚蔵館</p>
+              <p class="link-tile-note">13:00予約済・国宝 動植綵絵</p>
+            </div>
+          </a>
+          <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E3%81%AE%E5%86%85%E4%BB%B2%E9%80%9A%E3%82%8A" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">🛍️</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <p class="link-tile-name">丸の内仲通り</p>
+              <p class="link-tile-note">街ブラ・午後のカフェ休憩</p>
+            </div>
+          </a>
+          <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=KITTE+%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">🌃</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <p class="link-tile-name">KITTE ガーデン</p>
+              <p class="link-tile-note">JPタワー6F・東京駅夜景</p>
+            </div>
+          </a>
+          <a class="link-tile" href="https://www.cottonclubjapan.co.jp/jp/sp/artists/brenna-whitaker-270213/" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">🎷</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <p class="link-tile-name">丸の内 コットンクラブ</p>
+              <p class="link-tile-note">東京ビルTOKIA 2F（18:30開場）</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p><a href="index.html">← しおり本体へ戻る</a></p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

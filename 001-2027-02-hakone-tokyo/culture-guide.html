@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>皇居・若冲・ターナー・箱根 教養ガイド｜箱根・東京 3泊4日</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">教養ガイドを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される教養・美術ガイド -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <header class="hero" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">教養・美術・歴史ガイド</span>
+        <a class="hero-back" href="index.html">← しおり本体へ戻る</a>
+      </div>
+      <h1 class="hero-title">皇居・若冲・ターナー・箱根を知る</h1>
+      <p class="hero-meta">
+        <span>🏯 江戸城と皇居</span>
+        <span>🎨 若冲とターナー</span>
+        <span>🏔️ 箱根・富士屋ホテル</span>
+      </p>
+      <p class="hero-note">
+        旅先で出会う名建築や名画をより深く味わうための、歴史・技法・見どころの解説集です。各イラストはタップで拡大できます。
+      </p>
+    </header>
+
+    <!-- クイックナビ -->
+    <nav class="quick-nav" aria-label="教養ガイド内メニュー">
+      <a href="#imperial-palace">皇居・江戸城</a>
+      <a href="#jakuchu">伊藤若冲</a>
+      <a href="#turner">ターナー</a>
+      <a href="#hakone-heritage">箱根・富士屋ホテル</a>
+    </nav>
+
+    <main>
+      <!-- ① 皇居・皇居東御苑 -->
+      <section class="section" id="imperial-palace">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            1. 皇居・皇居東御苑（江戸城の記憶）
+          </h2>
+          <p class="section-sub">2/13 昼散策</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini" style="margin-bottom: 14px;">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="culture"
+            data-src="assets/culture-imperial.jpg"
+            data-title="皇居 大手門とお堀・松の石垣"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/culture-imperial.jpg" alt="皇居 大手門とお堀のイラスト" loading="lazy">
+              <span class="thumb-page-badge">皇居</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">皇居・大手門とお堀（タップで拡大）</div>
+          </button>
+        </div>
+
+        <div class="pass-card">
+          <strong>🏯 江戸城の正門から本丸跡へ</strong>
+          <ul>
+            <li><strong>江戸城から皇居へ</strong>：徳川将軍家の居城であった江戸城の本丸・二の丸・三の丸跡が、現在の皇居東御苑として公開されています。</li>
+            <li><strong>大手門と石垣の積み方</strong>：入園する「大手門」は、かつて参勤交代の大名たちが登城した正門です。天守台や石垣は、時代や防御上の重要度によって自然石を積む「野面積み」から精巧に加工した「切込接（きりこみはぎ）」まで変化し、築城技術の粋が見られます。</li>
+            <li><strong>二重橋（皇居正門）</strong>：一般に手前の「皇居正門石橋」と奥の「皇居正門鉄橋」の総称として親しまれ、お堀の松と石垣の景観は東京を象徴する風景です。</li>
+            <li><strong>皇居の馬（主馬班）</strong>：信任状捧呈式などで使われる馬車列の馬が皇居内で飼育されており、時間帯によっては苑内や周辺でその姿を見ることができます。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ② 伊藤若冲『動植綵絵』 -->
+      <section class="section" id="jakuchu">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            2. 伊藤若冲『動植綵絵』（三の丸尚蔵館）
+          </h2>
+          <p class="section-sub">2/13 13:00鑑賞</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini" style="margin-bottom: 14px;">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="culture"
+            data-src="assets/culture-jakuchu.jpg"
+            data-title="伊藤若冲『動植綵絵』をイメージした細密花鳥画イラスト"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/culture-jakuchu.jpg" alt="伊藤若冲 動植綵絵風の細密花鳥画イラスト" loading="lazy">
+              <span class="thumb-page-badge">若冲</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">細密花鳥画の世界（タップで拡大）</div>
+          </button>
+        </div>
+
+        <div class="pass-card">
+          <strong>🦚 江戸の奇想の絵師・若冲の祈りと超絶技巧</strong>
+          <ul>
+            <li><strong>伊藤若冲（1716–1800）</strong>：京都・錦小路の青物問屋「枡屋」の長男として生まれ、40歳で家督を弟に譲って画業に専念しました。</li>
+            <li><strong>『動植綵絵（どうしょくさいえ）』全30幅</strong>：京都・相国寺の釈迦三尊像の左右を飾るため、約10年を費やして描かれた大作です。すべての生き物が仏の教えのもとで輝く世界を表し、明治時代に相国寺から皇室へ献納されました。</li>
+            <li><strong>見どころ①「裏彩色（うらざいしき）」</strong>：絹の表面だけでなく裏面からも岩絵具や染料を塗り重ねることで、光が透過したような深い発色と立体感を生み出しています。</li>
+            <li><strong>見どころ②「筋目描き」と色彩</strong>：墨の滲みを利用して羽や花びらの境目に細い白い線を残す技法や、高価な天然岩絵具（群青・朱・胡粉など）を惜しみなく使った発色は、250年以上経った今も鮮やかです。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ③ J.M.W. ターナー -->
+      <section class="section" id="turner">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            3. J.M.W. ターナー（光と大気の画家）
+          </h2>
+          <p class="section-sub">2/14 国立西洋美術館</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini" style="margin-bottom: 14px;">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="culture"
+            data-src="assets/culture-turner.jpg"
+            data-title="J.M.W. ターナー風の光と霧・海景イラスト"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/culture-turner.jpg" alt="ターナー風の光と大気の風景画イラスト" loading="lazy">
+              <span class="thumb-page-badge">ターナー</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">光と大気の風景研究（タップで拡大）</div>
+          </button>
+        </div>
+
+        <div class="pass-card">
+          <strong>🌅 19世紀イギリス・ロマン主義から印象派への架け橋</strong>
+          <ul>
+            <li><strong>「光の画家」ターナー（1775–1851）</strong>：イギリスのロマン主義を代表する風景画家。海や嵐、霧、朝焼けといった自然の移ろいを、圧倒的な光と色彩のうねりで描きました。</li>
+            <li><strong>「崇高（Sublime）」の美学</strong>：単なる美しい景色ではなく、人間の力を超えた自然の壮大さや畏怖（嵐の海や燃えるような夕日）を画面に封じ込めようとした点が革新的です。</li>
+            <li><strong>印象派への影響</strong>：物の輪郭線をくっきり描く従来の絵画から離れ、光・空気・水蒸気そのものを絵具の重なりで表現した手法は、のちにクロード・モネらフランス印象派の画家たちに深い衝撃を与えました。</li>
+            <li><strong>国立西洋美術館の常設展で</strong>：松方幸次郎コレクションを核とする常設展では、ロマン主義からバルビゾン派、そしてモネやルノワールへと繋がる「光と風景表現の系譜」を辿ることができます。</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ④ 箱根・富士屋ホテル -->
+      <section class="section" id="hakone-heritage">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            4. 箱根・富士屋ホテル（明治のリゾート建築と歴史）
+          </h2>
+          <p class="section-sub">2/11–12 滞在</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini" style="margin-bottom: 14px;">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="culture"
+            data-src="assets/culture-hakone.jpg"
+            data-title="箱根・宮ノ下のクラシックホテル木造建築と富士山・芦ノ湖"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/culture-hakone.jpg" alt="箱根のクラシックホテルと芦ノ湖・富士山のイラスト" loading="lazy">
+              <span class="thumb-page-badge">箱根</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">クラシック建築と冬の箱根（タップで拡大）</div>
+          </button>
+        </div>
+
+        <div class="pass-card">
+          <strong>🏛️ 明治11年創業・日本クラシックホテルの原点</strong>
+          <ul>
+            <li><strong>箱根の地形と歴史</strong>：約40万年前からの火山活動で形成されたカルデラ（芦ノ湖や大涌谷）と豊富な温泉地。江戸時代には東海道最大の難所「箱根峠」と箱根関所が置かれ、明治以降は外国人避暑地・保養地として開かれました。</li>
+            <li><strong>富士屋ホテルの誕生（1878年）</strong>：創業者・山口仙之助が外国人専用の本格的リゾートホテルとして宮ノ下に開業。ヘレン・ケラー、チャップリン、ジョン・レノンなど数多くの歴史的人物が滞在しました。</li>
+            <li><strong>和洋折衷の建築美（登録有形文化財）</strong>：明治・大正・昭和初期に建てられた本館・西洋館・花御殿・食堂棟などが連なり、社寺建築を思わせる唐破風（からはふ）の屋根と洋風ホテルの意匠が見事に調和しています。</li>
+            <li><strong>館内散策の楽しみ</strong>：柱や欄間、天井の細やかな木彫り装飾や、日本最古級のリゾートホテルとしての歴史資料展示も見応えがあります。</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p><a href="index.html">← しおり本体へ戻る</a></p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

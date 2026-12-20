@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>全旅行 比較＆ソート表｜家族の旅行しおり</title>
+  <link rel="icon" href="shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="shared/style.css">
+  <style>
+    .cmp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 16px}
+    .cmp-stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:12px 14px;box-shadow:var(--shadow-sm)}
+    .cmp-stat-label{display:block;font-size:.75rem;color:var(--text-muted)}
+    .cmp-stat-value{display:block;font-size:1.15rem;font-weight:700;color:var(--accent-dark);margin-top:2px}
+    .cmp-stat-sub{display:block;font-size:.72rem;color:var(--text-muted)}
+    .cmp-search{flex:1 1 200px;min-width:160px;padding:8px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);font:inherit;background:var(--surface);color:var(--text)}
+    .cmp-search:focus,.compare-select:focus{outline:2px solid var(--accent);outline-offset:1px}
+    .cmp-reset{padding:8px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text-muted);font:inherit;cursor:pointer}
+    .cmp-reset:hover{background:var(--surface-soft)}
+    .cmp-badge{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:99px;font-size:.68rem;font-weight:700;vertical-align:middle}
+    .cmp-badge--low{background:var(--accent-soft);color:var(--accent-dark)}
+    .cmp-badge--high{background:var(--warm-soft);color:var(--warm)}
+    .cmp-empty{text-align:center;padding:28px;color:var(--text-muted)}
+    .compare-table tbody tr:hover{background:var(--surface-soft)}
+    .compare-table thead th{position:sticky;top:0;z-index:1}
+    @media (max-width:720px){
+      .compare-table thead{display:none}
+      .compare-table,.compare-table tbody,.compare-table tr,.compare-table td{display:block;width:100%}
+      .compare-table tr{margin:0 0 12px;border:1px solid var(--border);border-radius:var(--radius-md);background:var(--surface);padding:8px 12px}
+      .compare-table td{border:0;padding:4px 0}
+      .compare-table td[data-label]::before{content:attr(data-label)"：";color:var(--text-muted);font-size:.75rem}
+    }
+    @media print{.compare-controls,.lock-btn,.footer-nav{display:none}}
+  </style>
+</head>
+<body>
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">比較表を開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap page-wrap--wide" hidden>
+
+    <header class="hero" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">横断比較ガイド｜全9プラン（国内・海外）</span>
+        <a class="hero-back" href="index.html">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">全旅行 比較＆ソート表</h1>
+      <p class="hero-note">
+        ポータルに掲載しているすべての旅行（具体化・計画案・済）を一覧で比較できます。見出しのクリックや下のソートメニューから、<strong>予算・日数・時期・旅ID・分類</strong>で自由に並び替えられます。
+      </p>
+    </header>
+
+    <main>
+      <section class="section" id="compare-section">
+        <div class="cmp-stats" id="cmp-stats" aria-live="polite"></div>
+
+        <div class="compare-controls">
+          <div class="filter-pills" id="status-filter-bar" role="tablist" aria-label="分類で絞り込み" style="margin-bottom: 0;">
+            <button type="button" class="pill-btn is-active" data-status-filter="all">すべて（9件）</button>
+            <button type="button" class="pill-btn" data-status-filter="concrete">具体化（2件）</button>
+            <button type="button" class="pill-btn" data-status-filter="idea">計画案（6件）</button>
+            <button type="button" class="pill-btn" data-status-filter="done">済（1件）</button>
+          </div>
+
+          <div class="compare-control-row">
+            <div class="compare-sort-group">
+              <label for="sort-key-select" class="compare-sort-label">並び替え：</label>
+              <select id="sort-key-select" class="compare-select">
+                <option value="id">旅ID順（001〜009）</option>
+                <option value="budgetMin">概算予算（下限）</option>
+                <option value="budgetMax">概算予算（上限）</option>
+                <option value="perMin">1人あたり予算（下限）</option>
+                <option value="days">日数（日帰り〜7日間）</option>
+                <option value="date">時期順（確定日・目安）</option>
+                <option value="status">分類順（具体化 → 計画案 → 済）</option>
+                <option value="people">人数（1名 / 2名 / 3名）</option>
+              </select>
+              <button type="button" id="sort-dir-btn" class="compare-dir-btn" data-dir="asc">▲ 昇順</button>
+            </div>
+            <input type="search" id="cmp-search" class="cmp-search" placeholder="キーワード検索（例：温泉、バリ、ドライブ）" aria-label="キーワード検索">
+            <button type="button" id="cmp-reset" class="cmp-reset">リセット</button>
+            <span id="compare-visible-count" class="compare-count">表示中: 9件</span>
+          </div>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table" id="compare-table">
+            <caption class="sr-only" style="position:absolute;left:-9999px">全旅行の比較表</caption>
+            <thead>
+              <tr>
+                <th><button type="button" class="compare-th-btn is-sorted" data-sort-key="id">旅ID <span class="compare-sort-ind">▲</span></button></th>
+                <th><button type="button" class="compare-th-btn" data-sort-key="status">分類 <span class="compare-sort-ind">↕</span></button></th>
+                <th>旅行タイトル（クリックでしおりへ）</th>
+                <th><button type="button" class="compare-th-btn" data-sort-key="date">時期・日程 <span class="compare-sort-ind">↕</span></button></th>
+                <th><button type="button" class="compare-th-btn" data-sort-key="days">日数 <span class="compare-sort-ind">↕</span></button></th>
+                <th><button type="button" class="compare-th-btn" data-sort-key="people">人数 <span class="compare-sort-ind">↕</span></button></th>
+                <th>主な移動手段</th>
+                <th><button type="button" class="compare-th-btn" data-sort-key="budgetMin">概算予算目安 <span class="compare-sort-ind">↕</span></button></th>
+                <th><button type="button" class="compare-th-btn" data-sort-key="perMin">1人あたり <span class="compare-sort-ind">↕</span></button></th>
+              </tr>
+            </thead>
+            <tbody id="compare-tbody">
+              <tr data-id="1" data-status="concrete" data-status-rank="1" data-date="20270211" data-days="4" data-people="2" data-budget-min="243500" data-budget-max="243500">
+                <td><span class="trip-id">001</span></td>
+                <td><span class="trip-status trip-status--concrete">具体化</span></td>
+                <td>
+                  <a class="compare-title-link" href="001-2027-02-hakone-tokyo/index.html">箱根・東京 3泊4日 冬の旅</a>
+                  <span class="compare-note">富士屋ホテル＆箱根周遊、下北沢、丸の内JAZZ、上野アート</span>
+                </td>
+                <td>2027/2/11〜14</td>
+                <td>3泊4日</td>
+                <td>2名</td>
+                <td>飛行機＋電車・箱根フリーパス</td>
+                <td class="compare-price">¥243,500<span class="compare-note">2名合計</span></td>
+              </tr>
+
+              <tr data-id="2" data-status="concrete" data-status-rank="1" data-date="20270326" data-days="2" data-people="3" data-budget-min="45850" data-budget-max="57350">
+                <td><span class="trip-id">002</span></td>
+                <td><span class="trip-status trip-status--concrete">具体化</span></td>
+                <td>
+                  <a class="compare-title-link" href="002-2027-03-yamaguchi-tsunoshima/index.html">山口・角島・川棚温泉 1泊2日ドライブ旅</a>
+                  <span class="compare-note">湯田温泉泊、山口県立美術館、桜の瑠璃光寺、角島大橋、瓦そば</span>
+                </td>
+                <td>2027/3/26〜27</td>
+                <td>1泊2日</td>
+                <td>3名</td>
+                <td>マイカー（ドライブ）</td>
+                <td class="compare-price">¥45,850〜¥57,350<span class="compare-note">3名合計</span></td>
+              </tr>
+
+              <tr data-id="3" data-status="done" data-status-rank="3" data-date="20261212" data-days="1" data-people="3" data-budget-min="25800" data-budget-max="34120">
+                <td><span class="trip-id">003</span></td>
+                <td><span class="trip-status trip-status--done">済</span></td>
+                <td>
+                  <a class="compare-title-link" href="003-2026-12-fukuoka-christmas/index.html">福岡クリスマス 日帰りドライブ旅</a>
+                  <span class="compare-note">博多ポートタワー、水たき長野、アート巡り、イルミ、吉野ヶ里温泉</span>
+                </td>
+                <td>2026/12/12（済）</td>
+                <td>日帰り</td>
+                <td>3名</td>
+                <td>マイカー（ドライブ）</td>
+                <td class="compare-price">¥25,800〜¥34,120<span class="compare-note">3名合計</span></td>
+              </tr>
+
+              <tr data-id="4" data-status="idea" data-status-rank="2" data-date="20280115" data-days="1" data-people="3" data-budget-min="29000" data-budget-max="40500">
+                <td><span class="trip-id">004</span></td>
+                <td><span class="trip-status trip-status--idea">計画案</span></td>
+                <td>
+                  <a class="compare-title-link" href="004-2028-01-shimonoseki-sarakurayama/index.html">下関フグ・B級グルメ＆皿倉山夜景・温泉の旅</a>
+                  <span class="compare-note">関門連絡船、天然とらふぐ＆B級グルメ6選、皿倉山夜景、温泉</span>
+                </td>
+                <td>2028/1月目安</td>
+                <td>日帰り</td>
+                <td>3名</td>
+                <td>マイカー＋関門連絡船</td>
+                <td class="compare-price">¥29,000〜¥40,500<span class="compare-note">3名合計</span></td>
+              </tr>
+
+              <tr data-id="5" data-status="idea" data-status-rank="2" data-date="99990101" data-days="5" data-people="1" data-budget-min="69000" data-budget-max="91000">
+                <td><span class="trip-id">005</span></td>
+                <td><span class="trip-status trip-status--idea">計画案</span></td>
+                <td>
+                  <a class="compare-title-link" href="005-gunma-tochigi-ueno/index.html">群馬・栃木・上野 一人旅</a>
+                  <span class="compare-note">伊香保温泉、高崎・前橋アート、桐生、栃木蔵の街、上野美術館</span>
+                </td>
+                <td>時期未定（3連休前夜発）</td>
+                <td>4泊5日</td>
+                <td>1名</td>
+                <td>Jetstar＋鉄道・自転車</td>
+                <td class="compare-price">¥69,000〜¥91,000<span class="compare-note">1名合計</span></td>
+              </tr>
+
+              <tr data-id="6" data-status="idea" data-status-rank="2" data-date="20270501" data-days="4" data-people="2" data-budget-min="174000" data-budget-max="258000">
+                <td><span class="trip-id">006</span></td>
+                <td><span class="trip-status trip-status--idea">計画案</span></td>
+                <td>
+                  <a class="compare-title-link" href="006-fukushima-aizu-sawara/index.html">福島・会津＆栃木・佐原 旅のしおり</a>
+                  <span class="compare-note">宇都宮餃子、諸橋近代美術館、五色沼、喜多方朝ラー、大内宿、佐原</span>
+                </td>
+                <td>4月下旬〜11月上旬推奨</td>
+                <td>3泊4日</td>
+                <td>2名</td>
+                <td>Jetstar＋レンタカー（約715km）</td>
+                <td class="compare-price">¥174,000〜¥258,000<span class="compare-note">2名合計</span></td>
+              </tr>
+
+              <tr data-id="7" data-status="idea" data-status-rank="2" data-date="20270401" data-days="5" data-people="2" data-budget-min="190000" data-budget-max="320000">
+                <td><span class="trip-id">007</span></td>
+                <td><span class="trip-status trip-status--idea">計画案</span></td>
+                <td>
+                  <a class="compare-title-link" href="007-vietnam-danang/index.html">ベトナム・ダナン 4泊5日 徹底比較＆旅程</a>
+                  <span class="compare-note">ハン川周辺4連泊、ホイアン日帰り、五行山、スパ＆シーフード</span>
+                </td>
+                <td>3月〜5月 乾季推奨</td>
+                <td>4泊5日</td>
+                <td>2名</td>
+                <td>国際線1回乗継（VN/UO等）＋Grab</td>
+                <td class="compare-price">¥240,000〜¥320,000<span class="compare-note">LCC案 ¥190,000〜¥260,000</span></td>
+              </tr>
+
+              <tr data-id="8" data-status="idea" data-status-rank="2" data-date="20291228" data-days="7" data-people="2" data-budget-min="590000" data-budget-max="1116000">
+                <td><span class="trip-id">008</span></td>
+                <td><span class="trip-status trip-status--idea">計画案</span></td>
+                <td>
+                  <a class="compare-title-link" href="008-2029-12-cairns/index.html">年末年始ケアンズ 2ケース徹底比較＆旅程</a>
+                  <span class="compare-note">キュランダ、パロネラパーク、年越し花火、グリーン島（JQ vs SQ）</span>
+                </td>
+                <td>2029/12/28〜1/3</td>
+                <td>6泊7日</td>
+                <td>2名</td>
+                <td>国際線（JQ成田経由 / SQ SIN経由）</td>
+                <td class="compare-price">¥590,000〜¥1,116,000<span class="compare-note">A:59〜89.1万 / B:73.2〜111.6万</span></td>
+              </tr>
+
+              <tr data-id="9" data-status="idea" data-status-rank="2" data-date="20270601" data-days="6" data-people="2" data-budget-min="248000" data-budget-max="483000">
+                <td><span class="trip-id">009</span></td>
+                <td><span class="trip-status trip-status--idea">計画案</span></td>
+                <td>
+                  <a class="compare-title-link" href="009-indonesia-bali/index.html">バリ島 4泊6日 2ケース徹底比較＆旅程</a>
+                  <span class="compare-note">ヌサドゥア＆ウブド分泊（SQ） vs ヌサドゥア4連泊（LCC）</span>
+                </td>
+                <td>4月〜10月 乾季推奨</td>
+                <td>4泊6日</td>
+                <td>2名</td>
+                <td>国際線（SQ / チェジュ航空）＋専用車</td>
+                <td class="compare-price">¥248,000〜¥483,000<span class="compare-note">B:24.8〜37.6万 / A:33.8〜48.3万</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="index.html">← ポータルに戻る</a>
+      </div>
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="shared/app.js"></script>
+  <script>
+    (function () {
+      const tbody = document.getElementById("compare-tbody");
+      const sortSelect = document.getElementById("sort-key-select");
+      const dirBtn = document.getElementById("sort-dir-btn");
+      const countEl = document.getElementById("compare-visible-count");
+      const thButtons = document.querySelectorAll(".compare-th-btn");
+      const statusButtons = document.querySelectorAll("[data-status-filter]");
+
+      if (!tbody) return;
+
+      const searchEl = document.getElementById("cmp-search");
+      const resetBtn = document.getElementById("cmp-reset");
+      const statsEl = document.getElementById("cmp-stats");
+      const yen = (n) => "¥" + Math.round(n).toLocaleString("ja-JP");
+      const labels = ["旅ID", "分類", "旅行タイトル", "時期", "日数", "人数", "移動手段", "予算", "1人あたり"];
+
+      // 1人あたり予算を自動計算して列を追加、モバイル用ラベル付与
+      Array.from(tbody.querySelectorAll("tr")).forEach((row) => {
+        const ppl = Number(row.dataset.people);
+        const mn = Number(row.dataset.budgetMin);
+        const mx = Number(row.dataset.budgetMax);
+        row.dataset.perMin = Math.round(mn / ppl);
+        row.dataset.perMax = Math.round(mx / ppl);
+        const td = document.createElement("td");
+        td.className = "compare-price";
+        td.textContent = mn === mx ? yen(mn / ppl) : yen(mn / ppl) + "〜" + yen(mx / ppl);
+        row.appendChild(td);
+        Array.from(row.children).forEach((c, i) => { if (i > 2) c.dataset.label = labels[i]; });
+        row.dataset.search = row.textContent.replace(/\s+/g, " ").toLowerCase();
+      });
+
+      const emptyRow = document.createElement("tr");
+      emptyRow.hidden = true;
+      emptyRow.innerHTML = '<td colspan="9" class="cmp-empty">条件に合う旅行がありません</td>';
+
+      function renderStats(rows) {
+        if (!statsEl) return;
+        if (!rows.length) { statsEl.innerHTML = ""; return; }
+        const by = (k, f) => rows.reduce((a, b) => (f(Number(b.dataset[k]), Number(a.dataset[k])) ? b : a));
+        const low = by("perMin", (x, y) => x < y);
+        const high = by("perMax", (x, y) => x > y);
+        const short = by("days", (x, y) => x < y);
+        const long = by("days", (x, y) => x > y);
+        const t = (r) => r.querySelector(".compare-title-link").textContent;
+        const id = (r) => r.querySelector(".trip-id").textContent;
+        const card = (l, v, s) => '<div class="cmp-stat"><span class="cmp-stat-label">' + l + '</span><span class="cmp-stat-value">' + v + '</span><span class="cmp-stat-sub">' + s + '</span></div>';
+        statsEl.innerHTML =
+          card("1人あたり最安", yen(low.dataset.perMin) + "〜", id(low) + " " + t(low)) +
+          card("1人あたり最高", "〜" + yen(high.dataset.perMax), id(high) + " " + t(high)) +
+          card("最短", short.children[4].textContent, id(short) + " " + t(short)) +
+          card("最長", long.children[4].textContent, id(long) + " " + t(long));
+      }
+
+      let currentSortKey = "id";
+      let currentDir = "asc";
+      let currentStatus = "all";
+
+      function getSortValue(row, key) {
+        switch (key) {
+          case "id":
+            return Number(row.dataset.id);
+          case "status":
+            return Number(row.dataset.statusRank);
+          case "date":
+            return Number(row.dataset.date);
+          case "days":
+            return Number(row.dataset.days);
+          case "people":
+            return Number(row.dataset.people);
+          case "budgetMin":
+            return Number(row.dataset.budgetMin);
+          case "budgetMax":
+            return Number(row.dataset.budgetMax);
+          case "perMin":
+            return Number(row.dataset.perMin);
+          default:
+            return Number(row.dataset.id);
+        }
+      }
+
+      function applySortAndFilter() {
+        const rows = Array.from(tbody.querySelectorAll("tr[data-id]"));
+
+        rows.sort((a, b) => {
+          const valA = getSortValue(a, currentSortKey);
+          const valB = getSortValue(b, currentSortKey);
+          if (valA !== valB) {
+            return currentDir === "asc" ? valA - valB : valB - valA;
+          }
+          return Number(a.dataset.id) - Number(b.dataset.id);
+        });
+
+        let visibleCount = 0;
+        const shown = [];
+        const q = searchEl ? searchEl.value.trim().toLowerCase() : "";
+        rows.forEach((row) => {
+          const match = (currentStatus === "all" || row.dataset.status === currentStatus) && (!q || row.dataset.search.includes(q));
+          if (match) shown.push(row);
+          row.hidden = !match;
+          if (match) visibleCount++;
+          tbody.appendChild(row);
+        });
+        tbody.appendChild(emptyRow);
+        emptyRow.hidden = visibleCount > 0;
+        renderStats(shown);
+
+        if (countEl) {
+          countEl.textContent = "表示中: " + visibleCount + "件";
+        }
+
+        if (sortSelect && sortSelect.value !== currentSortKey) {
+          sortSelect.value = currentSortKey;
+        }
+        if (dirBtn) {
+          dirBtn.dataset.dir = currentDir;
+          dirBtn.textContent = currentDir === "asc" ? "▲ 昇順" : "▼ 降順";
+        }
+
+        thButtons.forEach((btn) => {
+          const key = btn.getAttribute("data-sort-key");
+          const ind = btn.querySelector(".compare-sort-ind");
+          const isSorted = key === currentSortKey;
+          btn.classList.toggle("is-sorted", isSorted);
+          if (ind) {
+            ind.textContent = isSorted ? (currentDir === "asc" ? "▲" : "▼") : "↕";
+          }
+        });
+      }
+
+      thButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const key = btn.getAttribute("data-sort-key");
+          if (currentSortKey === key) {
+            currentDir = currentDir === "asc" ? "desc" : "asc";
+          } else {
+            currentSortKey = key;
+            currentDir = "asc";
+          }
+          applySortAndFilter();
+        });
+      });
+
+      if (sortSelect) {
+        sortSelect.addEventListener("change", () => {
+          currentSortKey = sortSelect.value;
+          applySortAndFilter();
+        });
+      }
+
+      if (dirBtn) {
+        dirBtn.addEventListener("click", () => {
+          currentDir = currentDir === "asc" ? "desc" : "asc";
+          applySortAndFilter();
+        });
+      }
+
+      statusButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentStatus = btn.getAttribute("data-status-filter");
+          statusButtons.forEach((b) => b.classList.toggle("is-active", b === btn));
+          applySortAndFilter();
+        });
+      });
+
+      if (searchEl) searchEl.addEventListener("input", applySortAndFilter);
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          currentSortKey = "id"; currentDir = "asc"; currentStatus = "all";
+          if (searchEl) searchEl.value = "";
+          statusButtons.forEach((b) => b.classList.toggle("is-active", b.getAttribute("data-status-filter") === "all"));
+          applySortAndFilter();
+        });
+      }
+
+      applySortAndFilter();
+    })();
+  </script>
+</body>
+</html>
