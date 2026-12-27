@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>岡山・直島・広島 美術館めぐり 2泊3日｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-idea">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（計画案の配色テーマ） -->
+    <header class="hero hero--idea" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 014｜計画案・自家用車ドライブ（2泊3日 夫婦旅）</span>
+        <a class="hero-back" href="../index.html#group-idea">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">岡山・直島・広島 美術館めぐり<br>2泊3日 旅のしおり</h1>
+      <p class="hero-meta">
+        <span>📅 2泊3日（時期検討中／月曜休館回避推奨）</span>
+        <span>🚗 マイカー（山陽道一筆書きドライブ）＋ 宇野〜直島フェリー</span>
+        <span>👥 2名（夫婦旅）</span>
+      </p>
+      <p class="hero-note">
+        自家用車で九州・山陽方面から西から東へ（または東から西へ）一筆書きで走れる美術館満喫コースです。移動距離と鑑賞時間のバランスを取りながら、大竹（下瀬美術館）・広島市内、倉敷・岡山の名門美術館、そしてフェリーで渡るアートの島・直島を巡ります。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#transport">車・フェリー</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#candidates">立ち寄り候補</a>
+      <a href="#notes">注意点</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算</a>
+      <a href="#todo">ToDo</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-hiroshima-shimose.jpg"
+            data-title="1日目イメージ（広島・大竹 下瀬美術館・ひろしま美術館）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-hiroshima-shimose.jpg" alt="瀬戸内海沿いの下瀬美術館と広島の美術館のイメージイラスト" loading="lazy">
+              <span class="thumb-page-badge">1日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">広島・大竹 下瀬美術館</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="全体イメージ（下瀬美術館・倉敷美観地区・宇野港〜直島フェリー）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.jpg" alt="下瀬美術館・倉敷大原美術館・瀬戸内海フェリーを描いた水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">全体・2〜3日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">倉敷・直島・下瀬アート旅</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 基本ルートと自家用車・フェリーの考え方 -->
+      <section class="section" id="transport">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            基本ルートと自家用車・フェリーの考え方
+          </h2>
+          <p class="section-sub">一筆書きドライブ＋宇野港フェリー</p>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item" open>
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚗 一筆書きルート ＆ ⛴️ 直島フェリー航送</span>
+                <span class="budget-right">
+                  <span class="budget-amount">マイカー周遊</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">一筆書きルート（西→東、または東→西）</span>
+                    <span class="budget-detail-note">九州方面から山陽自動車道などを利用して先に大竹・広島へ入り、そこから東へ進みつつ岡山（倉敷・岡山市・宇野港）からフェリーで直島へ渡る流れにすると、戻りの無駄を減らしやすくなります（逆順も可）。</span>
+                  </div>
+                  <span class="budget-detail-price">山陽道経由</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">直島への車の航送（宇野港 ⇄ 宮浦港）</span>
+                    <span class="budget-detail-note">宇野港の直島行きフェリー乗り場から四国汽船・宮浦港へフェリーで渡れます。島内での車の乗船枠や駐車場利用、宇野港へ駐車しての徒歩・バス・レンタサイクル併用など、訪問時期の混雑度に合わせて選択すると安心です。</span>
+                  </div>
+                  <span class="budget-detail-price">四国汽船利用</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ④ 旅程（2泊3日・自家用車周遊モデル） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            2泊3日 スケジュール案（自家用車周遊モデル）
+          </h2>
+          <p class="section-sub">タップで各日を開閉</p>
+        </div>
+
+        <!-- 1日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">1日目</span>
+              <span class="day-date">大竹・広島エリアの美術館めぐり 〜 山陽道で岡山・倉敷方面へ</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午前〜昼過ぎ</span>
+                <span class="timeline-tag">美術館・昼食</span>
+              </div>
+              <p class="timeline-title">大竹「下瀬美術館」／ 広島市内「ひろしま美術館」</p>
+              <p class="timeline-memo">山陽道・大竹IC近くで瀬戸内海を望む「下瀬美術館」、または広島市中心部の「ひろしま美術館」（印象派〜日本近現代美術）を鑑賞し、周辺で昼食をとります。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午後</span>
+                <span class="timeline-tag">美術館・庭園</span>
+              </div>
+              <p class="timeline-title">広島県立美術館</p>
+              <p class="timeline-memo">縮景園に隣接する広島県立美術館へ移動し、企画展や所蔵作品・庭園などを鑑賞します（金曜日は開館時間が長めの設定があるため夕方寄ることも可能）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">夕方〜夜</span>
+                <span class="timeline-tag" data-type="stay">移動・宿泊1泊目</span>
+              </div>
+              <p class="timeline-title">山陽道で岡山県（倉敷・岡山市周辺）へ移動・チェックイン</p>
+              <p class="timeline-memo">高速道路で岡山県へ移動し、翌朝の移動に便利な倉敷・岡山市周辺の宿泊先へチェックインします。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">2日目</span>
+              <span class="day-date">岡山の美術館（大原美術館）＆ 宇野港から直島へ</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">朝〜午前</span>
+                <span class="timeline-tag">美術館・散策</span>
+              </div>
+              <p class="timeline-title">大原美術館 ＆ 倉敷美観地区</p>
+              <p class="timeline-memo">1930年開館の日本最古級の私立美術館「大原美術館」で西洋近代美術や日本の近現代作品を鑑賞し、倉敷美観地区周辺で昼食。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午後〜夜</span>
+                <span class="timeline-tag" data-type="stay">フェリー・宿泊2泊目</span>
+              </div>
+              <p class="timeline-title">宇野港 ➔ フェリーで直島へ</p>
+              <p class="timeline-memo">宇野港へ向かい、フェリーで直島（宮浦港）へ渡って島内のアートや景観を堪能します（直島宿泊または宇野・岡山市周辺へ戻って宿泊）。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 3日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">3日目</span>
+              <span class="day-date">岡山市内の美術館 〜 帰路へ</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午前</span>
+                <span class="timeline-tag">美術館</span>
+              </div>
+              <p class="timeline-title">岡山県立美術館（林原美術館・オリエント美術館等）</p>
+              <p class="timeline-memo">岡山ゆかりの作品や多様な展覧会を楽しめる岡山県立美術館や、好みに合わせて林原美術館・岡山市立オリエント美術館を巡ります。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午後〜夜</span>
+                <span class="timeline-tag" data-type="move">帰路</span>
+              </div>
+              <p class="timeline-title">昼食・お土産選び ➔ 自家用車で帰着</p>
+              <p class="timeline-memo">岡山エリアで昼食とお土産選びを済ませ、山陽自動車道経由で帰路につきます。</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- ⑤ 立ち寄り候補（広島・大竹・岡山・直島） -->
+      <section class="section" id="candidates">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            立ち寄り候補（美術館・アート拠点）
+          </h2>
+          <p class="section-sub">広島（大竹）・岡山・直島エリア</p>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🌊 下瀬美術館（広島県大竹市）</h3>
+              <span class="review-card-sub">坂茂氏設計・瀬戸内海沿い</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                瀬戸内海と宮島を望むロケーションに建ち、水盤やカラフルな可動展示室などの建築そのものも見どころ。雛人形・近代絵画・ガラス工芸や庭園「エミール・ガレの庭」も楽しめます。
+              </li>
+              <li>
+                山陽道・大竹ICや広島市内からアクセスしやすく、組み込みやすい立地です（※なお、竹原市の「たけはら美術館」は閉館しているため下瀬美術館がおすすめ候補です）。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🏺 林原美術館 ＆ オリエント美術館（岡山市）</h3>
+              <span class="review-card-sub">伝統工芸・歴史資料</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>林原美術館：</strong>甲冑・刀剣・能装束・漆芸品など伝統工芸や歴史的コレクションが中心。特別展や展示替えの確認が有効です。
+              </li>
+              <li>
+                <strong>岡山市立オリエント美術館：</strong>西アジア・オリエント地域の考古・美術資料を体系的に紹介（月曜休館などの休館日要確認）。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🏝️ 直島町（宮浦港・直島港ターミナル周辺）</h3>
+              <span class="review-card-sub">瀬戸内・現代アートの島</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                瀬戸内海の島に建築と現代アートが溶け込むエリア。四国汽船・宮浦港や直島港ターミナルを拠点に、徒歩・バス・車等を組み合わせて巡ります。
+              </li>
+              <li>
+                人気の美術館や鑑賞施設は事前予約・時間指定が必要になる場合があるため、早めの確認が欠かせません。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑥ 注意点 -->
+      <section class="section" id="notes">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅の注意点
+          </h2>
+          <p class="section-sub">休館日・フェリー・滞在時間・冬季海況</p>
+        </div>
+
+        <div class="review-stack">
+          <article class="review-card review-card--improve">
+            <div class="review-card-head">
+              <h3 class="review-card-title">⚠️ 計画・移動時の4大チェックポイント</h3>
+              <span class="review-card-sub">無理のない鑑賞プランのために</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>美術館の休館日と事前予約：</strong>岡山県内の美術館の多くは<strong>月曜日が休館日</strong>となっているケースが多く、直島の施設や人気企画展は事前予約制・日時指定制になることがあります。行きたい館の休館日と予約要否を最優先で確認してください。
+              </li>
+              <li>
+                <strong>フェリーの運航ダイヤと車両乗船：</strong>宇野港〜直島間のフェリーは便数や車両積載数に限りがあります。自家用車を載せるか、宇野港周辺に駐車して乗船するかを含め、運航時刻表を事前に確認してください。
+              </li>
+              <li>
+                <strong>2泊3日の移動距離と滞在時間：</strong>広島〜岡山〜宇野〜直島を自家用車でつなぐと走行距離が長くなります。美術館は1館あたり1.5〜2時間程度を見込み、「詰め込みすぎず、見たい館を厳選する」ことが満足度につながります。
+              </li>
+              <li>
+                <strong>冬季の天候・海況・道路状況：</strong>12月〜3月頃は瀬戸内海でも風が強まりフェリー運航に影響が出ることがあるほか、山間部や高速道路の路面状況にも注意が必要です。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑦ リンク集 -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">Googleマップ・案内</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="hiroshima">広島・大竹</button>
+          <button type="button" class="pill-btn" data-filter="okayama">倉敷・岡山</button>
+          <button type="button" class="pill-btn" data-filter="naoshima">宇野港・直島</button>
+        </div>
+
+        <!-- 広島・大竹 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="hiroshima">
+          <h3 class="link-category-title">🌊 広島・大竹エリア</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJORIHrAzLWjURg3IDgkEzI58" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌊</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">下瀬美術館（大竹市）</p>
+                <p class="link-tile-note">坂茂氏設計・水盤＆可動展示室</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJK3HPk327WjURYX3Mbfgw-3s" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ひろしま美術館</p>
+                <p class="link-tile-note">印象派〜日本近現代美術・中庭</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJI-WaP6mYWjURbd8H0XTZ7e0" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🖼️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">広島県立美術館</p>
+                <p class="link-tile-note">縮景園隣接・金曜夕方開館延長あり</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 倉敷・岡山 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="okayama">
+          <h3 class="link-category-title">🏛️ 倉敷・岡山エリア</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJVVXFlUdWUTUR0eP250FshZ0" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏛️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">大原美術館（倉敷）</p>
+                <p class="link-tile-note">1930年開館・西洋近代＆美観地区</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJy3HCIjoGVDURZOeZhpubbcM" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🖼️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">岡山県立美術館</p>
+                <p class="link-tile-note">岡山ゆかりの作家作品・3日目候補</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJjWbeOzAGVDURx7jI51Mv7-o" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⚔️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">林原美術館</p>
+                <p class="link-tile-note">武具・能装束・漆芸品コレクション</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJd5d5pzAGVDUR1xlyKM0NKsg" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏺</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">岡山市立オリエント美術館</p>
+                <p class="link-tile-note">西アジア・オリエント考古美術</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 宇野港・直島 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="naoshima">
+          <h3 class="link-category-title">⛴️ 宇野港・直島エリア</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJnVlWsXHwUzURHvvppfz9prA" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⚓</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">宇野港（直島行きフェリー）</p>
+                <p class="link-tile-note">四国汽船宇野支店・乗り場目安</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJlcKds9fvUzURHNYAwBALjb8" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛴️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">四国汽船 宮浦港（直島）</p>
+                <p class="link-tile-note">直島港ターミナル・島内アート拠点</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ7XUFs7bxUzURxXGF6z4IH64" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏝️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">直島町（Googleマップ）</p>
+                <p class="link-tile-note">島全体がアートの舞台</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑧ シンプル予算（夫婦2名合計・2泊3日・自家用車利用） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            予算目安（夫婦2名合計・2泊3日・自家用車）
+          </h2>
+          <p class="section-sub">項目をタップで内訳表示</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">ご夫婦2名 合計予算目安（2泊3日）</span>
+          <span class="budget-summary-total">¥83,000〜¥195,000</span>
+          <span class="budget-summary-meta">1名あたり目安 ¥41,500〜¥97,500（宿泊ランク・走行距離・直島車両航送有無で変動）</span>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🛣️ 高速道路料金・ガソリン代（2名分合計）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥20,000〜¥45,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 23%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">自家用車 山陽道往復・周辺走行</span>
+                    <span class="budget-detail-note">出発地やETC割引・走行距離により変動</span>
+                  </div>
+                  <span class="budget-detail-price">¥20,000〜¥45,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">⛴️ フェリー運賃（宇野〜直島）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥3,000〜¥15,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 6%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">旅客2名分＋車両航送有無で変動</span>
+                    <span class="budget-detail-note">宇野港駐車＋旅客のみか、車を載せるかで変動</span>
+                  </div>
+                  <span class="budget-detail-price">¥3,000〜¥15,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🏨 宿泊費（2泊・2名1室）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥40,000〜¥90,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 47%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">倉敷・岡山・直島（夕朝食付または朝食付目安）</span>
+                    <span class="budget-detail-note">直島泊か本土側（宇野・岡山・倉敷）泊かで変動</span>
+                  </div>
+                  <span class="budget-detail-price">¥40,000〜¥90,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🎨 美術館入館料・アート鑑賞費（2名分）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥5,000〜¥15,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 7%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">下瀬・ひろしま・広島県立・大原・直島・岡山各館</span>
+                    <span class="budget-detail-note">企画展や直島の鑑賞施設数により変動</span>
+                  </div>
+                  <span class="budget-detail-price">¥5,000〜¥15,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🍽 食事代・カフェ・お土産（2名分）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥15,000〜¥30,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 17%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">3日間の昼食・喫茶・お土産購入費</span>
+                    <span class="budget-detail-note">広島・倉敷美観地区・岡山グルメ等</span>
+                  </div>
+                  <span class="budget-detail-price">¥15,000〜¥30,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ⑨ 事前確認 ToDo チェックリスト -->
+      <section class="section" id="todo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            事前確認 ToDo
+          </h2>
+          <p class="section-sub" data-todo-count="014-hiroshima-kurashiki-naoshima">済 0 / 5</p>
+        </div>
+
+        <div class="todo-card">
+          <ul class="todo-grid todo-grid--stack" data-todo-list="014-hiroshima-kurashiki-naoshima">
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="museum-holidays-check">
+                <span class="todo-body">
+                  <span class="todo-text">訪問したい美術館（下瀬・大原・直島・岡山各館）の休館日と予約要否を確認</span>
+                  <span class="todo-note">月曜休館が多いため、訪問曜日に合わせて時間割を調整</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="naoshima-ticket-reserve">
+                <span class="todo-body">
+                  <span class="todo-text">直島の人気美術館・鑑賞施設のWEB事前予約・日時指定を確保</span>
+                  <span class="todo-note">フェリーの到着時刻に合わせて予約枠を選定</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="ferry-uno-naoshima">
+                <span class="todo-body">
+                  <span class="todo-text">宇野港〜宮浦港フェリーの運航時刻表＆車両航送の有無を決定</span>
+                  <span class="todo-note">車を載せるか、宇野港周辺へ駐車して旅客乗船＋バス/自転車にするか検討</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="hotels-2nights">
+                <span class="todo-body">
+                  <span class="todo-text">2泊分の宿手配（倉敷・岡山周辺 ／ 直島島内または宇野周辺）</span>
+                  <span class="todo-note">駐車場有無と2日目のフェリー乗り場への距離を考慮</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="select-priority-museums">
+                <span class="todo-body">
+                  <span class="todo-text">1館あたり1.5〜2時間目安で、最優先で回る美術館を厳選</span>
+                  <span class="todo-note">詰め込みすぎを防ぎ、ゆとりある鑑賞時間を確保</span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>
