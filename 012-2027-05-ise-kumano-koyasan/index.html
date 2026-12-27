@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>2027年GW 伊勢神宮・熊野三山・高野山 4泊5日｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-idea">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（計画案の配色テーマ） -->
+    <header class="hero hero--idea" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 012｜計画案・2027年GW（4泊5日 夫婦ドライブ）</span>
+        <a class="hero-back" href="../index.html#group-idea">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">2027年GW 伊勢神宮・熊野三山・高野山<br>4泊5日 旅のしおり</h1>
+      <p class="hero-meta">
+        <span>📅 2027年5月2日(日)〜5月6日(木)［5/6有給1日取得］</span>
+        <span>✈️ LCCオープンジョー（中部IN・関空OUT）＋ 乗り捨てレンタカー（約440〜480km）</span>
+        <span>👥 2名（夫婦旅）</span>
+      </p>
+      <p class="hero-note">
+        往復交通費はLCCオープンジョー手配（往路：福岡→中部国際空港／復路：関西国際空港→福岡）を採用し、宿泊は1〜3泊目を駅前ビジネスホテルや温泉宿＋地元外食、4泊目を高野山宿坊の標準和室（2食付）に最適化。聖地巡礼と宿坊体験をしっかり満喫しながら、コストと体験価値を両立した紀伊半島縦断プランです。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#transport">交通・車</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#notes">注意点</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算</a>
+      <a href="#todo">ToDo</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini thumb-grid--3col">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-ise-kumano.jpg"
+            data-title="1〜3日目イメージ（伊勢神宮・熊野三山・那智の滝）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-ise-kumano.jpg" alt="伊勢神宮の宇治橋・紀伊半島の海食崖・那智の滝と大斎原のイメージイラスト" loading="lazy">
+              <span class="thumb-page-badge">1〜3日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">伊勢神宮・熊野三山めぐり</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-koyasan.jpg"
+            data-title="4〜5日目イメージ（高野龍神スカイライン・高野山宿坊と奥之院）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-koyasan.jpg" alt="高野龍神スカイライン・根本大塔・宿坊と奥之院杉並木のイメージイラスト" loading="lazy">
+              <span class="thumb-page-badge">4〜5日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">龍神スカイライン・高野山宿坊</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="旅のイメージイラスト（伊勢神宮・熊野那智・高野山）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.jpg" alt="伊勢神宮・那智の滝・高野山根本大塔を描いた水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">イメージ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">伊勢神宮・熊野三山・高野山</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ LCCオープンジョー手配と走行距離の設計 -->
+      <section class="section" id="transport">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            LCCオープンジョー手配と走行距離の設計
+          </h2>
+          <p class="section-sub">5日間合計 約440〜480km（1日約65〜155km）</p>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item" open>
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">✈️ LCCオープンジョー ＆ 🚗 乗り捨てレンタカー設計</span>
+                <span class="budget-right">
+                  <span class="budget-amount">総走行 約 440〜480 km</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">往路（5/2日）：福岡空港 ➔ 中部国際空港（セントレア）</span>
+                    <span class="budget-detail-note">Jetstar / Peach / 早割便。空港でレンタカーを受取り、伊勢湾岸道・東名阪道経由で伊勢へ直行（名古屋駅発より近く約105km・約1時間30分）。</span>
+                  </div>
+                  <span class="budget-detail-price">約 105 km</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">復路（5/6木・平日）：関西国際空港 ➔ 福岡空港</span>
+                    <span class="budget-detail-note">高野山から京奈和道・阪和道経由で関空へ下山して乗り捨て返却（約65km・約1時間20分）。GW明け平日のため運賃が下がりやすく、新大阪より運転距離も約20km短縮できます。</span>
+                  </div>
+                  <span class="budget-detail-price">約 65 km</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">5日間の移動バランス</span>
+                    <span class="budget-detail-note">1日あたり約65〜155kmに分散した無理のない紀伊半島縦断ルートです。</span>
+                  </div>
+                  <span class="budget-detail-price">計 440〜480 km</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ④ 旅程（2027年5月2日〜5月6日 日別詳細スケジュール） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            2027年5月2日(日)〜5月6日(木) 日別スケジュール
+          </h2>
+          <p class="section-sub">タップで各日を開閉</p>
+        </div>
+
+        <!-- 1日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">1日目：5月2日(日)</span>
+              <span class="day-date">中部国際空港入り・伊勢神宮（外宮）＆ おかげ横丁（約105km）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午前〜昼過ぎ</span>
+                <span class="timeline-tag" data-type="move">フライト・移動</span>
+              </div>
+              <p class="timeline-title">福岡空港発 ➔ 中部国際空港 ➔ 伊勢市へ南下（約105km・約1.5〜2時間）</p>
+              <p class="timeline-memo">午前便でセントレアへ到着し、レンタカーを受取。伊勢湾岸道・東名阪道・伊勢道経由で伊勢市へ南下します。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:30 〜 17:00</span>
+                <span class="timeline-tag">参拝・食べ歩き</span>
+              </div>
+              <p class="timeline-title">伊勢神宮・外宮（豊受大神宮）＆ おかげ横丁・おはらい町</p>
+              <p class="timeline-memo">外宮参拝後、おかげ横丁で伊勢うどんや赤福などの昼食・食べ歩き（※内宮参拝は翌朝7時台に回し、駐車場待ち渋滞を回避）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">17:30 〜 夜</span>
+                <span class="timeline-tag" data-type="stay">宿泊・1泊目</span>
+              </div>
+              <p class="timeline-title">伊勢市駅前・松阪周辺 ビジネスホテル宿泊</p>
+              <p class="timeline-memo">駐車場無料（または提携あり）のビジネスホテルへチェックイン。夕食は駅周辺の居酒屋や松阪牛・郷土料理店で自由に楽しみます。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">2日目：5月3日(月・祝)</span>
+              <span class="day-date">早朝の伊勢神宮（内宮）〜 紀伊半島南下（約155km）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">07:00 〜 08:30</span>
+                <span class="timeline-tag">GW早朝参拝</span>
+              </div>
+              <p class="timeline-title">伊勢神宮・内宮（皇大神宮）</p>
+              <p class="timeline-memo">朝7時台に内宮へ到着し、宇治橋〜正宮まで静かな神域を参拝。早朝なら内宮駐車場もスムーズに入庫できます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:00 〜 13:30</span>
+                <span class="timeline-tag" data-type="move">ドライブ・昼食</span>
+              </div>
+              <p class="timeline-title">紀勢道・熊野尾鷲道路 ➔ 鬼ヶ城・花の窟神社</p>
+              <p class="timeline-memo">無料区間中心の自動車道で紀伊半島東岸を南下。海食崖「鬼ヶ城」や「花の窟神社」に立ち寄り、熊野〜新宮でめはり寿司等の昼食。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:00 〜 16:30</span>
+                <span class="timeline-tag" data-type="stay">参拝・宿泊2泊目</span>
+              </div>
+              <p class="timeline-title">熊野速玉大社・神倉神社 ➔ 新宮・勝浦ホテル泊</p>
+              <p class="timeline-memo">「熊野速玉大社」と巨石信仰の「神倉神社」を参拝後、新宮駅・紀伊勝浦駅周辺のビジネスホテルへ。夕食は地元店で名物の生マグロ料理を堪能。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 3日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">3日目：5月4日(火・祝)</span>
+              <span class="day-date">熊野那智大社・那智の滝 ＆ 熊野本宮大社（約75〜115km）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:00 〜 10:30</span>
+                <span class="timeline-tag">参拝</span>
+              </div>
+              <p class="timeline-title">熊野那智大社・青岸渡寺・那智の滝</p>
+              <p class="timeline-memo">那智山道路の渋滞を避けるため朝8時前に現地入りし、熊野那智大社・青岸渡寺・落差133mの那智の滝を参拝します。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:30 〜 15:30</span>
+                <span class="timeline-tag">参拝・温泉</span>
+              </div>
+              <p class="timeline-title">熊野本宮大社・大斎原 ＆ 湯の峰・川湯温泉立ち寄り</p>
+              <p class="timeline-memo">熊野川沿い（国道168号）を北上し昼食後、「熊野本宮大社」と日本一の大鳥居「大斎原」を参拝。公衆浴場や日帰り湯で温泉も楽しめます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:00 〜 夜</span>
+                <span class="timeline-tag" data-type="stay">宿泊・3泊目</span>
+              </div>
+              <p class="timeline-title">湯の峰・渡瀬の温泉宿 または 紀伊田辺ホテル泊</p>
+              <p class="timeline-memo">湯の峰・渡瀬のリーズナブルな温泉宿、または西へ約40km（約50分）の紀伊田辺駅周辺ビジネスホテル（翌日の龍神スカイライン入口）に宿泊します。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 4日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">4日目：5月5日(水・祝)</span>
+              <span class="day-date">高野龍神スカイライン絶景ドライブ ＆ 高野山宿坊泊（約100〜120km）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:30 〜 12:30</span>
+                <span class="timeline-tag" data-type="move">絶景ドライブ</span>
+              </div>
+              <p class="timeline-title">高野龍神スカイライン・ごまさんスカイタワー・龍神温泉</p>
+              <p class="timeline-memo">新緑の紀伊山地を縦断する絶景スカイラインを北上。ごまさんスカイタワーや龍神温泉周辺で休憩・昼食をとります。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:30 〜 16:30</span>
+                <span class="timeline-tag">拝観</span>
+              </div>
+              <p class="timeline-title">高野山：壇上伽藍 ＆ 総本山 金剛峯寺</p>
+              <p class="timeline-memo">標高800mの高野山へ到着後、根本大塔がそびえる「壇上伽藍」と石庭・襖絵で知られる「金剛峯寺」を拝観します。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">17:00 〜 夜</span>
+                <span class="timeline-tag" data-type="stay">宿泊・4泊目</span>
+              </div>
+              <p class="timeline-title">高野山 宿坊宿泊（標準和室・2食付）</p>
+              <p class="timeline-memo">バス・トイレ共同の標準和室（大浴場利用）を選ぶことで、GWでも2名2.8万〜3.8万円前後に抑えつつ、精進料理と宿坊体験を満喫できます。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 5日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">5日目：5月6日(木・平日)</span>
+              <span class="day-date">高野山・朝の勤行 ＆ 奥之院参拝 〜 関西国際空港から帰路（約65km）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">06:00 〜 08:00</span>
+                <span class="timeline-tag">宿坊体験</span>
+              </div>
+              <p class="timeline-title">宿坊 朝の勤行・精進朝食</p>
+              <p class="timeline-memo">宿坊本堂での朝の勤行（お勤め）に参加後、精進朝食をいただきます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:30 〜 11:00</span>
+                <span class="timeline-tag">参拝</span>
+              </div>
+              <p class="timeline-title">高野山 奥之院（一の橋 〜 弘法大師御廟）</p>
+              <p class="timeline-memo">GW明けの平日（5/6木）ならではの静寂の中、樹齢数百年超の杉並木（往復約4km・徒歩約1.5〜2時間）を歩き弘法大師御廟を参拝します。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:30 〜 13:30</span>
+                <span class="timeline-tag" data-type="move">昼食・下山</span>
+              </div>
+              <p class="timeline-title">高野山内 精進ランチ・お土産 ➔ 下山（国道480号・京奈和道）</p>
+              <p class="timeline-memo">名物の生胡麻豆腐などの昼食とお土産購入を済ませ、関西国際空港へ向けて下山します（約65kmと近いため移動に余裕があります）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:30 〜 夜</span>
+                <span class="timeline-tag" data-type="move">帰路</span>
+              </div>
+              <p class="timeline-title">関西国際空港 レンタカー返却 ➔ LCC便にて福岡空港 帰着</p>
+              <p class="timeline-memo">関空でレンタカーを乗り捨て返却し、夕方のLCC便（Peach / Jetstar）で福岡空港へ帰着します。</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- ⑤ 実行時の注意点 -->
+      <section class="section" id="notes">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            LCC・GWドライブ実行の注意点
+          </h2>
+          <p class="section-sub">手荷物・給油・夕食予約・早期手配</p>
+        </div>
+
+        <div class="review-stack">
+          <article class="review-card review-card--improve">
+            <div class="review-card-head">
+              <h3 class="review-card-title">⚠️ 4大チェックポイント</h3>
+              <span class="review-card-sub">GW混雑と山間部対策</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>LCCの手荷物と座席指定は予約時に同時購入：</strong>4泊5日分の衣類・お土産を入れるスーツケースは「受託手荷物20kg×1個を夫婦で共有」とし、予約時に並び席指定と合わせて事前購入してください（空港当日追加は割高になります）。
+              </li>
+              <li>
+                <strong>山間部走行前の満タン給油：</strong>3日目〜4日目の「本宮〜高野龍神スカイライン〜高野山」間はガソリンスタンドが極めて少ないため、新宮・勝浦・本宮または紀伊田辺で<strong>必ず満タン給油してから山道に入ってください</strong>。
+              </li>
+              <li>
+                <strong>外食夕食（1〜3日目）の事前予約：</strong>GW期間中の伊勢・新宮・勝浦・紀伊田辺の居酒屋や郷土料理店は満席になりやすいため、ホテル予約と同時に夕食の候補店も予約しておくと安心です。
+              </li>
+              <li>
+                <strong>発売開始直後の早期予約：</strong>LCCの2027年夏ダイヤ（例年2026年12月〜2027年1月発売）および高野山宿坊の標準和室・乗り捨てレンタカーは早期に埋まるため、発売開始直後の手配を推奨します。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑥ リンク集 -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">公式サイト・案内</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="ise">伊勢神宮</button>
+          <button type="button" class="pill-btn" data-filter="kumano">熊野三山</button>
+          <button type="button" class="pill-btn" data-filter="koya">高野山・航空</button>
+        </div>
+
+        <!-- 伊勢神宮 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="ise">
+          <h3 class="link-category-title">⛩️ 伊勢神宮・おかげ横丁</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.isejingu.or.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛩️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">伊勢神宮（外宮・内宮）</p>
+                <p class="link-tile-note">参拝時間・駐車場混雑情報</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://okageyokocho.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍡</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">おかげ横丁</p>
+                <p class="link-tile-note">1日目・伊勢うどんや赤福等</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 熊野三山 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="kumano">
+          <h3 class="link-category-title">🌊 熊野三山・周辺スポット</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://kumanohayatama.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛩️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">熊野速玉大社・神倉神社</p>
+                <p class="link-tile-note">2日目・新宮エリア参拝</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://kumanonachitaisha.or.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">💧</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">熊野那智大社・那智の滝</p>
+                <p class="link-tile-note">3日目朝8時前着推奨</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.hongutaisha.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛩️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">熊野本宮大社・大斎原</p>
+                <p class="link-tile-note">3日目・湯の峰温泉立ち寄り</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 高野山・航空 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="koya">
+          <h3 class="link-category-title">🏯 高野山・宿坊・LCC</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.koyasan.or.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏯</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">高野山真言宗 総本山金剛峯寺</p>
+                <p class="link-tile-note">壇上伽藍・金剛峯寺・奥之院</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://shukubo.net/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏮</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">高野山宿坊協会</p>
+                <p class="link-tile-note">4泊目・標準和室（2食付）予約</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.flypeach.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">✈️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">Peach（ピーチ）</p>
+                <p class="link-tile-note">福岡⇄中部・関空 オープンジョー</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.jetstar.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">✈️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">Jetstar（ジェットスター）</p>
+                <p class="link-tile-note">福岡⇄中部・関空 オープンジョー</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑦ シンプル予算（ご夫婦2名合計・4泊5日） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            予算目安（ご夫婦2名合計・4泊5日）
+          </h2>
+          <p class="section-sub">項目をタップで内訳表示</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">ご夫婦2名 合計予算目安（4泊5日）</span>
+          <span class="budget-summary-total">¥218,000〜¥323,000</span>
+          <span class="budget-summary-meta">1名あたり目安 ¥109,000〜¥161,500（LCC発売時期・宿・外食内容により変動）</span>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">✈️ 往復航空券（LCCオープンジョー・2名分）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥40,000〜¥64,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 19%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">福岡→中部 ／ 関空→福岡（Peach / Jetstar）</span>
+                    <span class="budget-detail-note">受託手荷物20kg×1個共有＋並び席指定込み想定</span>
+                  </div>
+                  <span class="budget-detail-price">¥40,000〜¥64,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚗 現地レンタカー・乗り捨て・高速・燃料</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥48,000〜¥65,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 21%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">中部受取〜関空返却（5日間・乗り捨て料込）</span>
+                    <span class="budget-detail-note">約440〜480km走行分の燃料・高速代含む</span>
+                  </div>
+                  <span class="budget-detail-price">¥48,000〜¥65,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🏨 宿泊費（4泊・2名1室）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥74,000〜¥109,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 34%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">1〜3泊目：駅前ビジネスホテル・湯の峰温泉宿 ／ 4泊目：高野山宿坊標準和室（2食付）</span>
+                    <span class="budget-detail-note">宿坊はバス・トイレ共同の標準和室で2.8万〜3.8万円前後</span>
+                  </div>
+                  <span class="budget-detail-price">¥74,000〜¥109,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">⛩️ 拝観料・祈祷・各所駐車場代（2名分）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥6,000〜¥10,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 3%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">壇上伽藍・金剛峯寺・各所駐車場等</span>
+                    <span class="budget-detail-note">公衆浴場・日帰り入浴料含む</span>
+                  </div>
+                  <span class="budget-detail-price">¥6,000〜¥10,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🍽 食事代・お土産</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥50,000〜¥75,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 23%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">昼食5回＋外食夕食3回（伊勢・新宮/勝浦・本宮/田辺）・お土産</span>
+                    <span class="budget-detail-note">松阪牛・生マグロ・めはり寿司・精進ランチ・赤福・生胡麻豆腐等</span>
+                  </div>
+                  <span class="budget-detail-price">¥50,000〜¥75,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ⑧ 事前確認 ToDo チェックリスト -->
+      <section class="section" id="todo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            事前確認 ToDo
+          </h2>
+          <p class="section-sub" data-todo-count="012-2027-05-ise-kumano-koyasan">済 0 / 5</p>
+        </div>
+
+        <div class="todo-card">
+          <ul class="todo-grid todo-grid--stack" data-todo-list="012-2027-05-ise-kumano-koyasan">
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="lcc-openjaw-2027">
+                <span class="todo-body">
+                  <span class="todo-text">LCC夏ダイヤ発売直後に航空券手配（福岡→中部 ／ 関空→福岡）</span>
+                  <span class="todo-note">受託手荷物20kg×1個共有＋並び席指定を同時に購入</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="koyasan-shukubo">
+                <span class="todo-body">
+                  <span class="todo-text">4泊目：高野山宿坊の標準和室（2食付）を早期予約</span>
+                  <span class="todo-note">GW期間のため発売開始直後の確保が安全</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="rentacar-oneway">
+                <span class="todo-body">
+                  <span class="todo-text">乗り捨てレンタカー予約（5/2 中部国際空港受取 ➔ 5/6 関空返却）</span>
+                  <span class="todo-note">ETC車載器・免責補償込みで手配</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="hotels-1to3">
+                <span class="todo-body">
+                  <span class="todo-text">1〜3泊目の宿予約（伊勢・新宮/勝浦・湯の峰または紀伊田辺）</span>
+                  <span class="todo-note">駐車場無料または提携駐車場ありの宿を選定</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="gw-dinner-reserve">
+                <span class="todo-body">
+                  <span class="todo-text">1〜3日目の外食夕食店（伊勢・勝浦マグロ・田辺等）を事前予約</span>
+                  <span class="todo-note">GWは満席になりやすいため宿手配と同時に予約</span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>
