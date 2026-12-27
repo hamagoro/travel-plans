@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>青森ねぶた祭・青森県立美術館・十和田市現代美術館 2泊3日｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-idea">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（計画案の配色テーマ） -->
+    <header class="hero hero--idea" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 013｜計画案・2028年8月（2泊3日 夫婦旅／2ケース比較）</span>
+        <a class="hero-back" href="../index.html#group-idea">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">青森ねぶた祭・青森県立美術館・<br>十和田市現代美術館 旅のしおり</h1>
+      <p class="hero-meta">
+        <span>📅 2028年8月6日(日)〜8月8日(火)モデル（8月第1日曜＋有給2日／2027年は8/1〜3可）</span>
+        <span>✈️ 空路直結（ケース1）または 空路＋東北新幹線（ケース2）＋ レンタカー</span>
+        <span>👥 2名（夫婦旅・大型ねぶた夜間運行1回＋2大美術館・奥入瀬なし）</span>
+      </p>
+      <p class="hero-note">
+        青森ねぶた祭（毎年8月2日〜7日）期間中の土曜は第1土曜出勤日にあたるため、「8月第1日曜（休日）＋月・火（有給2日）」で組むのが最適解です。特に2028年8月6日(日)〜8日(火)は、初日夜に受賞ねぶた決定後の最高潮の夜間運行を鑑賞し、3日目（火曜）に月曜休館を避けて十和田市現代美術館を巡れる理想的な配置です。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#cases">2ケース比較</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#notes">特徴・注意点</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算比較</a>
+      <a href="#todo">ToDo</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini thumb-grid--3col">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-nebuta-aomori.jpg"
+            data-title="1・2日目イメージ（青森県立美術館・青森ねぶた祭・古川市場）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-nebuta-aomori.jpg" alt="青森県立美術館・青森ねぶた祭・古川市場のイメージイラスト" loading="lazy">
+              <span class="thumb-page-badge">1・2日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">青森県立美術館＆ねぶた祭</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-towada.jpg"
+            data-title="2・3日目イメージ（十和田・古牧温泉と十和田市現代美術館）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-towada.jpg" alt="十和田の温泉宿と十和田市現代美術館・官庁街通りのイメージイラスト" loading="lazy">
+              <span class="thumb-page-badge">2・3日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">古牧温泉＆十和田市現代美術館</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="旅のイメージイラスト（青森ねぶた・青森県立美術館・十和田市現代美術館）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.jpg" alt="青森ねぶた・青森県立美術館・十和田市現代美術館を描いた水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">イメージ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">ねぶた祭＆2大美術館</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 福岡・九州発着の2つの交通ケース比較 -->
+      <section class="section" id="cases">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            1. 福岡・九州発着の2つの交通ケース比較
+          </h2>
+          <p class="section-sub">快適重視（空路直結） vs 節約重視（空路＋新幹線）</p>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>比較項目</th>
+                <th>【ケース1】空路直結・快適重視プラン</th>
+                <th>【ケース2】交通費圧縮・節約重視プラン</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>往復ルート</strong></td>
+                <td>福岡空港 ⇄ 羽田・伊丹等 ⇄ 青森空港IN／三沢空港（または青森空港）OUT</td>
+                <td>福岡空港 ⇄ 羽田（早割）または成田（LCC）＋ 東北新幹線 新青森駅IN／七戸十和田駅OUT</td>
+              </tr>
+              <tr>
+                <td><strong>往復交通費目安（2名分）</strong></td>
+                <td class="compare-price">約 ¥110,000〜¥155,000</td>
+                <td class="compare-price">約 ¥75,000〜¥110,000<span class="compare-note">約3.5万〜5万円安</span></td>
+              </tr>
+              <tr>
+                <td><strong>現地レンタカー総走行距離</strong></td>
+                <td>約 140〜170km<span class="compare-note">三沢空港返却時 約115km</span></td>
+                <td>約 110〜130km<span class="compare-note">新青森受取・七戸十和田返却で無駄なし</span></td>
+              </tr>
+              <tr>
+                <td><strong>特徴・選び方</strong></td>
+                <td>空港内の乗り継ぎのみで荷物の持ち運びが楽。移動時間を最小限にしたい場合におすすめ。</td>
+                <td>LCC・早割と「えきねっとトクだ値」を組み合わせ、浮いた予算を温泉宿や食事に回せる高コスパ案。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ④ 旅程（2028年8月6日〜8日モデル） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            2. 2泊3日 詳細スケジュール（2028年8月6日〜8日モデル）
+          </h2>
+          <p class="section-sub">タップで各日を開閉</p>
+        </div>
+
+        <!-- 1日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">1日目：8月6日(日)</span>
+              <span class="day-date">青森入り・青森県立美術館 ＆ 大型ねぶた夜間運行（青森市内泊）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午前〜昼過ぎ</span>
+                <span class="timeline-tag" data-type="move">到着・レンタカー</span>
+              </div>
+              <p class="timeline-title">青森空港 または 新青森駅 到着 ➔ レンタカー受取</p>
+              <p class="timeline-memo">【ケース1】空路乗継で青森空港着／【ケース2】羽田経由＋東北新幹線で新青森駅着（12:30〜13:00頃）。レンタカーを受け取ります。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:30 〜 15:30</span>
+                <span class="timeline-tag">美術館</span>
+              </div>
+              <p class="timeline-title">青森県立美術館</p>
+              <p class="timeline-memo">白亜の展示空間で奈良美智《あおもり犬》、シャガール《アレコ》全4作品、棟方志功などを鑑賞（青森空港から約12km・約20分／新青森駅から約3.5km・約8分）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:00 〜 17:00</span>
+                <span class="timeline-tag" data-type="stay">宿泊・1泊目</span>
+              </div>
+              <p class="timeline-title">青森市内ホテル チェックイン・入庫完了</p>
+              <p class="timeline-memo">18時頃から青森中心部で大規模な交通規制が始まるため、17時までにホテルへ駐車・チェックインを済ませます（美術館から約6km・約15分）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:45 〜 21:00</span>
+                <span class="timeline-tag">祭り鑑賞</span>
+              </div>
+              <p class="timeline-title">青森ねぶた祭 大型ねぶた夜間運行 鑑賞</p>
+              <p class="timeline-memo">有料観覧席にて約20台の大型ねぶたとハネトの熱気を間近で体感。日曜夜は前日に各賞が決まったばかりの受賞ねぶたが勢揃いするクライマックスです。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">2日目：8月7日(月)</span>
+              <span class="day-date">ワ・ラッセ・古川市場 ＆ 十和田・古牧温泉へ（十和田泊）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:30 〜 12:00</span>
+                <span class="timeline-tag">観光・昼食</span>
+              </div>
+              <p class="timeline-title">ねぶたの家 ワ・ラッセ ＆ 古川市場・A-FACTORY</p>
+              <p class="timeline-memo">月曜は美術館休館日のため青森市内を満喫。昨夜動いていた大型ねぶたの造形・色使いをワ・ラッセで間近に観察し、古川市場（のっけ丼）等で昼食。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:30 〜 14:30</span>
+                <span class="timeline-tag" data-type="move">ドライブ</span>
+              </div>
+              <p class="timeline-title">みちのく有料道路経由 ➔ 十和田市へ（約70km）</p>
+              <p class="timeline-memo">奥入瀬の山道は通らず、平坦で走りやすいみちのく有料道路経由で十和田市へ移動（所要約1時間15分〜1時間半）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:00 〜 夜</span>
+                <span class="timeline-tag" data-type="stay">宿泊・2泊目</span>
+              </div>
+              <p class="timeline-title">十和田・古牧温泉（星野リゾート 青森屋 等）</p>
+              <p class="timeline-memo">早めに温泉宿へチェックイン。広大な敷地内の散策や名湯、青森の郷土料理・祭りの熱気を再現したショーなどを夫婦でゆったり楽しみます。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 3日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">3日目：8月8日(火)</span>
+              <span class="day-date">十和田市現代美術館 ＆ 帰路へ</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:30 〜 11:30</span>
+                <span class="timeline-tag">美術館</span>
+              </div>
+              <p class="timeline-title">十和田市現代美術館 ＆ 官庁街通り アート広場</p>
+              <p class="timeline-memo">火曜日は通常開館日。草間彌生、ロン・ミュエク、塩田千春らの常設・企画展示と、美術館向かいの官庁街通りに点在する屋外作品を鑑賞します。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:30 〜 13:00</span>
+                <span class="timeline-tag">昼食・お土産</span>
+              </div>
+              <p class="timeline-title">十和田市内 昼食（十和田バラ焼き）＆ お土産</p>
+              <p class="timeline-memo">ご当地グルメ「十和田バラ焼き」などで昼食をとり、南部せんべいやりんご菓子などのお土産を購入します。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:30 〜 夜</span>
+                <span class="timeline-tag" data-type="move">帰路</span>
+              </div>
+              <p class="timeline-title">レンタカー返却 ➔ 空路・新幹線で帰着</p>
+              <p class="timeline-memo">【ケース1】三沢空港（約25km・約35分）または青森空港（約70km・約1.5時間）へ／【ケース2】七戸十和田駅（約18km・約25分）で返却し帰着。</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- ⑤ 立ち寄り候補の特徴と旅の注意点 -->
+      <section class="section" id="notes">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            3. 立ち寄り候補の特徴と旅の注意点
+          </h2>
+          <p class="section-sub">宿＆観覧席・18時交通規制・月曜休館</p>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🏛️ 2大美術館の特徴</h3>
+              <span class="review-card-sub">青森県立 × 十和田市現代</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>青森県立美術館（青森市）：</strong>三内丸山遺跡に隣接する白亜の建築。県出身作家とシャガールの大作群が揃い、建物の空間体験そのものも見どころです。
+              </li>
+              <li>
+                <strong>十和田市現代美術館（十和田市）：</strong>作品と建築が1対1で結びつくユニークな構造を持ち、街全体が美術館のように開かれた開放感があります。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--improve">
+            <div class="review-card-head">
+              <h3 class="review-card-title">⚠️ 旅の3大注意点</h3>
+              <span class="review-card-sub">早期手配・規制時間・休館日</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>注意点① 宿と観覧席の予約時期：</strong>ねぶた期間中の青森市内ホテルは春先までに埋まるため、<strong>半年前〜春先の早期手配</strong>が必須です。有料観覧席（個人向け）は例年6月下旬〜7月上旬頃に一般販売されます。
+              </li>
+              <li>
+                <strong>注意点② 18時以降の車両通行止め：</strong>運行時間帯（18:00頃〜21:30頃）は青森駅東側の広範囲で車両通行止めとなります。レンタカーは<strong>必ず17時までにホテル駐車場へ入庫</strong>してください。
+              </li>
+              <li>
+                <strong>注意点③ 美術館の月曜休館回避：</strong>十和田市現代美術館は原則月曜休館のため、必ず火曜日（3日目）に組み込むスケジュールを維持してください。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑥ リンク集 -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">公式情報・案内</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="nebuta">ねぶた・青森</button>
+          <button type="button" class="pill-btn" data-filter="art">2大美術館・十和田</button>
+        </div>
+
+        <div class="link-category" data-filter-target="links" data-filter-value="nebuta">
+          <h3 class="link-category-title">🏮 青森ねぶた祭・青森市内</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.nebuta.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏮</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">青森ねぶた祭 オフィシャルサイト</p>
+                <p class="link-tile-note">運行コース・有料観覧席（6月下旬〜販売）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.nebuta.jp/warasse/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏛️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ねぶたの家 ワ・ラッセ</p>
+                <p class="link-tile-note">2日目午前・大型ねぶたの造形鑑賞</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://nokkedon.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐟</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">青森魚菜センター（古川市場のっけ丼）</p>
+                <p class="link-tile-note">2日目昼食候補・好きな具材で海鮮丼</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="link-category" data-filter-target="links" data-filter-value="art">
+          <h3 class="link-category-title">🎨 美術館・十和田温泉宿</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.aomori-museum.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐶</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">青森県立美術館</p>
+                <p class="link-tile-note">1日目・《あおもり犬》＆《アレコ》</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://towadaartcenter.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">十和田市現代美術館</p>
+                <p class="link-tile-note">3日目（火曜）・原則月曜休館</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://hoshinoresorts.com/ja/hotels/aomoriya/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">♨️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">星野リゾート 青森屋（古牧温泉）</p>
+                <p class="link-tile-note">2泊目宿泊候補・青森の祭り＆名湯</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑦ 予算比較表（ご夫婦2名合計・2泊3日） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            4. 予算比較表（ご夫婦2名合計・2泊3日）
+          </h2>
+          <p class="section-sub">ケース1（空路快適） vs ケース2（節約重視）</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">ご夫婦2名 総予算目安（2泊3日）</span>
+          <span class="budget-summary-total">ケース1: 26.5万〜40.1万 ／ ケース2: 22.7万〜35.0万</span>
+          <span class="budget-summary-meta">ケース2はLCC・早割＋トクだ値活用により、ケース1より約3.8万〜5.1万円抑えやすい構成です</span>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>費目</th>
+                <th>【ケース1】空路快適重視</th>
+                <th>【ケース2】交通費節約重視</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>往復交通費（福岡発着・2名分）</td>
+                <td class="compare-price">¥110,000〜¥155,000</td>
+                <td class="compare-price">¥75,000〜¥110,000</td>
+              </tr>
+              <tr>
+                <td>宿泊費（2泊・青森市内1泊＋十和田温泉宿1泊）</td>
+                <td class="compare-price">¥85,000〜¥140,000</td>
+                <td class="compare-price">¥85,000〜¥140,000</td>
+              </tr>
+              <tr>
+                <td>現地レンタカー（3日間・乗り捨て・燃料・有料道）</td>
+                <td class="compare-price">¥25,000〜¥38,000</td>
+                <td class="compare-price">¥24,000〜¥35,000</td>
+              </tr>
+              <tr>
+                <td>ねぶた有料観覧席（8/6夜 1回分・2名分）</td>
+                <td class="compare-price">¥8,000〜¥13,000</td>
+                <td class="compare-price">¥8,000〜¥13,000</td>
+              </tr>
+              <tr>
+                <td>美術館入館料（青森県立・十和田・ワラッセ・2名分）</td>
+                <td class="compare-price">¥7,000〜¥10,000</td>
+                <td class="compare-price">¥7,000〜¥10,000</td>
+              </tr>
+              <tr>
+                <td>食事代（昼食3回・1日目夕食）・カフェ・お土産</td>
+                <td class="compare-price">¥30,000〜¥45,000</td>
+                <td class="compare-price">¥28,000〜¥42,000</td>
+              </tr>
+              <tr>
+                <td><strong>合計予算目安（ご夫婦2名合計）</strong></td>
+                <td class="compare-price"><strong>¥265,000〜¥401,000</strong></td>
+                <td class="compare-price"><strong>¥227,000〜¥350,000</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ⑧ 事前確認 ToDo チェックリスト -->
+      <section class="section" id="todo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            事前確認 ToDo
+          </h2>
+          <p class="section-sub" data-todo-count="013-2028-08-aomori-nebuta">済 0 / 5</p>
+        </div>
+
+        <div class="todo-card">
+          <ul class="todo-grid todo-grid--stack" data-todo-list="013-2028-08-aomori-nebuta">
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="hotel-aomori-early">
+                <span class="todo-body">
+                  <span class="todo-text">半年前〜春先に1泊目（青森市内ホテル・駐車場付）を確保</span>
+                  <span class="todo-note">ねぶた期間中は早期満室になるため最優先で手配</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="hotel-towada-aomoriya">
+                <span class="todo-body">
+                  <span class="todo-text">2泊目の宿（十和田・古牧温泉／青森屋等）を手配</span>
+                  <span class="todo-note">15時頃チェックインでショーや温泉を満喫</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="route-case-decide">
+                <span class="todo-body">
+                  <span class="todo-text">交通ケース（ケース1空路直結 / ケース2新幹線併用）を決定・予約</span>
+                  <span class="todo-note">あわせてレンタカー（青森空港/新青森受取 ➔ 三沢/青森空港/七戸十和田返却）も予約</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="nebuta-seat-june">
+                <span class="todo-body">
+                  <span class="todo-text">6月下旬〜7月上旬にねぶた有料観覧席（8/6夜 2名分）を購入</span>
+                  <span class="todo-note">日曜夜の受賞ねぶた勢揃い運行を席からゆったり鑑賞</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="paid-leave-2days">
+                <span class="todo-body">
+                  <span class="todo-text">月曜・火曜の有給2日取得を調整（8/7月・8/8火）</span>
+                  <span class="todo-note">8月第1土曜出勤日を回避しつつ、火曜開館の十和田市現代美術館へ</span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>
