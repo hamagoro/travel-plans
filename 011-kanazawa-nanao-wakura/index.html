@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>金沢21世紀美術館・七尾・和倉温泉 2泊3日｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-idea">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（計画案の配色テーマ） -->
+    <header class="hero hero--idea" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 011｜計画案・金沢市内1泊＋和倉温泉1泊（2泊3日 夫婦旅）</span>
+        <a class="hero-back" href="../index.html#group-idea">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">金沢21世紀美術館・七尾・和倉温泉<br>2泊3日 旅のしおり</h1>
+      <p class="hero-meta">
+        <span>📅 2泊3日（時期検討中／金沢21世紀美術館の月曜休館回避）</span>
+        <span>🚄 山陽・北陸新幹線 ＋ 現地レンタカー（2日目〜3日目・約170〜210km）</span>
+        <span>👥 2名（夫婦旅）</span>
+      </p>
+      <p class="hero-note">
+        1日目は徒歩と周遊バスで回りやすい金沢中心部の現代アートと城下町文化を堪能し、2日目からレンタカーで能登半島・七尾湾エリアへ足を延ばす2泊3日の夫婦旅です。2泊目に七尾市の和倉温泉に宿泊することで、能登の海の幸と海辺の湯をゆったりと味わえます。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#transport">交通・車</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#candidates">立ち寄り候補</a>
+      <a href="#notes">注意点</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算</a>
+      <a href="#todo">ToDo</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini thumb-grid--3col">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-kanazawa.jpg"
+            data-title="1日目イメージ（金沢21世紀美術館・兼六園・茶屋街）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-kanazawa.jpg" alt="金沢21世紀美術館と兼六園・茶屋街のイメージイラスト" loading="lazy">
+              <span class="thumb-page-badge">1日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">金沢現代アート＆城下町</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-noto-wakura.jpg"
+            data-title="2・3日目イメージ（能登・七尾ドライブと和倉温泉）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-noto-wakura.jpg" alt="能登島大橋・七尾・和倉温泉の海辺イメージイラスト" loading="lazy">
+              <span class="thumb-page-badge">2・3日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">能登・七尾ドライブ＆和倉温泉</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="旅のイメージイラスト（金沢・能登島大橋・和倉温泉）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.jpg" alt="金沢・七尾湾・和倉温泉を描いた水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">イメージ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">金沢・七尾・和倉温泉</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 交通とレンタカー・走行距離の基本設計 -->
+      <section class="section" id="transport">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            交通とレンタカー・走行距離の基本設計
+          </h2>
+          <p class="section-sub">2日目朝〜3日目夕方の2日間レンタル</p>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item" open>
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚄 新幹線アクセス ＆ 🚗 レンタカー運用方針</span>
+                <span class="budget-right">
+                  <span class="budget-amount">2日間 約 170〜210 km</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">新幹線アクセス（九州・福岡方面 ⇄ 金沢駅）</span>
+                    <span class="budget-detail-note">山陽新幹線と北陸新幹線（敦賀乗換または新大阪経由）を利用して金沢駅を発着点とします（片道約4時間半〜5時間前後）。</span>
+                  </div>
+                  <span class="budget-detail-price">片道 約4.5〜5時間</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">レンタカーの借り方（2日目朝〜3日目夕方・計2日間）</span>
+                    <span class="budget-detail-note">1日目の金沢市内観光は徒歩・周遊バスが便利なため車を借りず、2日目の朝に金沢駅周辺で借り出すことで初日の駐車料金や市内運転の負担を軽減します。</span>
+                  </div>
+                  <span class="budget-detail-price">2日間利用</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">現地レンタカー総走行距離目安</span>
+                    <span class="budget-detail-note">金沢〜七尾・和倉温泉（片道約70〜85km）＋能登島・周辺周遊分。のと里山海道は無料区間です。</span>
+                  </div>
+                  <span class="budget-detail-price">約 170〜210 km</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ④ 旅程（2泊3日 詳細スケジュール） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            2泊3日 詳細スケジュール
+          </h2>
+          <p class="section-sub">タップで各日を開閉</p>
+        </div>
+
+        <!-- 1日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">1日目</span>
+              <span class="day-date">新幹線で金沢へ — 金沢21世紀美術館と城下町散策（金沢市内泊）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午前〜昼過ぎ</span>
+                <span class="timeline-tag" data-type="move">新幹線・到着</span>
+              </div>
+              <p class="timeline-title">山陽・北陸新幹線 ➔ 金沢駅 到着・昼食</p>
+              <p class="timeline-memo">新幹線を乗り継ぎ金沢駅へ到着。駅構内や近江町市場周辺で、日本海の海鮮丼や金沢おでんなどの昼食を楽しみます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:30 〜 16:00</span>
+                <span class="timeline-tag">アート鑑賞</span>
+              </div>
+              <p class="timeline-title">金沢21世紀美術館</p>
+              <p class="timeline-memo">円形ガラス張りの開放的な現代美術館を鑑賞。「スイミング・プール」や屋外の体験型作品、企画展・コレクション展を巡ります。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:00 〜 18:00</span>
+                <span class="timeline-tag">城下町散策</span>
+              </div>
+              <p class="timeline-title">兼六園・金沢城公園 または 茶屋街散策</p>
+              <p class="timeline-memo">美術館向かいの兼六園・金沢城公園、またはひがし茶屋街・にし茶屋街へ足を延ばし、夕暮れの城下町情緒を味わいます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:30 〜 夜</span>
+                <span class="timeline-tag" data-type="stay">宿泊・1泊目</span>
+              </div>
+              <p class="timeline-title">金沢市内 夕食・ホテル宿泊</p>
+              <p class="timeline-memo">香林坊・片町・金沢駅周辺で、のどぐろや加賀野菜、地酒とともに夕食を楽しみ、金沢市内のホテルに宿泊します。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">2日目</span>
+              <span class="day-date">レンタカーで能登・七尾へ — 美術館と和倉温泉（和倉温泉泊）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:00 〜 10:30</span>
+                <span class="timeline-tag" data-type="move">ドライブ</span>
+              </div>
+              <p class="timeline-title">金沢駅 出発 ➔ のと里山海道で北上（約70〜80km）</p>
+              <p class="timeline-memo">金沢駅周辺でレンタカーを借り、自動車専用道路「のと里山海道」を通って七尾方面へ北上します（所要約1時間15分〜1時間半）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:30 〜 13:30</span>
+                <span class="timeline-tag">散策・昼食</span>
+              </div>
+              <p class="timeline-title">七尾市：一本杉通り・花嫁のれん館・能登食祭市場</p>
+              <p class="timeline-memo">歴史ある町家が並ぶ一本杉通りや「花嫁のれん館」を散策。七尾港近くの「能登食祭市場」等で能登の旬魚を使った昼食をとります。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:30 〜 16:00</span>
+                <span class="timeline-tag">美術館</span>
+              </div>
+              <p class="timeline-title">石川県七尾美術館 または 能登島ガラス美術館</p>
+              <p class="timeline-memo">七尾出身の絵師・長谷川等伯ゆかりの作品を収蔵する「石川県七尾美術館」を鑑賞。時間に余裕があれば能登島大橋を渡り「能登島ガラス美術館」へドライブ（往復約30〜40km）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:00 〜 夜</span>
+                <span class="timeline-tag" data-type="stay">宿泊・2泊目</span>
+              </div>
+              <p class="timeline-title">七尾市：和倉温泉（泊）</p>
+              <p class="timeline-memo">七尾湾を望む和倉温泉の宿へチェックイン。塩分を含んだ豊かな温泉と、能登の海の幸・山の幸を活かした夕食を満喫します。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 3日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">3日目</span>
+              <span class="day-date">和倉温泉の朝散歩・お土産選びと金沢からの帰路</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">07:30 〜 10:00</span>
+                <span class="timeline-tag">朝散歩</span>
+              </div>
+              <p class="timeline-title">和倉温泉 朝風呂・朝食・海辺の温泉街散策</p>
+              <p class="timeline-memo">朝湯と朝食の後、湯元の広場や七尾湾沿いの遊歩道を夫婦でゆっくり朝の散歩。温泉卵づくりなども楽しめます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:00 〜 13:30</span>
+                <span class="timeline-tag" data-type="move">ドライブ・昼食</span>
+              </div>
+              <p class="timeline-title">七尾 〜 羽咋・金沢へ南下（約70〜85km・約1時間半）</p>
+              <p class="timeline-memo">能登の塩や海産物、和菓子などのお土産を選びながら金沢へ戻ります。途中、気多大社や千里浜周辺へ立ち寄ることも可能です。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:30 〜 夜</span>
+                <span class="timeline-tag" data-type="move">帰路</span>
+              </div>
+              <p class="timeline-title">金沢駅 レンタカー返却 ➔ 北陸・山陽新幹線で帰着</p>
+              <p class="timeline-memo">金沢駅周辺でレンタカーを返却し、駅ビル「金沢百番街あんと」で最後の買い物・軽食を済ませ、新幹線を乗り継ぎ帰着します。</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- ⑤ 主要立ち寄り候補の特色 -->
+      <section class="section" id="candidates">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            主要立ち寄り候補の特色
+          </h2>
+          <p class="section-sub">金沢・七尾・能登島・和倉温泉</p>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🎨 金沢21世紀美術館</h3>
+              <span class="review-card-sub">金沢市・現代アート</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                「まちに開かれた公園のような美術館」をコンセプトとする円形ガラス建築。現代美術の企画展に加え、無料で楽しめる交流ゾーンの恒久展示も魅力です。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🖌️ 石川県七尾美術館</h3>
+              <span class="review-card-sub">七尾市・長谷川等伯ゆかり</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                七尾が生んだ桃山時代の巨匠・長谷川等伯に関連する作品群をはじめ、古美術・工芸・現代美術まで静かな環境で鑑賞できます。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🔮 能登島ガラス美術館</h3>
+              <span class="review-card-sub">七尾市能登島・海辺の現代ガラス</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                七尾湾を見下ろす高台に建つ独創的な外観の美術館。国内外の現代ガラス工芸作品と屋外のガラス彫刻庭園を楽しめます。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">♨️ 和倉温泉</h3>
+              <span class="review-card-sub">七尾市・開湯1200年の海の温泉</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                開湯1200年の歴史を誇る海辺の温泉地。ナトリウム・カルシウム塩化物泉の湯冷めしにくい泉質と、穏やかな七尾湾の眺望が特徴です。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑥ 旅の注意点 -->
+      <section class="section" id="notes">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅の注意点
+          </h2>
+          <p class="section-sub">復旧・営業確認、美術館予約、冬季路面</p>
+        </div>
+
+        <div class="review-stack">
+          <article class="review-card review-card--improve">
+            <div class="review-card-head">
+              <h3 class="review-card-title">⚠️ 計画・移動時の3大チェックポイント</h3>
+              <span class="review-card-sub">最新状況の確認が重要</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>能登・和倉温泉エリアの営業・復旧状況の確認：</strong>能登半島地震以降、和倉温泉の旅館や七尾・能登島周辺の観光施設・道路は段階的に営業再開が進んでいますが、施設により営業日や受け入れ形態が異なる場合があります。必ず事前に各宿・施設の最新営業状況を確認してください。
+              </li>
+              <li>
+                <strong>金沢21世紀美術館の休館日と事前予約：</strong><strong>月曜日が休館日</strong>（祝日の場合は翌平日）です。また、「スイミング・プール」地下部への入場や人気企画展は<strong>日時指定のWEB事前予約</strong>が必要となるため、旅行日程が決まり次第チケットを確保してください。
+              </li>
+              <li>
+                <strong>冬季（12月〜3月頃）の天候・路面対策：</strong>北陸・能登エリアは冬期に降雪や強風・路面凍結が発生します。12月〜3月の旅行では<strong>スタッドレスタイヤ標準装備のレンタカーを指定</strong>し、のと里山海道等でも時間にゆとりを持って走行してください。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑦ リンク集 -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">公式サイト・地図検索</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="kanazawa">金沢エリア</button>
+          <button type="button" class="pill-btn" data-filter="noto">七尾・能登・和倉</button>
+        </div>
+
+        <!-- 金沢エリア -->
+        <div class="link-category" data-filter-target="links" data-filter-value="kanazawa">
+          <h3 class="link-category-title">🎨 金沢アート・散策・お土産</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.kanazawa21.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">金沢21世紀美術館</p>
+                <p class="link-tile-note">月曜休館・WEB事前予約確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.pref.ishikawa.jp/siro/kenrokuen/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌲</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">兼六園</p>
+                <p class="link-tile-note">美術館向かい・日本三名園</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://ohmicho-ichiba.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐟</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">近江町市場</p>
+                <p class="link-tile-note">1日目昼食候補・海鮮丼や金沢おでん</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.100bangai.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎁</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">金沢百番街（あんと）</p>
+                <p class="link-tile-note">金沢駅直結・帰路のお土産＆軽食</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 七尾・能登・和倉 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="noto">
+          <h3 class="link-category-title">♨️ 七尾・能登島・和倉温泉</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.wakura.or.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">♨️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">和倉温泉観光協会</p>
+                <p class="link-tile-note">2泊目宿・営業再開状況確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.nanao-art-museum.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🖌️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">石川県七尾美術館</p>
+                <p class="link-tile-note">長谷川等伯ゆかりの作品群</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://nanao-lv.jp/glass/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🔮</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">能登島ガラス美術館</p>
+                <p class="link-tile-note">能登島大橋経由・ガラス彫刻庭園</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://hanayomenorenkan.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">👘</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">花嫁のれん館（一本杉通り）</p>
+                <p class="link-tile-note">加賀・能登の伝統文化＆町家散策</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.shokusaikan.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🦐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">能登食祭市場</p>
+                <p class="link-tile-note">七尾港近く・能登の旬魚昼食＆お土産</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑧ シンプル予算（ご夫婦2名合計・2泊3日） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            予算目安（ご夫婦2名合計・2泊3日）
+          </h2>
+          <p class="section-sub">項目をタップで内訳表示</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">ご夫婦2名 合計予算目安（2泊3日）</span>
+          <span class="budget-summary-total">¥203,000〜¥323,000</span>
+          <span class="budget-summary-meta">1名あたり目安 ¥101,500〜¥161,500（新幹線の割引きっぷや宿ランクにより変動）</span>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚄 新幹線往復運賃（福岡・博多〜金沢）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥90,000〜¥115,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 39%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">往復指定席（2名分）</span>
+                    <span class="budget-detail-note">早期割引・割引きっぷ利用有無により変動</span>
+                  </div>
+                  <span class="budget-detail-price">¥90,000〜¥115,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🏨 金沢市内 宿泊費（1泊目・2名1室）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥20,000〜¥40,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 11%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">2名1室・朝食付目安</span>
+                    <span class="budget-detail-note">夕食は金沢市内で外食想定</span>
+                  </div>
+                  <span class="budget-detail-price">¥20,000〜¥40,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">♨️ 和倉温泉 宿泊費（2泊目・2名1室）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥45,000〜¥85,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 25%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">2名1室・夕朝食付目安</span>
+                    <span class="budget-detail-note">1泊1名 2.2万〜4万円超の宿ランク幅あり</span>
+                  </div>
+                  <span class="budget-detail-price">¥45,000〜¥85,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚗 現地レンタカー・ガソリン代（2日間）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥18,000〜¥28,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 9%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">コンパクトカー2日間利用＋ガソリン代</span>
+                    <span class="budget-detail-note">のと里山海道は無料区間（約170〜210km走行）</span>
+                  </div>
+                  <span class="budget-detail-price">¥18,000〜¥28,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🎨 美術館入館料・観光施設（2名分）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥5,000〜¥10,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 3%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">金沢21世紀美術館・七尾美術館・能登島ガラス美術館・兼六園等</span>
+                    <span class="budget-detail-note">企画展料金等により変動</span>
+                  </div>
+                  <span class="budget-detail-price">¥5,000〜¥10,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🍽 食事代・お土産</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥25,000〜¥45,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 13%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">1日目夕食・昼食3回・カフェ・お土産購入費</span>
+                    <span class="budget-detail-note">のどぐろ・加賀野菜・地酒・能登の海産物・金沢百番街土産等</span>
+                  </div>
+                  <span class="budget-detail-price">¥25,000〜¥45,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ⑨ 事前確認 ToDo チェックリスト -->
+      <section class="section" id="todo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            事前確認 ToDo
+          </h2>
+          <p class="section-sub" data-todo-count="011-kanazawa-nanao-wakura">済 0 / 5</p>
+        </div>
+
+        <div class="todo-card">
+          <ul class="todo-grid todo-grid--stack" data-todo-list="011-kanazawa-nanao-wakura">
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="noto-recovery-check">
+                <span class="todo-body">
+                  <span class="todo-text">和倉温泉の宿・七尾・能登島周辺施設の最新営業状況を確認</span>
+                  <span class="todo-note">段階的に営業再開中のため、営業日・受け入れ形態を事前確認</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="kanazawa21-ticket">
+                <span class="todo-body">
+                  <span class="todo-text">金沢21世紀美術館の休館日回避＆WEB事前予約の確保</span>
+                  <span class="todo-note">月曜休館。「スイミング・プール」地下部や人気企画展は日時指定WEB予約が必要</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="hotels-kanazawa-wakura">
+                <span class="todo-body">
+                  <span class="todo-text">宿泊手配（1泊目：金沢市内朝食付 ／ 2泊目：和倉温泉2食付）</span>
+                  <span class="todo-note">2泊目は和倉温泉の駐車可否もあわせて確認</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="shinkansen-reserve">
+                <span class="todo-body">
+                  <span class="todo-text">山陽・北陸新幹線（敦賀乗換または新大阪経由）の指定席手配</span>
+                  <span class="todo-note">早特・割引きっぷの適用可否を確認</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="rentacar-2days">
+                <span class="todo-body">
+                  <span class="todo-text">2日目朝〜3日目夕方の現地レンタカー予約（金沢駅周辺）</span>
+                  <span class="todo-note">12月〜3月頃の冬季はスタッドレスタイヤ標準装備を指定</span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>
