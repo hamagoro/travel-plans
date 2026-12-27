@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>城崎温泉2泊・演劇鑑賞と天橋立・伊根の舟屋 2泊3日｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-idea">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（計画案の配色テーマ） -->
+    <header class="hero hero--idea" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 010｜計画案・城崎温泉 2連泊（2泊3日 夫婦旅）</span>
+        <a class="hero-back" href="../index.html#group-idea">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">城崎温泉2泊・演劇鑑賞と<br>天橋立・伊根の舟屋 旅のしおり</h1>
+      <p class="hero-meta">
+        <span>📅 2泊3日（時期検討中／演劇公演スケジュール基準）</span>
+        <span>🚄 山陽新幹線＋JR特急（こうのとり・はまかぜ等）＋ 現地レンタカー（2日目約170〜190km）</span>
+        <span>👥 2名（夫婦旅）</span>
+      </p>
+      <p class="hero-note">
+        城崎温泉に2連泊するゆとりある行程です。1日目は鉄道移動と温泉街での演劇鑑賞・外湯めぐりを満喫し、2日目はレンタカーで丹後半島へ足を延ばし、日本三景「天橋立」と海辺に舟屋が並ぶ「伊根の舟屋」を巡ります。荷物移動の手間を省き、2泊とも温泉宿でくつろげる大人の夫婦旅プランです。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#transport">交通・車</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#candidates">立ち寄り候補</a>
+      <a href="#notes">注意点</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算</a>
+      <a href="#todo">ToDo</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini thumb-grid--3col">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-kinosaki.jpg"
+            data-title="1・3日目イメージ（城崎温泉・演劇鑑賞・外湯めぐり）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-kinosaki.jpg" alt="城崎温泉の柳並木・太鼓橋・演劇鑑賞・朝の珈琲のイメージイラスト" loading="lazy">
+              <span class="thumb-page-badge">1・3日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">城崎温泉・演劇・外湯めぐり</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-tango.jpg"
+            data-title="2日目イメージ（天橋立・伊根の舟屋・丹後ドライブ）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-tango.jpg" alt="天橋立の松並木と伊根の舟屋・遊覧船のイメージイラスト" loading="lazy">
+              <span class="thumb-page-badge">2日目</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">天橋立・伊根の舟屋ドライブ</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="旅のイメージイラスト（城崎温泉・天橋立・伊根の舟屋）"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.jpg" alt="城崎温泉の川沿い・天橋立・伊根の舟屋を描いた水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">イメージ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">城崎温泉・天橋立・伊根の舟屋</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 交通とレンタカー運用の基本設計 -->
+      <section class="section" id="transport">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            交通とレンタカー運用の基本設計
+          </h2>
+          <p class="section-sub">2日目日帰りレンタル推奨（約170〜190km）</p>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item" open>
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚄 鉄道アクセス ＆ 🚗 レンタカー運用方針</span>
+                <span class="budget-right">
+                  <span class="budget-amount">2日目のみ約 170〜190 km</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">鉄道・新幹線アクセス（1日目・3日目）</span>
+                    <span class="budget-detail-note">山陽新幹線（博多〜姫路・新大阪など）からJR特急（「こうのとり」「はまかぜ」等）を乗り継ぎ城崎温泉駅へ。</span>
+                  </div>
+                  <span class="budget-detail-price">往復指定席</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">おすすめ：2日目 日帰り（1日）レンタル方式</span>
+                    <span class="budget-detail-note">1日目は徒歩と浴衣での外湯めぐりに集中。2日目の朝に豊岡駅または城崎温泉駅周辺で借り出し、同日夕方に返却すると宿の駐車場手配や狭い温泉街での運転負担を軽減できます。</span>
+                  </div>
+                  <span class="budget-detail-price">約 170〜190 km</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">3日間通し利用する場合の注意</span>
+                    <span class="budget-detail-note">城崎温泉の宿泊施設には駐車場が離れている宿や事前予約制の宿が多いため、必ず宿泊予約時に車両利用の旨を伝えてください。</span>
+                  </div>
+                  <span class="budget-detail-price">駐車場要確認</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ④ 旅程（2泊3日 詳細スケジュール） -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            2泊3日 詳細スケジュール
+          </h2>
+          <p class="section-sub">タップで各日を開閉</p>
+        </div>
+
+        <!-- 1日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">1日目</span>
+              <span class="day-date">新幹線・特急で城崎温泉へ — 演劇鑑賞と夜の柳並木散策（1泊目）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午前〜昼過ぎ</span>
+                <span class="timeline-tag" data-type="move">鉄道・到着</span>
+              </div>
+              <p class="timeline-title">山陽新幹線・JR特急 ➔ 城崎温泉駅 到着</p>
+              <p class="timeline-memo">新幹線と特急を乗り継ぎ城崎温泉駅へ。到着後、駅周辺や木屋町通り・大谿川沿いで但馬牛や海鮮などの昼食を楽しみ、宿泊先へ荷物を預けます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午後〜夕方</span>
+                <span class="timeline-tag">演劇鑑賞</span>
+              </div>
+              <p class="timeline-title">城崎国際アートセンター または 温泉街の舞台企画</p>
+              <p class="timeline-memo">滞在制作・舞台芸術の拠点である「城崎国際アートセンター」での公演・リーディング・上映会、または時期に合わせた演劇プログラムを鑑賞します。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">夕方〜夜</span>
+                <span class="timeline-tag" data-type="stay">宿泊・1泊目</span>
+              </div>
+              <p class="timeline-title">城崎温泉 宿泊・外湯めぐり・夜の温泉街散策</p>
+              <p class="timeline-memo">宿で夕食と内湯を堪能した後、浴衣と下駄で柳並木と太鼓橋がライトアップされた大谿川沿いを散策。七つの外湯から好みの湯を巡ります。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">2日目</span>
+              <span class="day-date">レンタカーで丹後周遊ドライブ — 天橋立と伊根の舟屋（2泊目）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:30 〜 10:30</span>
+                <span class="timeline-tag" data-type="move">ドライブ</span>
+              </div>
+              <p class="timeline-title">城崎・豊岡 出発 ➔ 宮津・天橋立エリア（約65〜75km）</p>
+              <p class="timeline-memo">豊岡駅・城崎温泉駅周辺でレンタカーを受け取り、国道178号・山陰近畿道などを経由して日本海沿岸を東へ（所要約1時間30分〜2時間）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:30 〜 13:00</span>
+                <span class="timeline-tag">観光・昼食</span>
+              </div>
+              <p class="timeline-title">天橋立ビューランド・天橋立松並木・智恩寺</p>
+              <p class="timeline-memo">モノレールまたはリフトで天橋立ビューランドへ上がり「飛龍観」を鑑賞。下山後は回旋橋や松並木を散策し、宮津・天橋立周辺で海の幸の昼食をとります。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:30 〜 16:00</span>
+                <span class="timeline-tag">観光・休憩</span>
+              </div>
+              <p class="timeline-title">伊根の舟屋・伊根湾めぐり遊覧船・舟屋日和（約20km移動）</p>
+              <p class="timeline-memo">天橋立から約30〜40分で伊根湾へ。約25〜30分の「伊根湾めぐり遊覧船」で海上から約230軒の舟屋群を眺めた後、「舟屋日和」のカフェや伝統的な舟屋見学（ふなや喜左衛門・幸洋丸等）で静かな港町の風情を味わいます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:00 〜 18:00</span>
+                <span class="timeline-tag" data-type="stay">宿泊・2泊目</span>
+              </div>
+              <p class="timeline-title">城崎温泉 帰着・レンタカー返却（約80〜90km）</p>
+              <p class="timeline-memo">安全運転で城崎エリアへ戻りレンタカーを返却（所要約1時間40分〜2時間）。連泊ならではの落ち着いた気分で2泊目の夕食と温泉を楽しみます。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 3日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">3日目</span>
+              <span class="day-date">朝の温泉街散歩・お土産選びと帰路</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">07:30 〜 10:30</span>
+                <span class="timeline-tag">朝散歩・カフェ</span>
+              </div>
+              <p class="timeline-title">城崎温泉 朝風呂・朝食・温泉街のカフェ＆雑貨巡り</p>
+              <p class="timeline-memo">朝湯と朝食の後、チェックアウトまで人通りの少ない朝の川沿いを散歩。こだわりの珈琲店や地元の工芸・麦わら細工の店に立ち寄ります。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:00 〜 13:30</span>
+                <span class="timeline-tag">体験・お土産</span>
+              </div>
+              <p class="timeline-title">城崎温泉駅・豊岡周辺で昼食＆お土産選び</p>
+              <p class="timeline-memo">温泉卵づくり体験や昼食、但馬牛の加工品・海産物・地酒などのお土産を購入します。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午後〜夜</span>
+                <span class="timeline-tag" data-type="move">帰路</span>
+              </div>
+              <p class="timeline-title">城崎温泉駅 ➔ JR特急・山陽新幹線で帰着</p>
+              <p class="timeline-memo">城崎温泉駅から特急と新幹線を乗り継ぎ、帰路につきます。</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- ⑤ 主要立ち寄り候補の特色と確認事項 -->
+      <section class="section" id="candidates">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            主要立ち寄り候補の特色と確認事項
+          </h2>
+          <p class="section-sub">城崎・天橋立・伊根エリア</p>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🎭 城崎国際アートセンター</h3>
+              <span class="review-card-sub">舞台芸術・滞在制作の拠点</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                世界中のアーティストが滞在して舞台芸術を創作する拠点。一般公開の試演会や公演スケジュールは時期限定のため、計画段階で公演カレンダーの確認が必須です（<strong>原則火曜休館</strong>）。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">⛰️ 天橋立ビューランド</h3>
+              <span class="review-card-sub">南側展望・股のぞき「飛龍観」</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                文珠山山上に位置し、モノレールやリフトで上がって天橋立を一望できます。季節により営業時間が異なり、整備のための<strong>休園日（火〜木曜に設定される時期あり）</strong>があるため事前確認が必要です。
+              </li>
+            </ul>
+          </article>
+
+          <article class="review-card review-card--extra">
+            <div class="review-card-head">
+              <h3 class="review-card-title">🚤 伊根湾めぐり遊覧船 ＆ 舟屋日和</h3>
+              <span class="review-card-sub">海上からの舟屋群・海辺カフェ</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>伊根湾めぐり遊覧船：</strong>約25〜30分で湾内を周遊（30分間隔等で運航）。海側から約230軒の舟屋が連なる景観を望めます。
+              </li>
+              <li>
+                <strong>舟屋日和・舟屋見学：</strong>湾に面した複合施設「舟屋日和」での休憩や、歴史的建物を見学できる「ふなや喜左衛門」「幸洋丸（水曜定休）」も候補です。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑥ 旅の注意点 -->
+      <section class="section" id="notes">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            旅の注意点
+          </h2>
+          <p class="section-sub">日程決定・冬季路面・駐車マナー・定休日</p>
+        </div>
+
+        <div class="review-stack">
+          <article class="review-card review-card--improve">
+            <div class="review-card-head">
+              <h3 class="review-card-title">⚠️ 計画・移動時の4大チェックポイント</h3>
+              <span class="review-card-sub">安全・確実な旅のために</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>演劇チケットと日程の優先順位：</strong>舞台公演は開催日・開演時間が限られるため、<strong>「演劇の公演日時を確定 → 城崎温泉の連泊宿と新幹線を手配」</strong>の順で進めることを推奨します。
+              </li>
+              <li>
+                <strong>冬季（12月〜3月頃）の天候・路面対策：</strong>山陰〜丹後エリアは降雪や強風による列車遅延・路面凍結が起こり得ます。冬期は必ず<strong>スタッドレスタイヤ装着車を指定</strong>し、移動時間に十分な余裕を持たせてください。
+              </li>
+              <li>
+                <strong>伊根の舟屋での駐車とマナー：</strong>舟屋周辺は道幅が狭く住民の生活空間・私有地が隣接しています。必ず<strong>指定の観光駐車場を利用</strong>し、無断駐車や舟屋敷地内への無断立入は控えてください。
+              </li>
+              <li>
+                <strong>定休日の確認：</strong>城崎温泉の外湯は各湯ごとに週1日の定休日（水曜・木曜など分散）が設けられています。入りたい外湯やアートセンター・ビューランドの営業曜日を事前に確認しておくと安心です。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑦ リンク集 -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            リンク集
+          </h2>
+          <p class="section-sub">マップ・公式案内</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="stay">交通・温泉街</button>
+          <button type="button" class="pill-btn" data-filter="spot">演劇・天橋立・伊根</button>
+          <button type="button" class="pill-btn" data-filter="food">舟屋スポット・休憩</button>
+        </div>
+
+        <!-- 交通・温泉街 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="stay">
+          <h3 class="link-category-title">♨️ 城崎温泉・駅アクセス</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJvzzwnzvI_18R7pmJyu_Wa8U" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">♨️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">城崎温泉街（Googleマップ）</p>
+                <p class="link-tile-note">2連泊の拠点・大谿川沿い柳並木＆外湯</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJbymmgzvI_18RD31lZER6FoA" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚉</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">城崎温泉駅（Googleマップ）</p>
+                <p class="link-tile-note">特急「こうのとり」「はまかぜ」発着</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ4VAmn2vE_18RX-Qwqs0PJiE" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚗</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">豊岡駅周辺（Googleマップ）</p>
+                <p class="link-tile-note">2日目レンタカー貸出・返却候補</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 演劇・天橋立・伊根 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="spot">
+          <h3 class="link-category-title">🎭 演劇・天橋立・伊根湾</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ7Yu3QzPI_18RSNZF41gIFYE" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🎭</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">城崎国際アートセンター</p>
+                <p class="link-tile-note">舞台芸術の滞在制作拠点（火曜休館）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJl-LBxy2X_18RgWzksvPOYbo" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌲</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">天橋立（Googleマップ）</p>
+                <p class="link-tile-note">日本三景・松並木＆回旋橋</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ6_0U0DmR_18RavYyKt5Ycog" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛰️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">天橋立ビューランド</p>
+                <p class="link-tile-note">リフト・モノレールで「飛龍観」展望</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJC1Z_so2f_18RieRebkLKVII" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏘️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">伊根の舟屋（Googleマップ）</p>
+                <p class="link-tile-note">約230軒の舟屋群・指定駐車場利用</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ5dKjhYaf_18RWgwkvOIyeZs" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚤</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">伊根湾めぐり遊覧船</p>
+                <p class="link-tile-note">約25〜30分の海上周遊クルーズ</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 舟屋スポット・休憩 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="food">
+          <h3 class="link-category-title">☕ 伊根エリア 舟屋見学・カフェ</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJLwRmdWef_18RJrtpK9ihpQU" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">☕</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">舟屋日和</p>
+                <p class="link-tile-note">伊根湾を望むカフェ・複合施設</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJh7rYpIxCzKERBU5cDCeTAKA" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛵</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">Re:INE 舟屋乗り場</p>
+                <p class="link-tile-note">湾内の体験・海上タクシー等</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJcTcaMo6f_18RtN0Ck2795zU" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏯</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">江戸時代の舟屋 ふなや喜左衛門</p>
+                <p class="link-tile-note">歴史的舟屋の内部見学スポット</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJU1h1jDqf_18RwIr7bBwzkg0" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏠</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">舟屋見学 幸洋丸</p>
+                <p class="link-tile-note">水曜定休・伝統的な舟屋見学</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑧ シンプル予算（夫婦2名合計・2泊3日） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            予算目安（ご夫婦2名合計・2泊3日）
+          </h2>
+          <p class="section-sub">項目をタップで内訳表示</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">ご夫婦2名 合計予算目安（2泊3日）</span>
+          <span class="budget-summary-total">¥160,000〜¥290,000</span>
+          <span class="budget-summary-meta">1名あたり目安 ¥80,000〜¥145,000（新幹線の発着地や宿のグレード・蟹シーズン等の時期により変動）</span>
+        </div>
+
+        <div class="budget-list">
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚄 鉄道運賃（新幹線＋特急・2名分）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥60,000〜¥80,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 31%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">山陽新幹線＋JR特急 往復指定席（2名分）</span>
+                    <span class="budget-detail-note">発着駅や早期割引・割引きっぷ利用により変動</span>
+                  </div>
+                  <span class="budget-detail-price">¥60,000〜¥80,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">♨️ 城崎温泉 宿泊費（2泊・2名1室）</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥60,000〜¥130,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 42%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">夕朝食付・2泊合計（2名1室）</span>
+                    <span class="budget-detail-note">1泊1名 1.5万〜3万円超の宿ランク幅あり（蟹シーズン等で変動）</span>
+                  </div>
+                  <span class="budget-detail-price">¥60,000〜¥130,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🚗 現地レンタカー・燃料・高速代</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥15,000〜¥30,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 10%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">コンパクトカー 1〜2日利用＋ガソリン・有料道路代</span>
+                    <span class="budget-detail-note">2日目日帰り利用（約170〜190km走行）で費用圧縮可能</span>
+                  </div>
+                  <span class="budget-detail-price">¥15,000〜¥30,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🎭 演劇鑑賞・観光・遊覧船・外湯</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥10,000〜¥25,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 8%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">公演チケット2名分・ビューランド・伊根遊覧船・外湯券</span>
+                    <span class="budget-detail-note">鑑賞する演劇プログラムの料金により変動</span>
+                  </div>
+                  <span class="budget-detail-price">¥10,000〜¥25,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="budget-item">
+            <summary>
+              <div class="budget-row-top">
+                <span class="budget-cat-name">🍽 昼食・カフェ・お土産代</span>
+                <span class="budget-right">
+                  <span class="budget-amount">¥15,000〜¥25,000</span>
+                  <span class="budget-chevron" aria-hidden="true">▼</span>
+                </span>
+              </div>
+              <div class="budget-bar-track">
+                <div class="budget-bar-fill" style="width: 9%;"></div>
+              </div>
+            </summary>
+            <div class="budget-detail">
+              <ul class="budget-detail-list">
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">3日間の昼食・喫茶・お土産購入費</span>
+                    <span class="budget-detail-note">但馬牛・宮津の海鮮・舟屋日和カフェ・地酒や海産物土産等</span>
+                  </div>
+                  <span class="budget-detail-price">¥15,000〜¥25,000</span>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- ⑨ 事前確認 ToDo チェックリスト -->
+      <section class="section" id="todo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            事前確認 ToDo
+          </h2>
+          <p class="section-sub" data-todo-count="010-kinosaki-amanohashidate-ine">済 0 / 5</p>
+        </div>
+
+        <div class="todo-card">
+          <ul class="todo-grid todo-grid--stack" data-todo-list="010-kinosaki-amanohashidate-ine">
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="theater-schedule">
+                <span class="todo-body">
+                  <span class="todo-text">城崎国際アートセンター等の演劇公演日時を確定しチケット確保</span>
+                  <span class="todo-note">演劇の日程を軸に旅の日程・宿・新幹線を確定（原則火曜休館）</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="kinosaki-ryokan-2nights">
+                <span class="todo-body">
+                  <span class="todo-text">城崎温泉の連泊宿（2泊・2名1室・夕朝食付）を予約</span>
+                  <span class="todo-note">通しレンタカーの場合は駐車場の有無・事前予約を宿へ確認</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="shinkansen-limited-exp">
+                <span class="todo-body">
+                  <span class="todo-text">山陽新幹線＋JR特急（こうのとり・はまかぜ等）の指定席手配</span>
+                  <span class="todo-note">早特・割引きっぷの適用可否を確認</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="rentacar-2nd-day">
+                <span class="todo-body">
+                  <span class="todo-text">2日目の現地レンタカー予約（豊岡駅または城崎温泉駅周辺）</span>
+                  <span class="todo-note">12月〜3月頃の冬季は必ずスタッドレスタイヤ装着車を指定</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="holidays-check">
+                <span class="todo-body">
+                  <span class="todo-text">外湯・天橋立ビューランド・幸洋丸などの定休日を確認</span>
+                  <span class="todo-note">外湯は週1日定休、ビューランドは整備休園日（火〜木）がある場合あり</span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>
