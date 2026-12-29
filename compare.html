@@ -11,10 +11,15 @@
   <link rel="stylesheet" href="shared/style.css">
   <style>
     .cmp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 16px}
-    .cmp-stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:12px 14px;box-shadow:var(--shadow-sm)}
-    .cmp-stat-label{display:block;font-size:.75rem;color:var(--text-muted)}
-    .cmp-stat-value{display:block;font-size:1.15rem;font-weight:700;color:var(--accent-dark);margin-top:2px}
-    .cmp-stat-sub{display:block;font-size:.72rem;color:var(--text-muted)}
+    .cmp-stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:10px 14px;box-shadow:var(--shadow-sm);min-width:0}
+    .cmp-stat-label{display:block;font-size:.75rem;color:var(--text-muted);margin-bottom:4px}
+    .cmp-stat-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+    .cmp-stat-item{display:flex;align-items:baseline;gap:4px;font-size:.74rem;line-height:1.35;min-width:0}
+    .cmp-stat-rank{flex-shrink:0;font-weight:700;color:var(--text-muted);width:1.1em}
+    .cmp-stat-item:first-child .cmp-stat-rank{color:var(--accent-dark)}
+    .cmp-stat-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text)}
+    .cmp-stat-item:first-child .cmp-stat-name{font-weight:700}
+    .cmp-stat-val{flex-shrink:0;font-weight:700;color:var(--accent-dark)}
     .cmp-search{flex:1 1 200px;min-width:160px;padding:8px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);font:inherit;background:var(--surface);color:var(--text)}
     .cmp-search:focus,.compare-select:focus{outline:2px solid var(--accent);outline-offset:1px}
     .cmp-reset{padding:8px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);color:var(--text-muted);font:inherit;cursor:pointer}
@@ -65,7 +70,7 @@
 
     <header class="hero" id="top">
       <div class="hero-top-row">
-        <span class="hero-kicker">横断比較ガイド｜全14プラン（国内・海外）</span>
+        <span class="hero-kicker">横断比較ガイド｜全16プラン（国内・海外）</span>
         <a class="hero-back" href="index.html">← ポータルへ</a>
       </div>
       <h1 class="hero-title">全旅行 比較＆ソート表</h1>
@@ -80,9 +85,9 @@
 
         <div class="compare-controls">
           <div class="filter-pills" id="status-filter-bar" role="tablist" aria-label="分類で絞り込み" style="margin-bottom: 0;">
-            <button type="button" class="pill-btn is-active" data-status-filter="all">すべて（14件）</button>
+            <button type="button" class="pill-btn is-active" data-status-filter="all">すべて（16件）</button>
             <button type="button" class="pill-btn" data-status-filter="concrete">具体化（2件）</button>
-            <button type="button" class="pill-btn" data-status-filter="idea">計画案（11件）</button>
+            <button type="button" class="pill-btn" data-status-filter="idea">計画案（13件）</button>
             <button type="button" class="pill-btn" data-status-filter="done">済（1件）</button>
           </div>
 
@@ -90,7 +95,7 @@
             <div class="compare-sort-group">
               <label for="sort-key-select" class="compare-sort-label">並び替え：</label>
               <select id="sort-key-select" class="compare-select">
-                <option value="id">旅ID順（001〜014）</option>
+                <option value="id">旅ID順（001〜016）</option>
                 <option value="budgetMin">概算予算（下限）</option>
                 <option value="budgetMax">概算予算（上限）</option>
                 <option value="perMin">1人あたり予算（下限）</option>
@@ -319,6 +324,34 @@
                 <td>マイカー＋フェリー（宇野〜直島）</td>
                 <td class="compare-price">¥83,000〜¥195,000<span class="compare-note">2名合計</span></td>
               </tr>
+
+              <tr data-id="15" data-status="idea" data-status-rank="2" data-date="99990501" data-days="4" data-people="2" data-budget-min="158000" data-budget-max="169500">
+                <td><span class="trip-id">015</span></td>
+                <td><span class="trip-status trip-status--idea">計画案</span></td>
+                <td>
+                  <a class="compare-title-link" href="015-hakodate-4nights/index.html">函館・湯の川温泉 夫婦ふたり旅</a>
+                  <span class="compare-note">2ケース比較（1:HIS 3泊4日 / 2:LCC＋新千歳経由 4泊5日）</span>
+                </td>
+                <td>時期未定（閑散期・平日）</td>
+                <td>3泊4日 / 4泊5日</td>
+                <td>2名</td>
+                <td>ANA/AIRDO（HIS） / LCC＋バス・JR特急</td>
+                <td class="compare-price">¥158,000〜¥169,500<span class="compare-note">ケース2目安（ケース1はHIS代金＋約5.3万）</span></td>
+              </tr>
+
+              <tr data-id="16" data-status="idea" data-status-rank="2" data-date="99990601" data-days="5" data-people="2" data-budget-min="148700" data-budget-max="189100">
+                <td><span class="trip-id">016</span></td>
+                <td><span class="trip-status trip-status--idea">計画案</span></td>
+                <td>
+                  <a class="compare-title-link" href="016-ishigaki-iriomote/index.html">石垣島・西表島・竹富島 夫婦ふたり旅</a>
+                  <span class="compare-note">2ケース比較（1:Peach＋4連泊 4泊5日 / 2:HIS 3泊4日）</span>
+                </td>
+                <td>時期未定（オフシーズン平日）</td>
+                <td>4泊5日 / 3泊4日</td>
+                <td>2名</td>
+                <td>Peach直行便＋1日レンタカー＋高速船 / HISツアー</td>
+                <td class="compare-price">¥148,700〜¥189,100<span class="compare-note">ケース1目安（ケース2はHIS代金＋約6.3〜7.2万）</span></td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -375,19 +408,34 @@
       function renderStats(rows) {
         if (!statsEl) return;
         if (!rows.length) { statsEl.innerHTML = ""; return; }
-        const by = (k, f) => rows.reduce((a, b) => (f(Number(b.dataset[k]), Number(a.dataset[k])) ? b : a));
-        const low = by("perMin", (x, y) => x < y);
-        const high = by("perMax", (x, y) => x > y);
-        const short = by("days", (x, y) => x < y);
-        const long = by("days", (x, y) => x > y);
+        const top3 = (cmp) => rows.slice().sort((a, b) => cmp(a, b) || (Number(a.dataset.id) - Number(b.dataset.id))).slice(0, 3);
+        const low3 = top3((a, b) => Number(a.dataset.perMin) - Number(b.dataset.perMin) || Number(a.dataset.perMax) - Number(b.dataset.perMax));
+        const high3 = top3((a, b) => Number(b.dataset.perMax) - Number(a.dataset.perMax) || Number(b.dataset.perMin) - Number(a.dataset.perMin));
+        const short3 = top3((a, b) => Number(a.dataset.days) - Number(b.dataset.days) || Number(a.dataset.perMin) - Number(b.dataset.perMin));
+        const long3 = top3((a, b) => Number(b.dataset.days) - Number(a.dataset.days) || Number(b.dataset.perMax) - Number(a.dataset.perMax));
         const t = (r) => r.querySelector(".compare-title-link").textContent;
         const id = (r) => r.querySelector(".trip-id").textContent;
-        const card = (l, v, s) => '<div class="cmp-stat"><span class="cmp-stat-label">' + l + '</span><span class="cmp-stat-value">' + v + '</span><span class="cmp-stat-sub">' + s + '</span></div>';
+        const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+        const card = (l, list, valFn) => {
+          const items = list.map((r, i) => {
+            const name = id(r) + " " + t(r);
+            const val = valFn(r);
+            return '<li class="cmp-stat-item" title="' + esc(name + "（" + val + "）") + '">' +
+              '<span class="cmp-stat-rank">' + (i + 1) + '.</span>' +
+              '<span class="cmp-stat-name">' + esc(name) + '</span>' +
+              '<span class="cmp-stat-val">' + esc(val) + '</span>' +
+            '</li>';
+          }).join("");
+          return '<div class="cmp-stat"><span class="cmp-stat-label">' + l + '</span><ol class="cmp-stat-list">' + items + '</ol></div>';
+        };
+        const lowVal = (r) => r.dataset.perMin === r.dataset.perMax ? yen(r.dataset.perMin) : yen(r.dataset.perMin) + "〜";
+        const highVal = (r) => r.dataset.perMin === r.dataset.perMax ? yen(r.dataset.perMax) : "〜" + yen(r.dataset.perMax);
+        const daysVal = (r) => r.children[4].textContent;
         statsEl.innerHTML =
-          card("1人あたり最安", yen(low.dataset.perMin) + "〜", id(low) + " " + t(low)) +
-          card("1人あたり最高", "〜" + yen(high.dataset.perMax), id(high) + " " + t(high)) +
-          card("最短", short.children[4].textContent, id(short) + " " + t(short)) +
-          card("最長", long.children[4].textContent, id(long) + " " + t(long));
+          card("1人あたり最安 ベスト3", low3, lowVal) +
+          card("1人あたり最高 ベスト3", high3, highVal) +
+          card("最短 ベスト3", short3, daysVal) +
+          card("最長 ベスト3", long3, daysVal);
       }
 
       let currentSortKey = "id";

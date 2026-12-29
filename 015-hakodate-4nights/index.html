@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>函館 夫婦ふたり旅（2ケース比較：HISツアー3泊4日 vs LCC＋地上移動4泊5日）｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-idea">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（計画案の配色テーマ） -->
+    <header class="hero hero--idea" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 015｜計画案・2ケース比較（3泊4日／4泊5日 夫婦旅）</span>
+        <a class="hero-back" href="../index.html#group-idea">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">函館・湯の川温泉 夫婦ふたり旅<br>2ケース比較しおり</h1>
+      <p class="hero-meta">
+        <span>📅 ケース1：3泊4日（HISツアー）／ ケース2：4泊5日（LCC＋地上移動）</span>
+        <span>✈️ 福岡空港発着（レンタカー不要・市電＆JR普通列車活用）</span>
+        <span>👥 2名（夫婦旅・時期検討中）</span>
+      </p>
+      <p class="hero-note">
+        函館の定番（朝市・赤レンガ・函館山夜景・五稜郭・函館美術館・湯の川温泉・大沼国定公園）をレンタカーなしで巡る2つのプランを比較しています。日程と代金が合えば移動負担が圧倒的に軽い<strong>【ケース1】HISツアー（函館空港利用・3泊4日）</strong>、繁忙期や航空券セール活用で費用を抑えたい場合は<strong>【ケース2】LCC＋新千歳経由（4泊5日）</strong>を選ぶ構成です。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#cases">2ケース比較</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算比較</a>
+      <a href="#todo">チェックリスト</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.jpg"
+            data-title="函館山夜景・金森赤レンガ倉庫・函館市電のイメージ"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.jpg" alt="函館山の夜景と金森赤レンガ倉庫、レトロな函館市電の水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">夜景・市電</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">函館山夜景＆赤レンガ・市電</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-hakodate-gourmet.jpg"
+            data-title="函館朝市の海鮮丼・函館塩ラーメン・大門横丁・湯の川温泉"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-hakodate-gourmet.jpg" alt="函館朝市の海鮮丼、塩ラーメン、大門横丁の赤提灯、湯の川温泉の水彩イラスト" loading="lazy">
+              <span class="thumb-page-badge">グルメ・温泉</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">朝市・塩ラーメン・屋台・温泉</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 2つのプラン比較 -->
+      <section class="section" id="cases">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            1. 2つの移動・宿泊ケース比較
+          </h2>
+          <p class="section-sub">HISツアー（3泊4日） vs LCC＋地上移動（4泊5日）</p>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>比較項目</th>
+                <th>【ケース1】HISパッケージ（快適・時短）</th>
+                <th>【ケース2】LCC＋地上移動（最安重視）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>日程・泊数</strong></td>
+                <td><strong>3泊4日</strong>（有給・休みを1日節約）</td>
+                <td><strong>4泊5日</strong>（初日・最終日は移動中心）</td>
+              </tr>
+              <tr>
+                <td><strong>往復ルート</strong></td>
+                <td>福岡空港 ⇄ 函館空港（ANA / AIRDO利用）<span class="compare-note">商品コード：FZ-F400054-B3C</span></td>
+                <td>福岡空港 ⇄ 新千歳空港（LCC）＋ 新千歳 ⇄ 函館（高速バス約5.5〜6h または JR特急約3h15m）</td>
+              </tr>
+              <tr>
+                <td><strong>宿泊エリア</strong></td>
+                <td>函館駅前・五稜郭・湯の川温泉の11ホテルから選択（温泉宿も可）</td>
+                <td>函館駅前ビジネスホテル4連泊（禁煙・エコ清掃等）</td>
+              </tr>
+              <tr>
+                <td><strong>手荷物・特典</strong></td>
+                <td>ANA/AIRDO基準（受託20kg無料枠あり）＋<strong>五稜郭タワー展望台入場券付き</strong></td>
+                <td>LCC機内持込7kg制限（受託20kg×1個往復＋約7,000円で運用）</td>
+              </tr>
+              <tr>
+                <td><strong>選び方の目安</strong></td>
+                <td>ツアー代金が2名で<strong>10〜13万円前後</strong>の日程なら、移動負担の少なさ・温泉宿選択・特典込みで最有力。</td>
+                <td>連休等でツアーが高騰する時期や、LCCセール（往復2名4万円台）を狙える場合におすすめ。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ④ 旅程 -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            2. 旅程モデル（ケース1：3泊4日 ／ ケース2：4泊5日）
+          </h2>
+          <p class="section-sub">タップで各日を開閉</p>
+        </div>
+
+        <!-- ケース1：3泊4日コンパクトモデル -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">【ケース1】3泊4日モデル（HISツアー）</span>
+              <span class="day-date">函館空港発着で長距離バス・特急をカットし、観光内容は4泊5日と同等を確保</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">1日目</span>
+                <span class="timeline-tag" data-type="move">福岡→函館空港</span>
+              </div>
+              <p class="timeline-title">函館到着 → ベイエリア・元町散策 → 函館山夜景 → 大門横丁</p>
+              <p class="timeline-memo">函館空港からシャトルバス等で市内へ（約20分）。ホテルに荷物を預け、金森赤レンガ倉庫・八幡坂・函館山夜景を満喫後、大門横丁で乾杯。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">2日目</span>
+                <span class="timeline-tag">市電1日乗車券</span>
+              </div>
+              <p class="timeline-title">函館朝市 → 五稜郭タワー（特典券）→ 函館美術館 → 湯の川温泉</p>
+              <p class="timeline-memo">朝からどんぶり横丁で海鮮丼。五稜郭公園・あじさいの塩ラーメン・北海道立函館美術館（月曜休館注意）を巡り、湯の川温泉へ（温泉宿泊も可）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">3日目</span>
+                <span class="timeline-tag">JR普通列車</span>
+              </div>
+              <p class="timeline-title">大沼国定公園 日帰り自然散策 ＆ 函館最後の夜の夕食</p>
+              <p class="timeline-memo">函館駅からJR普通列車（片道540円）で大沼公園へ。「島巡りの路」やサイクリング、名物「沼の家」の大沼だんごを楽しみ、夜は塩ジンギスカンや回転寿司へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">4日目</span>
+                <span class="timeline-tag" data-type="move">函館空港→福岡</span>
+              </div>
+              <p class="timeline-title">朝市でお土産購入 → 函館空港から帰路へ</p>
+              <p class="timeline-memo">ANA/AIRDOは受託手荷物20kg無料枠があるため、お土産も余裕をもって持ち帰り可能（海産物の冷蔵・冷凍品はクール便発送も便利）。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- ケース2：1日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">【ケース2】1日目（4泊5日・LCC＋地上移動）</span>
+              <span class="day-date">福岡出発 → 新千歳経由で函館到着・屋台村で乾杯</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">06:30〜08:00</span>
+                <span class="timeline-tag" data-type="move">自宅最寄り → 福岡空港</span>
+              </div>
+              <p class="timeline-title">公共交通で福岡空港へ移動</p>
+              <p class="timeline-memo">電車・地下鉄空港線を乗り継ぎ福岡空港へ。LCCは出発30〜45分前に搭乗手続き・手荷物預けが締め切られるため余裕をもって到着します。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:30〜11:50</span>
+                <span class="timeline-tag" data-type="move">空路（LCC直行便）</span>
+              </div>
+              <p class="timeline-title">福岡空港 → 新千歳空港（約2時間20分）</p>
+              <p class="timeline-memo">機内飲食は有料のため、福岡空港の売店で飲み物や軽食を購入してから搭乗すると節約になります。新千歳到着後、乗継の待ち時間で名物「空弁」や焼きたてパンを調達。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:40〜18:10</span>
+                <span class="timeline-tag" data-type="move">道内地上移動（JRなら16:00着）</span>
+              </div>
+              <p class="timeline-title">新千歳空港 → 函館駅前（高速バス または JR特急）</p>
+              <p class="timeline-memo"><strong>車窓からの道南風景：</strong>高速バス（約5.5〜6時間）は途中のサービスエリアで休憩あり。JR特急「北斗」（約3時間15分）利用の場合は進行方向左側の座席を指定すると、長万部〜森間で内浦湾（噴火湾）の海景色が楽しめます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:30〜19:00</span>
+                <span class="timeline-tag" data-type="stay">宿泊1〜4泊目（4連泊）</span>
+              </div>
+              <p class="timeline-title">函館駅前ホテル チェックイン</p>
+              <p class="timeline-memo">荷物を部屋に置き、身軽な服装で夜の街へ出発。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">19:15〜21:30</span>
+                <span class="timeline-tag" data-type="food">夕食・屋台ハシゴ</span>
+              </div>
+              <p class="timeline-title">大門横丁（はこだて屋台村）（函館駅徒歩約2分）</p>
+              <p class="timeline-memo">26軒の屋台が集う昭和レトロ横丁。1軒で長居せず「1軒1〜2品＋ドリンク1杯」で2〜3軒ハシゴするのが粋な楽しみ方。活イカ刺し、つぶ貝焼き、ザンギ（北海道風唐揚げ）が定番です。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- ケース2：2日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">【ケース2】2日目（4泊5日）</span>
+              <span class="day-date">函館朝市・ベイエリア・元町散策・函館山夜景（市電1日乗車券 800円）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:00〜09:30</span>
+                <span class="timeline-tag" data-type="food">朝食・市場散策</span>
+              </div>
+              <p class="timeline-title">函館朝市・どんぶり横丁市場（ホテル徒歩約2分）</p>
+              <p class="timeline-memo">約250店舗が並ぶ北海道屈指の市場。まずは市場内を一周して価格とネタを比較。どんぶり横丁市場では好きなネタを3〜4種選べる「お好み丼（1,800〜2,500円前後）」が高コスパ。駅二市場の「活いか釣堀」は見学だけでも楽しめます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:45〜12:00</span>
+                <span class="timeline-tag">港町景観・買物</span>
+              </div>
+              <p class="timeline-title">金森赤レンガ倉庫群（市電「十字街」下車 徒歩5分）</p>
+              <p class="timeline-memo">運河沿いに並ぶ7棟の赤レンガ倉庫は絶好の写真スポット。館内の「函館ヒストリープラザ」や「BAYはこだて」で、北海道限定のクラフト雑貨やオルゴール、ガラス細工のショッピングを楽しめます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:15〜13:30</span>
+                <span class="timeline-tag" data-type="food">ご当地B級グルメ</span>
+              </div>
+              <p class="timeline-title">ラッキーピエロ ベイエリア本店 ／ ハセガワストア</p>
+              <p class="timeline-memo">函館市民のソウルフード2大巨頭。ラッキーピエロの『チャイニーズチキンバーガー（約450円）』と、隣り合うハセガワストアの『やきとり弁当（豚精肉串・約550円）』を半分ずつシェアするのもおすすめです。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:45〜16:30</span>
+                <span class="timeline-tag">歴史建築・坂道散策</span>
+              </div>
+              <p class="timeline-title">元町エリア・八幡坂・教会群（ベイエリアから徒歩散策）</p>
+              <p class="timeline-memo">「八幡坂」は坂の上から振り返ると真っ直ぐな石畳の先に函館港と青函連絡船摩周丸を一望。周辺には「旧函館区公会堂」「函館ハリストス正教会」「カトリック元町教会」が徒歩5分圏内に集中しています。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">17:00〜19:30</span>
+                <span class="timeline-tag">絶景・夜景鑑賞</span>
+              </div>
+              <p class="timeline-title">函館山展望台（ロープウェイ往復 1,800円）</p>
+              <p class="timeline-memo">日没の約30分前に山頂到着がベスト。トワイライトタイムから街明かりが灯る瞬間まで見届けられます。山頂は夏でも風冷えするため、防風の上着を必ず持参してください。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">20:00〜21:30</span>
+                <span class="timeline-tag" data-type="food">夕食</span>
+              </div>
+              <p class="timeline-title">市電で函館駅前へ戻り夕食</p>
+              <p class="timeline-memo">夜景鑑賞後はロープウェイ下り便が混雑するため少し時間をずらして下山。駅周辺でラーメンや居酒屋、または「ラッキーピエロ 函館駅前店」でカレーやオムライスを楽しむのも手頃です。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- ケース2：3日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">【ケース2】3日目（4泊5日）</span>
+              <span class="day-date">五稜郭・北海道立函館美術館・塩ラーメン・湯の川温泉（市電1日乗車券 800円）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:30〜11:30</span>
+                <span class="timeline-tag">特別史跡・展望</span>
+              </div>
+              <p class="timeline-title">五稜郭タワー・五稜郭公園（市電「五稜郭公園前」徒歩15分）</p>
+              <p class="timeline-memo">五稜郭タワー展望台（大人1,000円）から地上90mの星形堀と箱館戦争の展示模型を一望。展望後は公園内の橋を渡り、復元された「箱館奉行所」の日本建築と堀沿いの散策路を歩きます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:45〜12:45</span>
+                <span class="timeline-tag" data-type="food">昼食・塩ラーメン</span>
+              </div>
+              <p class="timeline-title">函館麺厨房 あじさい 本店（五稜郭タワー向かい）</p>
+              <p class="timeline-memo">昆布と豚鶏出汁が香る王道の函館塩ラーメン。看板の『味彩塩拉麺（約900円）』は透き通った黄金色のスープ。昼時は行列ができるため12時前の入店がスムーズです。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">13:00〜14:30</span>
+                <span class="timeline-tag">美術館（月曜休館）</span>
+              </div>
+              <p class="timeline-title">北海道立函館美術館（五稜郭公園隣接）</p>
+              <p class="timeline-memo">五稜郭の緑に囲まれた落ち着いた美術館。金子鷗亭記念室をはじめとする現代書道コレクションや横山大観・道南出身の画家たちの作品を鑑賞できます（常設展は大人500円前後）。※月曜休館に注意。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:00〜18:00</span>
+                <span class="timeline-tag" data-type="stay">日帰り温泉・足湯</span>
+              </div>
+              <p class="timeline-title">湯の川温泉（市電終点「湯の川温泉」下車）</p>
+              <p class="timeline-memo">北海道三大温泉郷のひとつ。「湯元 啄木亭」などのホテル日帰り入浴（約1,000円）や昔ながらの温泉銭湯「永寿湯温泉（490円）」で源泉かけ流しの名湯を堪能。電停近くの無料足湯「湯巡り舞台」も人気です。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:45〜20:30</span>
+                <span class="timeline-tag" data-type="food">夕食</span>
+              </div>
+              <p class="timeline-title">市電で函館駅前へ戻り夕食</p>
+              <p class="timeline-memo">「根室花まる キラリス函館店」などの回転寿司や、地元スーパー（マックスバリュ若松店）で北海道限定の刺身・惣菜・サッポロクラシックを購入してホテルでゆっくり晩酌するのも節約＆快適です。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- ケース2：4日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">【ケース2】4日目（4泊5日）</span>
+              <span class="day-date">大沼国定公園へ日帰り自然散策（JR普通列車・片道540円）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:00〜09:50</span>
+                <span class="timeline-tag" data-type="move">JR函館本線 普通列車</span>
+              </div>
+              <p class="timeline-title">函館駅 → 大沼公園駅（片道540円）</p>
+              <p class="timeline-memo">特急に乗らず普通列車（ワンマンカー等）を利用することで片道540円と格安。新函館北斗駅周辺や田園風景を眺めながら約50分のローカル線旅を楽しめます。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">10:00〜12:30</span>
+                <span class="timeline-tag">自然散策・自転車</span>
+              </div>
+              <p class="timeline-title">大沼国定公園 散策・サイクリング（大沼公園駅 徒歩5分）</p>
+              <p class="timeline-memo">秀峰・駒ヶ岳と大小126の島々が織りなす水郷。駅徒歩すぐの「島巡りの路（約50分・無料）」は18の橋で小島を渡る絶景ハイキングコース。駅前のレンタサイクル（1日約1,000円）で湖畔一周（約14km・約70分）も爽快です。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:30〜14:00</span>
+                <span class="timeline-tag" data-type="food">名物だんご＆昼食</span>
+              </div>
+              <p class="timeline-title">元祖 大沼だんご（沼の家）＆湖畔ランチ</p>
+              <p class="timeline-memo">明治38年創業、大沼公園駅前の老舗「沼の家」の『大沼だんご（小折 約450円）』は「あん＆醤油」または「胡麻＆醤油」。消費期限が当日限りのため現地で必ず味わいたい逸品です。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">14:45〜15:35</span>
+                <span class="timeline-tag" data-type="move">JR普通列車</span>
+              </div>
+              <p class="timeline-title">大沼公園駅 → 函館駅</p>
+              <p class="timeline-memo">JR普通列車で函館駅へ帰着。ホテルに戻って一休みし、翌日の帰宅に向けた荷物整理を行います。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:00〜20:30</span>
+                <span class="timeline-tag" data-type="food">夕食</span>
+              </div>
+              <p class="timeline-title">函館最後の夜の夕食</p>
+              <p class="timeline-memo">函館名物の塩ジンギスカン（大門エリアの専門店等）やスープカレー、または1〜2日目に気に入ったお店を再訪して夫婦で旅の思い出を振り返ります。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- ケース2：5日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">【ケース2】5日目（4泊5日）</span>
+              <span class="day-date">朝市でお土産購入 → 函館出発・帰着</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:30〜10:30</span>
+                <span class="timeline-tag">お土産・クール便</span>
+              </div>
+              <p class="timeline-title">ホテルチェックアウト・お土産購入（函館朝市・駅ビル・ハコビバ）</p>
+              <p class="timeline-memo">ホッケの開き、イカの塩辛、松前漬け、がごめ昆布などの海産物は朝市で購入し、店舗から自宅へクール便発送するのがベスト（LCCの7kg重量制限超過による高額な追加料金を防げます）。スイーツは「ペイストリースナッフルスのチーズオムレット」や「五島軒のカレー」が定番。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:00〜16:30</span>
+                <span class="timeline-tag" data-type="move">道内地上移動（JRなら13:00発）</span>
+              </div>
+              <p class="timeline-title">函館駅前 → 新千歳空港</p>
+              <p class="timeline-memo">帰路のフライト時間に合わせて余裕をもって移動（高速バス約5.5〜6時間／JR特急約3時間15分）。新千歳空港ではフライト前に「北海道ラーメン道場」や「きのとやの極上牛乳ソフト」で最後の北海道グルメを満喫。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:00〜20:40</span>
+                <span class="timeline-tag" data-type="move">空路・帰着</span>
+              </div>
+              <p class="timeline-title">新千歳空港 → 福岡空港 → 最寄りエリア帰着</p>
+              <p class="timeline-memo">LCC直行便で福岡空港へ帰着。到着後、地下鉄空港線と電車を乗り継ぎ、22:30頃までに無事帰宅。</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- ⑤ リンク集 -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            3. リンク集
+          </h2>
+          <p class="section-sub">ツアー・交通・観光・グルメ</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="transport">ツアー・交通予約</button>
+          <button type="button" class="pill-btn" data-filter="sight">観光・温泉</button>
+          <button type="button" class="pill-btn" data-filter="food">グルメ・朝市</button>
+        </div>
+
+        <!-- ツアー・交通予約 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="transport">
+          <h3 class="link-category-title">✈️ ツアー・交通予約</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://domestic-tour.his-j.com/tour/detail/?code=FZ-F400054-B3C&roomType=twoPerRoom&intcid=TourSearch_4days" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🧳</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">HIS 函館・湯の川温泉 4日間</p>
+                <p class="link-tile-note">ケース1候補（FZ-F400054-B3C）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.flypeach.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍑</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">Peach（ピーチ）</p>
+                <p class="link-tile-note">ケース2：福岡 ⇔ 新千歳 LCC</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.jetstar.com/jp/ja/home" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⭐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">Jetstar（ジェットスター）</p>
+                <p class="link-tile-note">ケース2：福岡 ⇔ 新千歳 LCC</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://secure.j-bus.co.jp/hon" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚌</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">発車オーライネット</p>
+                <p class="link-tile-note">ケース2：高速はこだて号 早割</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.eki-net.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚆</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">JR東日本・北海道 えきねっと</p>
+                <p class="link-tile-note">ケース2：特急「北斗」トクだ値</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 観光・温泉 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="sight">
+          <h3 class="link-category-title">🏔️ 観光・美術館・温泉</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://334.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌃</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">函館山ロープウェイ</p>
+                <p class="link-tile-note">営業時間・運行状況・夜景鑑賞</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.goryokaku-tower.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⭐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">五稜郭タワー</p>
+                <p class="link-tile-note">ケース1は展望台入場券付き</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://artmuseum.pref.hokkaido.lg.jp/hkd/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🖼️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">北海道立函館美術館</p>
+                <p class="link-tile-note">五稜郭隣接・月曜休館要確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://onumakouen.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌲</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">大沼国定公園（大沼国際交流プラザ）</p>
+                <p class="link-tile-note">島巡りの路・レンタサイクル案内</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- グルメ・朝市 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="food">
+          <h3 class="link-category-title">🍜 グルメ・朝市</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.hakodate-asaichi.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🦀</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">函館朝市・どんぶり横丁市場</p>
+                <p class="link-tile-note">お好み丼・海産物・クール便発送</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://luckypierrot.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍔</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ラッキーピエロ</p>
+                <p class="link-tile-note">函館限定のソウルフード</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.hasesuto.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍱</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ハセガワストア</p>
+                <p class="link-tile-note">名物やきとり弁当（豚精肉串）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.ajisai.tv/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍜</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">函館麺厨房 あじさい</p>
+                <p class="link-tile-note">五稜郭タワー向かい・王道塩ラーメン</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑥ 予算比較表（ご夫婦2名合計） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            4. 予算比較表（ご夫婦2名合計）
+          </h2>
+          <p class="section-sub">ケース1（HIS 3泊4日） vs ケース2（LCC＋地上移動 4泊5日）</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">ご夫婦2名 総予算目安（お土産・クール便送料別）</span>
+          <span class="budget-summary-total">ケース1：HISツアー代金＋現地約5万円 ／ ケース2：約15.8万〜16.95万円</span>
+          <span class="budget-summary-meta">ケース2の交通＋宿（4泊）部分は約9.8万〜10.95万円。HISツアー代金が2名で10〜13万円前後ならケース1が最有力です</span>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>費目</th>
+                <th>【ケース1】HISツアー（3泊4日）</th>
+                <th>【ケース2】LCC＋地上移動（4泊5日）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>最寄り ⇔ 福岡空港アクセス（2名往復）</td>
+                <td class="compare-price">約 ¥6,000</td>
+                <td class="compare-price">約 ¥6,000</td>
+              </tr>
+              <tr>
+                <td>航空券＋道内地上移動＋宿泊</td>
+                <td class="compare-price">HISツアー代金（時期・ホテルにより変動）<span class="compare-note">ANA/AIRDO函館利用・3泊・五稜郭タワー券付</span></td>
+                <td class="compare-price">約 ¥98,000〜¥109,500<span class="compare-note">LCC 4.5万＋バス1.8万/JR2.95万＋宿4泊3.5万</span></td>
+              </tr>
+              <tr>
+                <td>函館現地交通費（市電1日券・大沼JR等）</td>
+                <td class="compare-price">約 ¥9,000<span class="compare-note">函館空港シャトル含む</span></td>
+                <td class="compare-price">約 ¥7,800</td>
+              </tr>
+              <tr>
+                <td>食事代（朝食・昼食・夕食居酒屋）</td>
+                <td class="compare-price">約 ¥32,000前後<span class="compare-note">3泊4日分（朝市・屋台・B級グルメ等）</span></td>
+                <td class="compare-price">約 ¥38,000<span class="compare-note">朝昼5日分 1.6万＋夜4日分 2.2万</span></td>
+              </tr>
+              <tr>
+                <td>観光施設・温泉入浴料（2名分）</td>
+                <td class="compare-price">約 ¥6,200<span class="compare-note">五稜郭タワー（2,000円分）はツアー特典で0円</span></td>
+                <td class="compare-price">約 ¥8,200<span class="compare-note">ロープウェイ・五稜郭・美術館・湯の川温泉</span></td>
+              </tr>
+              <tr>
+                <td><strong>合計予算目安（ご夫婦2名合計）</strong></td>
+                <td class="compare-price"><strong>HIS代金 ＋ 約 ¥53,200</strong></td>
+                <td class="compare-price"><strong>約 ¥158,000〜¥169,500</strong><span class="compare-note">バス15.8万 / JR16.95万（1人約7.9万〜8.48万）</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ⑦ 予約手配＆持ち物チェックリスト -->
+      <section class="section" id="todo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            予約手配＆持ち物チェックリスト
+          </h2>
+          <p class="section-sub" data-todo-count="015-hakodate-4nights">済 0 / 5</p>
+        </div>
+
+        <div class="todo-card">
+          <ul class="todo-grid todo-grid--stack" data-todo-list="015-hakodate-4nights">
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="his-vs-lcc-price-check">
+                <span class="todo-body">
+                  <span class="todo-text">希望日程でHISツアー代金を確認し、ケース2（約10〜11万円枠）と比較</span>
+                  <span class="todo-note">2名合計10〜13万円前後ならケース1（3泊4日・函館空港利用）、割高な時期ならケース2を選択。</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="ground-transit-book">
+                <span class="todo-body">
+                  <span class="todo-text">【ケース2の場合】LCCセール＆地上移動（高速バス早割／えきねっとトクだ値）を予約</span>
+                  <span class="todo-note">LCC受託手荷物は2人で1つ（20kg）だけ往復追加すると約4,000〜6,000円節約。JR特急は14日前までに予約。</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="museum-monday-check">
+                <span class="todo-body">
+                  <span class="todo-text">北海道立函館美術館の休館日（月曜）を避けて日程を配置</span>
+                  <span class="todo-note">五稜郭エリア訪問日が月曜に重ならないよう前後日と入れ替え調整。</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="warm-clothes-shoes">
+                <span class="todo-body">
+                  <span class="todo-text">防寒着・歩きやすい靴の準備</span>
+                  <span class="todo-note">函館は九州より年間を通じて気温が低く、特に海風と函館山山頂は冷え込みます。重ね着できる上着・防風アウター必須。</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="lightweight-carryon-bag">
+                <span class="todo-body">
+                  <span class="todo-text">手荷物対策（LCC時は7kg制限／海産物はクール便活用）</span>
+                  <span class="todo-note">ケース2は機内持込7kg以内（個数2個まで）に注意。重いお土産は朝市から宅配便で発送すること。</span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

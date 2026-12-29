@@ -9,6 +9,173 @@
   <link rel="icon" href="shared/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="shared/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="shared/style.css">
+  <style>
+    .portal-search-bar {
+      margin: 12px 0 4px;
+      padding: 10px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      scroll-margin-top: 84px;
+    }
+    .portal-search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .portal-search-input-wrap {
+      position: relative;
+      flex: 1 1 210px;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+    }
+    .portal-search-icon {
+      position: absolute;
+      left: 11px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+    .portal-search-input {
+      width: 100%;
+      min-height: 42px;
+      padding: 8px 38px 8px 32px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.95rem;
+    }
+    .portal-search-input:focus,
+    .portal-jump-select:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+      background: var(--surface);
+    }
+    .portal-search-clear {
+      position: absolute;
+      right: 4px;
+      width: 34px;
+      height: 34px;
+      border: 0;
+      border-radius: 99px;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 1.1rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .portal-search-clear:hover {
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+    .portal-jump-select {
+      flex: 1 1 190px;
+      min-width: 0;
+      min-height: 42px;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .portal-search-meta {
+      margin-top: 6px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .portal-search-empty {
+      margin: 16px 0;
+      padding: 24px 16px;
+      text-align: center;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-md);
+      color: var(--text-muted);
+    }
+    .portal-search-empty-btn {
+      margin-top: 10px;
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      background: var(--surface-soft);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .portal-group,
+    .trip-card {
+      scroll-margin-top: 84px;
+    }
+    .trip-card.is-jump-target {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+      transition: outline-color 0.3s ease;
+    }
+    .portal-jump-btn.is-zero {
+      opacity: 0.45;
+    }
+    .portal-fab-group {
+      position: fixed;
+      right: 14px;
+      bottom: 16px;
+      z-index: 60;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .portal-fab-group.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    .portal-fab {
+      width: 46px;
+      height: 46px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(6px);
+      box-shadow: var(--shadow-md);
+      color: var(--accent-dark);
+      font-size: 1.05rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .portal-fab:active {
+      transform: scale(0.95);
+    }
+    @media print {
+      .portal-search-bar,
+      .portal-fab-group {
+        display: none;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -51,8 +218,9 @@
         <span class="portal-stats-sep" aria-hidden="true">|</span>
         <span>済 <strong id="count-done">0</strong></span>
       </div>
-      <div>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;">
         <a class="portal-compare-cta" href="compare.html">📊 全旅行を比較・ソートする ›</a>
+        <a class="portal-compare-cta" href="past-trips.html">📚 過去の家族旅行（P01〜P23） ›</a>
       </div>
     </header>
 
@@ -75,6 +243,34 @@
     </nav>
 
     <main>
+      <section class="portal-search-bar" id="portal-search-bar" aria-label="旅行の検索とジャンプ">
+        <div class="portal-search-row">
+          <div class="portal-search-input-wrap">
+            <span class="portal-search-icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="portal-search"
+              class="portal-search-input"
+              placeholder="キーワード検索（例：温泉、美術館、001）"
+              aria-label="キーワード検索"
+              enterkeyhint="search"
+            >
+            <button type="button" id="portal-search-clear" class="portal-search-clear" aria-label="検索をクリア" hidden>✕</button>
+          </div>
+          <select id="portal-trip-jump" class="portal-jump-select" aria-label="旅行を選んでジャンプ">
+            <option value="">旅を選んでジャンプ…</option>
+          </select>
+        </div>
+        <div class="portal-search-meta" id="portal-search-meta" hidden>
+          <span id="portal-search-count"></span>
+        </div>
+      </section>
+
+      <div id="portal-search-empty" class="portal-search-empty" hidden>
+        <div>条件に合う旅行が見つかりませんでした。</div>
+        <button type="button" id="portal-search-reset" class="portal-search-empty-btn">検索をリセット</button>
+      </div>
+
       <!--
         ▼ 新しい旅行を追加するときは、該当するグループ（#group-concrete / #group-idea / #group-done）の
           .trip-list 内にカードをコピーして追加してください。
@@ -448,6 +644,58 @@
               </div>
             </div>
           </a>
+
+          <!-- 計画案：旅ID 015（時期未定 函館・湯の川温泉 2ケース比較） -->
+          <a class="trip-card trip-card--idea" href="015-hakodate-4nights/index.html">
+            <div class="trip-card-thumb">
+              <img src="015-hakodate-4nights/assets/portal-cover.jpg" width="1200" height="675" alt="函館・湯の川温泉 夫婦ふたり旅（2ケース比較）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">旅ID 015</span>
+                <span class="trip-status trip-status--idea">計画案</span>
+                <span class="trip-card-date">3泊4日 / 4泊5日（時期未定・2ケース比較）</span>
+              </div>
+              <h3 class="trip-card-title">函館・湯の川温泉 夫婦ふたり旅</h3>
+              <p class="trip-card-desc">HISツアー（ANA/AIRDO函館空港利用・3泊4日・五稜郭タワー券付）と、LCC＋新千歳地上移動（4泊5日）の2ケース比較。函館朝市・赤レンガ・函館山夜景・五稜郭・湯の川温泉・大沼国定公園を巡る旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">イラスト</span>
+                  <span class="trip-tag">2ケース比較</span>
+                  <span class="trip-tag">旅程</span>
+                  <span class="trip-tag">リンク</span>
+                  <span class="trip-tag">予算</span>
+                </div>
+                <span class="trip-open-hint">計画案を開く ›</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- 計画案：旅ID 016（時期未定 石垣島・西表島・竹富島 2ケース比較） -->
+          <a class="trip-card trip-card--idea" href="016-ishigaki-iriomote/index.html">
+            <div class="trip-card-thumb">
+              <img src="016-ishigaki-iriomote/assets/portal-cover.svg" width="1200" height="675" alt="石垣島・西表島・竹富島 夫婦ふたり旅（2ケース比較）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">旅ID 016</span>
+                <span class="trip-status trip-status--idea">計画案</span>
+                <span class="trip-card-date">4泊5日 / 3泊4日（オフシーズン・2ケース比較）</span>
+              </div>
+              <h3 class="trip-card-title">石垣島・西表島・竹富島 夫婦ふたり旅</h3>
+              <p class="trip-card-desc">Peach直行便＋離島ターミナル徒歩圏4連泊（4泊5日）とHISツアー（3泊4日）の2ケース比較。1日レンタカーで川平湾・玉取崎、西表島マングローブ＆由布島水牛車、竹富島赤瓦集落を巡る旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">イラスト</span>
+                  <span class="trip-tag">2ケース比較</span>
+                  <span class="trip-tag">旅程</span>
+                  <span class="trip-tag">注意点</span>
+                  <span class="trip-tag">予算</span>
+                </div>
+                <span class="trip-open-hint">計画案を開く ›</span>
+              </div>
+            </div>
+          </a>
         </div>
 
         <p class="portal-group-empty" data-group-empty="idea" hidden>
@@ -496,6 +744,16 @@
         <p class="portal-group-empty" data-group-empty="done" hidden>
           済んだ旅の記録はまだありません。
         </p>
+
+        <div class="area-banner" style="margin-top:12px;">
+          <div class="area-banner-head">
+            <h3 class="area-banner-title">📚 過去の家族旅行アーカイブ（別ナンバー P01〜P23）</h3>
+            <a class="area-banner-all" href="past-trips.html">全23件を開く ›</a>
+          </div>
+          <p style="margin:6px 0 0;font-size:0.86rem;color:var(--text-muted);">
+            福岡水族館・唐津、新婚旅行（香港・オランダ・ベルギー）、北海道、京都、バンコク・チェンマイ、ハワイ（ワイキキ）など、古い順に23件の構成をまとめています。
+          </p>
+        </div>
       </section>
 
       <!-- 家族向けのごあんない＆テンプレート見本（折りたたみ） -->
@@ -524,26 +782,157 @@
     </footer>
   </div>
 
+  <div class="portal-fab-group" id="portal-fab-group" aria-label="クイック操作">
+    <button type="button" class="portal-fab" id="portal-fab-search" aria-label="検索バーへ移動" title="検索バーへ移動">🔍</button>
+    <button type="button" class="portal-fab" id="portal-fab-top" aria-label="一番上へ戻る" title="一番上へ戻る">↑</button>
+  </div>
+
   <script src="shared/app.js"></script>
   <script>
-    // 各分類グループ（具体化・計画案・済）の件数表示と空表示を自動更新
+    // 各分類グループ（具体化・計画案・済）の件数表示・キーワード検索・ジャンプ制御
     document.addEventListener("DOMContentLoaded", () => {
-      ["concrete", "idea", "done"].forEach((group) => {
+      const groups = ["concrete", "idea", "done"];
+      const searchInput = document.getElementById("portal-search");
+      const clearBtn = document.getElementById("portal-search-clear");
+      const resetBtn = document.getElementById("portal-search-reset");
+      const jumpSelect = document.getElementById("portal-trip-jump");
+      const searchMeta = document.getElementById("portal-search-meta");
+      const searchCount = document.getElementById("portal-search-count");
+      const searchEmpty = document.getElementById("portal-search-empty");
+      const fabGroup = document.getElementById("portal-fab-group");
+      const fabSearch = document.getElementById("portal-fab-search");
+      const fabTop = document.getElementById("portal-fab-top");
+
+      const allCards = [];
+      groups.forEach((group) => {
         const listEl = document.querySelector(`[data-group-list="${group}"]`);
-        const count = listEl ? listEl.querySelectorAll(".trip-card").length : 0;
-
+        const cards = listEl ? Array.from(listEl.querySelectorAll(".trip-card")) : [];
         const heroCountEl = document.getElementById(`count-${group}`);
-        if (heroCountEl) heroCountEl.textContent = count;
+        if (heroCountEl) heroCountEl.textContent = cards.length;
 
-        document
-          .querySelectorAll(`[data-group-count="${group}"]`)
-          .forEach((el) => {
-            el.textContent = count;
+        cards.forEach((card) => {
+          const idEl = card.querySelector(".trip-id");
+          const titleEl = card.querySelector(".trip-card-title");
+          const idText = idEl ? idEl.textContent.replace(/\s+/g, " ").trim() : "";
+          const titleText = titleEl ? titleEl.textContent.replace(/\s+/g, " ").trim() : "";
+          const cardId = "trip-" + (idText.match(/\d+/) ? idText.match(/\d+/)[0] : allCards.length + 1);
+          card.id = cardId;
+          card.dataset.search = card.textContent.replace(/\s+/g, " ").toLowerCase();
+          allCards.push({ group, card, cardId, label: (idText ? idText.replace("旅ID ", "") + " " : "") + titleText });
+        });
+      });
+
+      if (jumpSelect) {
+        allCards
+          .slice()
+          .sort((a, b) => a.label.localeCompare(b.label, "ja"))
+          .forEach((item) => {
+            const opt = document.createElement("option");
+            opt.value = item.cardId;
+            opt.textContent = item.label;
+            jumpSelect.appendChild(opt);
+          });
+      }
+
+      function applyFilter() {
+        const raw = searchInput ? searchInput.value.trim() : "";
+        const terms = raw.toLowerCase().split(/\s+/).filter(Boolean);
+        if (clearBtn) clearBtn.hidden = raw.length === 0;
+
+        let totalVisible = 0;
+        groups.forEach((group) => {
+          const sectionEl = document.getElementById(`group-${group}`);
+          const listEl = document.querySelector(`[data-group-list="${group}"]`);
+          const cards = listEl ? Array.from(listEl.querySelectorAll(".trip-card")) : [];
+          let visibleInGroup = 0;
+
+          cards.forEach((card) => {
+            const match = terms.every((t) => card.dataset.search.includes(t));
+            card.hidden = !match;
+            if (match) visibleInGroup++;
           });
 
-        const emptyEl = document.querySelector(`[data-group-empty="${group}"]`);
-        if (emptyEl) emptyEl.hidden = count > 0;
-      });
+          totalVisible += visibleInGroup;
+          if (sectionEl) sectionEl.hidden = terms.length > 0 && visibleInGroup === 0;
+
+          document.querySelectorAll(`[data-group-count="${group}"]`).forEach((el) => {
+            el.textContent = visibleInGroup;
+          });
+          const jumpBtn = document.querySelector(`.portal-jump-btn[href="#group-${group}"]`);
+          if (jumpBtn) jumpBtn.classList.toggle("is-zero", visibleInGroup === 0);
+
+          const emptyEl = document.querySelector(`[data-group-empty="${group}"]`);
+          if (emptyEl) emptyEl.hidden = terms.length > 0 || cards.length > 0;
+        });
+
+        if (searchMeta && searchCount) {
+          searchMeta.hidden = terms.length === 0;
+          searchCount.textContent = `ヒット：${totalVisible}件 / 全${allCards.length}件`;
+        }
+        if (searchEmpty) {
+          searchEmpty.hidden = !(terms.length > 0 && totalVisible === 0);
+        }
+      }
+
+      function clearSearch() {
+        if (searchInput) {
+          searchInput.value = "";
+          applyFilter();
+        }
+      }
+
+      if (searchInput) searchInput.addEventListener("input", applyFilter);
+      if (clearBtn) {
+        clearBtn.addEventListener("click", () => {
+          clearSearch();
+          searchInput.focus();
+        });
+      }
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          clearSearch();
+          if (searchInput) searchInput.focus();
+        });
+      }
+
+      if (jumpSelect) {
+        jumpSelect.addEventListener("change", () => {
+          const targetId = jumpSelect.value;
+          if (!targetId) return;
+          if (searchInput && searchInput.value.trim()) {
+            clearSearch();
+          }
+          const target = document.getElementById(targetId);
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+            target.classList.add("is-jump-target");
+            setTimeout(() => target.classList.remove("is-jump-target"), 1600);
+          }
+          jumpSelect.value = "";
+        });
+      }
+
+      if (fabGroup) {
+        const toggleFab = () => {
+          fabGroup.classList.toggle("is-visible", window.scrollY > 260);
+        };
+        window.addEventListener("scroll", toggleFab, { passive: true });
+        toggleFab();
+      }
+      if (fabSearch && searchInput) {
+        fabSearch.addEventListener("click", () => {
+          const bar = document.getElementById("portal-search-bar");
+          if (bar) bar.scrollIntoView({ behavior: "smooth", block: "start" });
+          setTimeout(() => searchInput.focus({ preventScroll: true }), 250);
+        });
+      }
+      if (fabTop) {
+        fabTop.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      applyFilter();
     });
   </script>
 </body>

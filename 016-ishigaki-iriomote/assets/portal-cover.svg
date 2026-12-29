@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87ceeb"/>
+      <stop offset="65%" stop-color="#d8f0f8"/>
+      <stop offset="100%" stop-color="#f7f4eb"/>
+    </linearGradient>
+    <linearGradient id="kabira" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2ec4b6"/>
+      <stop offset="55%" stop-color="#1ca39e"/>
+      <stop offset="100%" stop-color="#146c78"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.82">
+    <ellipse cx="260" cy="115" rx="120" ry="30"/>
+    <ellipse cx="340" cy="128" rx="85" ry="24"/>
+    <ellipse cx="880" cy="95" rx="135" ry="32"/>
+  </g>
+  <!-- Distant mountain -->
+  <path d="M0 315 Q200 225 420 295 T840 280 T1200 250 L1200 350 L0 350 Z" fill="#6b967e" opacity="0.6"/>
+  <!-- Kabira Bay Emerald Sea -->
+  <rect y="310" width="1200" height="365" fill="url(#kabira)"/>
+  <!-- White sandbars -->
+  <path d="M0 535 Q240 500 470 555 Q720 605 1200 520 L1200 675 L0 675 Z" fill="#f2e8cf"/>
+  <!-- Small green islands in Kabira Bay -->
+  <g>
+    <ellipse cx="310" cy="395" rx="95" ry="26" fill="#467a54"/>
+    <ellipse cx="310" cy="382" rx="78" ry="24" fill="#5a9468"/>
+    <ellipse cx="670" cy="370" rx="115" ry="28" fill="#467a54"/>
+    <ellipse cx="670" cy="355" rx="92" ry="26" fill="#5a9468"/>
+    <ellipse cx="955" cy="405" rx="75" ry="20" fill="#467a54"/>
+  </g>
+  <!-- Glass-bottom boats -->
+  <g transform="translate(490,465)">
+    <polygon points="0,12 95,12 82,30 12,30" fill="#ffffff" stroke="#365c6b" stroke-width="2.5"/>
+    <rect x="20" y="0" width="52" height="12" rx="3" fill="#e76f51"/>
+  </g>
+  <g transform="translate(760,445)">
+    <polygon points="0,10 78,10 68,24 10,24" fill="#ffffff" stroke="#365c6b" stroke-width="2"/>
+    <rect x="16" y="0" width="42" height="10" rx="3" fill="#2a9d8f"/>
+  </g>
+  <!-- Tropical Hibiscus & Palm silhouette (foreground left) -->
+  <g transform="translate(70,420)" stroke="#3b5e43" stroke-width="6" fill="none">
+    <path d="M20,255 Q40,140 85,50"/>
+    <path d="M85,50 Q20,20 -25,65" fill="#4e7d58" stroke="none"/>
+    <path d="M85,50 Q145,10 185,55" fill="#4e7d58" stroke="none"/>
+    <path d="M85,50 Q135,75 160,125" fill="#5a8f65" stroke="none"/>
+    <path d="M85,50 Q35,85 5,130" fill="#5a8f65" stroke="none"/>
+  </g>
+  <circle cx="1095" cy="595" r="24" fill="#e76f51"/>
+  <circle cx="1095" cy="595" r="7" fill="#f4d35e"/>
+</svg>

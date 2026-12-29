@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>石垣島・西表島・竹富島 夫婦ふたり旅（2ケース比較）｜家族の旅行しおり</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body class="trip-idea">
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">しおりを開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示される本編 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <!-- ① タイトル（計画案の配色テーマ） -->
+    <header class="hero hero--idea" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">旅ID 016｜計画案・2ケース比較（4泊5日／3泊4日 夫婦旅）</span>
+        <a class="hero-back" href="../index.html#group-idea">← ポータルへ</a>
+      </div>
+      <h1 class="hero-title">石垣島・西表島・竹富島<br>夫婦ふたり旅 詳細しおり</h1>
+      <p class="hero-meta">
+        <span>📅 ケース1：4泊5日（個人手配・オフシーズン目安）／ ケース2：3泊4日（HISツアー）</span>
+        <span>✈️ 福岡空港 ⇔ 石垣空港 ＋ 1日レンタカー＆離島高速船</span>
+        <span>👥 2名（夫婦旅・離島ターミナル徒歩圏連泊）</span>
+      </p>
+      <p class="hero-note">
+        石垣港離島ターミナルから徒歩約6〜8分の全室禁煙ホテル（ベッセルホテル石垣島等）に連泊し、レンタカーは石垣島周遊の1日だけ市街地発着でレンタル。西表島・由布島はWEB割の午後発2島めぐり、竹富島は水牛車＆赤瓦集落散策を組み合わせた無理のない工程です。<strong>【ケース1】Peach＋ホテル4連泊（4泊5日）</strong>と、<strong>【ケース2】HIS国内ツアー（3泊4日）</strong>の2通りで比較できます。
+      </p>
+    </header>
+
+    <!-- スマホ用クイックナビ -->
+    <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#illustrations">イラスト</a>
+      <a href="#cases">2ケース比較</a>
+      <a href="#itinerary">旅程</a>
+      <a href="#notes">攻略・注意点</a>
+      <a href="#links">リンク集</a>
+      <a href="#budget">予算比較</a>
+      <a href="#todo">チェックリスト</a>
+    </nav>
+
+    <main>
+      <!-- ② しおりイラスト（タップで拡大） -->
+      <section class="section" id="illustrations">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおりイラスト
+          </h2>
+          <p class="section-sub">タップで大きく表示</p>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini thumb-grid--3col">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/portal-cover.svg"
+            data-title="川平湾のエメラルドグリーンの海とグラスボート"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/portal-cover.svg" alt="川平湾のエメラルドグリーンの海とグラスボート、ヤシの木のイラスト" loading="lazy">
+              <span class="thumb-page-badge">石垣島ドライブ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">川平湾＆石垣島周遊</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-iriomote-waterbuffalo.svg"
+            data-title="西表島仲間川マングローブクルーズ＆由布島の水牛車"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-iriomote-waterbuffalo.svg" alt="西表島マングローブクルーズと由布島の水牛車のイラスト" loading="lazy">
+              <span class="thumb-page-badge">西表・由布島</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">マングローブ＆水牛車</div>
+          </button>
+
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/illust-taketomi-gourmet.svg"
+            data-title="竹富島の赤瓦集落・白砂の道と八重山そば"
+          >
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-taketomi-gourmet.svg" alt="竹富島の赤瓦屋根の集落と八重山そばのイラスト" loading="lazy">
+              <span class="thumb-page-badge">竹富島・グルメ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">竹富島赤瓦＆八重山そば</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- ③ 2つの手配ケース比較 -->
+      <section class="section" id="cases">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            1. 2つの手配ケース比較
+          </h2>
+          <p class="section-sub">個人手配（4泊5日） vs HISツアー（3泊4日）</p>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>比較項目</th>
+                <th>【ケース1】個人手配（Peach＋4連泊）</th>
+                <th>【ケース2】HIS国内ツアー（3泊4日）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>日程・泊数</strong></td>
+                <td><strong>4泊5日</strong>（石垣島1日＋西表・由布島＋竹富島を各日ゆとり配分）</td>
+                <td><strong>3泊4日</strong>（商品コード：<code>FZ-F400055-22B</code>／1日短縮）</td>
+              </tr>
+              <tr>
+                <td><strong>航空券・宿泊手配</strong></td>
+                <td>Peach直行便（福岡 ⇔ 石垣）＋ベッセルホテル石垣島等4連泊（個別手配／パッククーポン併用）</td>
+                <td>HISダイナミックパッケージ等で航空券＋宿泊（3泊）を一括予約</td>
+              </tr>
+              <tr>
+                <td><strong>手荷物の扱い</strong></td>
+                <td>ミニマム運賃は機内持込7kgまで。受託20kg×1個を2人で共有（往復約4〜5千円節約）</td>
+                <td>選択する航空会社・プランにより受託手荷物条件を確認（ANA/JTA等なら無料枠あり）</td>
+              </tr>
+              <tr>
+                <td><strong>特徴・選び方</strong></td>
+                <td>竹富島まで含めて4泊5日で焦らず巡り、総額約14.9万〜18.9万円台に抑えられる完成版プラン。</td>
+                <td>有給・日程を3泊4日に収めたい場合や、HISのポイント・クーポン・航空会社指定を使いたい場合に比較検討。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ④ 日程別詳細タイムスケジュール -->
+      <section class="section" id="itinerary">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            2. 日程別 詳細タイムスケジュール
+          </h2>
+          <p class="section-sub">タップで各日を開閉（ケース1：4泊5日 ／ ケース2：3泊4日圧縮）</p>
+        </div>
+
+        <!-- 1日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">1日目</span>
+              <span class="day-date">福岡空港 → 石垣島到着・市街地ナイト（離島ターミナル徒歩圏泊）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:52〜11:14</span>
+                <span class="timeline-tag" data-type="move">最寄り駅 → 福岡空港</span>
+              </div>
+              <p class="timeline-title">電車・地下鉄空港線を乗り継ぎ福岡空港へ（2名片道 2,800円）</p>
+              <p class="timeline-memo">LCC搭乗手続きのため余裕をもって到着。天神地下街経由で地下鉄空港線へ乗り換え、国内線1F Peachカウンターへ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:00〜14:30</span>
+                <span class="timeline-tag" data-type="move">Peach MM293 直行便</span>
+              </div>
+              <p class="timeline-title">福岡空港 → 南ぬ島 石垣空港（飛行150分）</p>
+              <p class="timeline-memo">預け手荷物20kg×1個（2人で共有）を追加すると往復で約4,000〜5,000円節約。到着ロビーを出て左手（4番のりば付近）の直行バス乗り場へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:00〜15:30</span>
+                <span class="timeline-tag" data-type="stay">直行バス・宿泊1泊目</span>
+              </div>
+              <p class="timeline-title">カリー観光 直行バス（2名1,100円）→ 離島ターミナル → ホテル</p>
+              <p class="timeline-memo">初日はレンタカーを借りずに移動費と手続き時間を節約。ベッセルホテル石垣島（徒歩6〜8分）へチェックインし、1Fラウンジの無料ドリンク（14:00〜23:00）で休憩。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:30〜18:00</span>
+                <span class="timeline-tag">市街地散策</span>
+              </div>
+              <p class="timeline-title">ユーグレナモール・公設市場周辺散策（90分）</p>
+              <p class="timeline-memo">お土産の下見や島フルーツのジェラート休憩（石垣島ミルミル本舗 空港店/本店など）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:30〜20:00</span>
+                <span class="timeline-tag" data-type="food">夕食（禁煙・予約推奨）</span>
+              </div>
+              <p class="timeline-title">まぐろ専門居酒屋 ひとし 本店 ／ 石垣島居酒屋 ゆたしく</p>
+              <p class="timeline-memo">候補①：ひとし本店（17:00〜23:30・水曜定休・全席禁煙・現金のみ）。候補②：ゆたしく（17:00〜23:00・無休・禁煙席あり・カード/QR可）。石垣牛握り・近海マグロ等で2名約6,000〜8,000円。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 2日目 -->
+        <details class="day-card" open>
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">2日目</span>
+              <span class="day-date">石垣島1日レンタカードライブ（絶景展望台＆ローカルB級グルメ）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">07:00〜08:15</span>
+                <span class="timeline-tag" data-type="food">朝食＆レンタカー貸出</span>
+              </div>
+              <p class="timeline-title">朝食（ホテル無料朝食 or とうふの比嘉）→ 市街地で1日レンタカー</p>
+              <p class="timeline-memo">素泊まりの場合は「とうふの比嘉」（6:30〜10:00売切終了・日曜定休・店内禁煙）でゆし豆腐そばセット（約650円〜）。08:00に市街地営業所でコンパクトカー（1日約4,500〜6,000円）を借ります。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:30〜10:40</span>
+                <span class="timeline-tag">絶景・景勝地</span>
+              </div>
+              <p class="timeline-title">県営バンナ公園（エメラルドの海を見る展望台）→ 川平湾 散策</p>
+              <p class="timeline-memo">バンナ公園（入園無料）から川平湾へ（駐車場代1時間200〜300円程度）。午前の順光でエメラルドグリーンが最も美しく輝きます。グラスボートは任意（1人約1,300円）。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:15〜12:00</span>
+                <span class="timeline-tag" data-type="food">昼食・八重山そば</span>
+              </div>
+              <p class="timeline-title">八重山そば処 来夏世（くなつゆ） ／ 明石食堂</p>
+              <p class="timeline-memo">市街地側へ戻る場合は来夏世（10:00〜14:00・水木日定休・禁煙／600〜800円台）。北部へ向かう場合は明石食堂（11:00〜15:00・月火定休）も候補。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:30〜15:00</span>
+                <span class="timeline-tag">北部ドライブ</span>
+              </div>
+              <p class="timeline-title">米原ヤエヤマヤシ群落 → 玉取崎展望台 → 最北端・平久保崎灯台</p>
+              <p class="timeline-memo">すべて入場無料。玉取崎展望台は太平洋と東シナ海を同時に望むパノラマ。時間と体力に余裕があれば最北端・平久保崎灯台まで足を延ばします。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:00〜17:45</span>
+                <span class="timeline-tag" data-type="move">B級グルメ・車返却</span>
+              </div>
+              <p class="timeline-title">知念商会で「オニササ」調達 → 給油＆レンタカー返却</p>
+              <p class="timeline-memo">知念商会（7:00〜19:00・禁煙・現金のみ）で石垣名物オニササ（約350円）を購入。ガソリン給油（約1,200〜1,600円）後、17:30に市街地営業所へ返却し徒歩でホテルへ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">19:00〜20:40</span>
+                <span class="timeline-tag" data-type="food">夕食・島唄ライブ</span>
+              </div>
+              <p class="timeline-title">うさぎや 石垣本店（離島ターミナル徒歩5分）</p>
+              <p class="timeline-memo">18:00〜22:00・無休・禁煙席あり。島唄ライブチャージ（1人500円前後）と飲食で2名約6,000〜7,500円。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 3日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">3日目</span>
+              <span class="day-date">西表島マングローブクルーズ＆由布島水牛車（WEB割午後発コース）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:00〜11:00</span>
+                <span class="timeline-tag">朝食・文化歴史</span>
+              </div>
+              <p class="timeline-title">朝食（ホテル or あさからひるごはん）→ 八重山博物館・桃林寺・宮良殿内</p>
+              <p class="timeline-memo">「あさからひるごはん」（新栄町5-17・7:00〜）で島野菜の朝定食も人気。八重山博物館（大人200円・月曜休館）で午後の西表島ツアー前に歴史・自然を予習。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">11:15〜12:05</span>
+                <span class="timeline-tag" data-type="food">早めの昼食</span>
+              </div>
+              <p class="timeline-title">キミ食堂（名物・味噌そば 約800円）</p>
+              <p class="timeline-memo">10:00〜営業・日曜定休。12:20までに離島ターミナルへ戻ります。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:40〜17:50</span>
+                <span class="timeline-tag">離島ツアー（WEB割 23,940円）</span>
+              </div>
+              <p class="timeline-title">西表島（仲間川マングローブクルーズ）＆ 由布島（水牛車＋亜熱帯植物楽園）</p>
+              <p class="timeline-memo">石垣島トラベルセンター等の「午後発2島めぐり（昼食なし・WEB割11,970円×2名）」。大原港まで高速船40〜45分（外洋のため酔い止め推奨）。仲間川クルーズ約65分後、三線の音色を聴きながら水牛車で浅瀬を渡り由布島へ。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">19:15〜20:45</span>
+                <span class="timeline-tag" data-type="food">夕食</span>
+              </div>
+              <p class="timeline-title">73バル（ナナサンバル／離島ターミナル徒歩3分）</p>
+              <p class="timeline-memo">14:00〜24:00営業。せんべろセットやタパス小皿料理を活用すれば2名約4,000〜5,500円で楽しめます。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 4日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">4日目（ケース2は最終日午前に圧縮）</span>
+              <span class="day-date">竹富島ゆったり散策（赤瓦集落＆水牛車またはサイクリング）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">09:30〜12:00</span>
+                <span class="timeline-tag">高速船15分・水牛車</span>
+              </div>
+              <p class="timeline-title">石垣港 → 竹富島（往復 3,760円）→ 水牛車観光＆赤瓦集落散策</p>
+              <p class="timeline-memo">高速船わずか10〜15分。水牛車観光（約30分／2名4,000〜5,000円）後、なごみの塔周辺・西桟橋・コンドイ浜まで徒歩またはレンタサイクル（1時間約500円×2名）で散策。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:15〜15:00</span>
+                <span class="timeline-tag" data-type="food">昼食・おやつ・お土産</span>
+              </div>
+              <p class="timeline-title">そば処 竹の子 → パーラーぱいぬ島 → ユーグレナモールでお土産</p>
+              <p class="timeline-memo">竹の子（10:30〜15:30頃・不定休・禁煙）で八重山そば。黒糖ぜんざいで休憩後、14:45の船で石垣港へ戻り、ロイズ石垣島や石垣島ラー油、ちんすこうをまとめ買い。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">18:30〜20:10</span>
+                <span class="timeline-tag" data-type="food">夕食（旅の締めくくり）</span>
+              </div>
+              <p class="timeline-title">禁煙の島料理店（ひとし石敢當店・ゆたしく・あだん亭など）</p>
+              <p class="timeline-memo">1日目に予約が取れなかったお店などで八重山料理を満喫（2名約6,500〜8,500円）。</p>
+            </li>
+          </ol>
+        </details>
+
+        <!-- 5日目 -->
+        <details class="day-card">
+          <summary class="day-card-head">
+            <div class="day-head-text">
+              <span class="day-label">5日目（ケース2は4日目）</span>
+              <span class="day-date">石垣島発 → 福岡空港 → 帰着（午後発直行便でゆとり帰路）</span>
+            </div>
+            <span class="day-chevron" aria-hidden="true">▼</span>
+          </summary>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">08:00〜12:20</span>
+                <span class="timeline-tag">チェックアウト・軽食</span>
+              </div>
+              <p class="timeline-title">荷造り＆チェックアウト（11:00）→ 離島ターミナル「七人本舗」で軽食</p>
+              <p class="timeline-memo">フロントに荷物を預けて港周辺を散歩可能。ターミナル内の「七人本舗」でマリヤシェイクやポークたまごおにぎり（2名約1,500〜2,200円）。※ケース2（3泊4日）の場合は午前中に竹富島散策（2時間半）を挟むことも可能です。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">12:45〜15:20</span>
+                <span class="timeline-tag" data-type="move">直行バス・空港</span>
+              </div>
+              <p class="timeline-title">離島ターミナル前 → カリー観光直行バス（2名1,100円）→ 石垣空港</p>
+              <p class="timeline-memo">13:15頃に石垣空港到着。2Fの保安検査場を通過前にお土産と飲み物を確保。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:20〜19:22</span>
+                <span class="timeline-tag" data-type="move">Peach MM294・帰着</span>
+              </div>
+              <p class="timeline-title">石垣空港 → 福岡空港（17:20着）→ 最寄り駅帰着（19:30頃）</p>
+              <p class="timeline-memo">気流の関係で復路は往路より約30分短い2時間フライト。地下鉄空港線と電車を乗り継ぎ、無理なく19時半頃に帰着できます。</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <!-- ⑤ 失敗しないための現地攻略・注意点 -->
+      <section class="section" id="notes">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            3. 失敗しないための現地攻略・注意点
+          </h2>
+          <p class="section-sub">天候入れ替え・現金・服装・LCC手荷物</p>
+        </div>
+
+        <div class="review-stack">
+          <article class="review-card review-card--improve">
+            <div class="review-card-head">
+              <h3 class="review-card-title">⚠️ 八重山諸島・4大攻略ポイント</h3>
+              <span class="review-card-sub">当日慌てないための事前対策</span>
+            </div>
+            <ul class="review-list">
+              <li>
+                <strong>2日目と3日目の柔軟な入れ替え（最重要）：</strong>西表島航路（大原港・上原港）は外洋に出るため、北風が強く吹く冬〜春先は欠航・大幅遅延が発生しやすくなります。出発2日前の天気予報を見て、「波が穏やかで晴れる日に西表島・由布島」「風が強い日に石垣島ドライブ」へ入れ替えられるよう、レンタカーとツアーは直前までキャンセル料がかからないプランを選ぶと安心です。
+              </li>
+              <li>
+                <strong>人気居酒屋と現金の準備：</strong>「ひとし（本店・石敢當店）」などの超人気店は1〜2か月前から電話予約が埋まりやすく、またクレジットカード・電子マネー不可（現金のみ）の老舗食堂・商店（とうふの比嘉、知念商会、ひとし等）が複数あります。千円札と小銭を多めに用意しておくとスムーズです。
+              </li>
+              <li>
+                <strong>服装と日差し・防風対策：</strong>秋〜春（10月〜4月）の八重山諸島は晴れると日中22〜26℃前後まで上がりますが、高速船のデッキや展望台は海風が冷たく感じます。半袖・薄手の長袖の上にウインドブレーカーや薄手のパーカーを羽織る重ね着が快適です。
+              </li>
+              <li>
+                <strong>LCC（Peach）の手荷物ルール＆沖縄県宿泊税：</strong>「ミニマム」運賃は機内持込（2個合計7.0kgまで）のみのため、予約時に1名分だけ受託手荷物（20kgまで）を追加するのが経済的です。なお<strong>2027年2月1日宿泊分以降は沖縄県宿泊税（税抜素泊まり料金の2%）</strong>が現地で別途必要になります。
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ⑥ リンク集 -->
+      <section class="section" id="links">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            4. リンク集
+          </h2>
+          <p class="section-sub">ツアー・航空券・宿泊・離島観光</p>
+        </div>
+
+        <div class="filter-pills" data-filter-group="links" role="tablist" aria-label="リンク分類">
+          <button type="button" class="pill-btn is-active" data-filter="all">すべて</button>
+          <button type="button" class="pill-btn" data-filter="book">ツアー・航空・宿</button>
+          <button type="button" class="pill-btn" data-filter="island">離島ツアー・船</button>
+          <button type="button" class="pill-btn" data-filter="spot">石垣観光・グルメ</button>
+        </div>
+
+        <!-- ツアー・航空・宿 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="book">
+          <h3 class="link-category-title">✈️ ツアー・航空・宿泊</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://domestic-tour.his-j.com/tour/detail/?code=FZ-F400055-22B&roomType=twoPerRoom&intcid=TourSearch_4days" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🧳</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">HIS 福岡発・石垣島 4日間</p>
+                <p class="link-tile-note">ケース2候補（FZ-F400055-22B）</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.flypeach.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🍑</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">Peach（ピーチ）</p>
+                <p class="link-tile-note">ケース1：福岡 ⇔ 石垣 直行便</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.vessel-hotel.jp/ishigaki/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏨</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">ベッセルホテル石垣島</p>
+                <p class="link-tile-note">離島ターミナル徒歩6〜8分・全室禁煙</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://karrykanko.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚌</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">カリー観光 直行バス</p>
+                <p class="link-tile-note">石垣空港 ⇔ 離島ターミナル（550円）</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 離島ツアー・船 -->
+        <div class="link-category" data-filter-target="links" data-filter-value="island">
+          <h3 class="link-category-title">⛴️ 離島ツアー・高速船</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.ishigakijima-tc.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐃</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">石垣島トラベルセンター</p>
+                <p class="link-tile-note">西表島・由布島 午後発2島めぐりWEB割</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://aneikankou.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">⛴️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">安栄観光（高速船）</p>
+                <p class="link-tile-note">竹富島・西表島 時刻表＆運航状況</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.yaeyama.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚤</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">八重山観光フェリー</p>
+                <p class="link-tile-note">竹富島往復・水牛車セット案内</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- 石垣観光・グルメ -->
+        <div class="link-category" data-filter-target="links" data-filter-value="spot">
+          <h3 class="link-category-title">🌺 石垣観光・グルメ</h3>
+          <div class="link-grid">
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=川平湾+石垣島" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🏖️</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">川平湾（Googleマップ）</p>
+                <p class="link-tile-note">午前の順光推奨・グラスボート</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=まぐろ専門居酒屋ひとし本店+石垣島" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🐟</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">まぐろ専門居酒屋 ひとし 本店</p>
+                <p class="link-tile-note">全席禁煙・現金のみ・事前予約必須</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=とうふの比嘉+石垣島" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🥣</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">とうふの比嘉</p>
+                <p class="link-tile-note">6:30〜10:00売切終了・ゆし豆腐</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ⑦ 予算比較表（夫婦2名合計） -->
+      <section class="section" id="budget">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            5. 夫婦2名合計の概算予算比較
+          </h2>
+          <p class="section-sub">ケース1（4泊5日個人手配） vs ケース2（HIS 3泊4日）</p>
+        </div>
+
+        <div class="budget-summary-card">
+          <span class="budget-summary-label">ご夫婦2名 総予算目安（オフシーズン平日発着目安）</span>
+          <span class="budget-summary-total">ケース1：¥148,700〜¥189,100 ／ ケース2：HIS代金＋約¥6.3万</span>
+          <span class="budget-summary-meta">ケース1は1人あたり約74,350〜94,550円。ケース2はツアー代金が8万〜10万円台なら有力候補になります</span>
+        </div>
+
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>費目</th>
+                <th>【ケース1】個人手配（4泊5日）</th>
+                <th>【ケース2】HISツアー（3泊4日）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>航空券＋宿泊</td>
+                <td class="compare-price">¥80,000〜¥110,000<span class="compare-note">Peachセール（預け荷物20kg×1）＋ホテル4泊</span></td>
+                <td class="compare-price">HISツアー代金（3泊4日）<span class="compare-note">FZ-F400055-22B（時期・宿で変動）</span></td>
+              </tr>
+              <tr>
+                <td>西表島・由布島ツアー（2名）</td>
+                <td class="compare-price">¥23,940<span class="compare-note">午後発2島めぐりWEB割 11,970円×2</span></td>
+                <td class="compare-price">¥23,940</td>
+              </tr>
+              <tr>
+                <td>竹富島 往復船＋水牛車観光（2名）</td>
+                <td class="compare-price">¥7,760〜¥8,760<span class="compare-note">船3,760円＋水牛車4,000〜5,000円</span></td>
+                <td class="compare-price">¥7,760〜¥8,760<span class="compare-note">3泊4日で立ち寄る場合</span></td>
+              </tr>
+              <tr>
+                <td>レンタカー（1日）＋燃料</td>
+                <td class="compare-price">¥5,700〜¥7,600<span class="compare-note">2日目のみ貸出4,500〜6,000円＋燃料</span></td>
+                <td class="compare-price">¥5,700〜¥7,600</td>
+              </tr>
+              <tr>
+                <td>石垣空港〜港 往復バス＋最寄り〜福岡空港</td>
+                <td class="compare-price">¥7,800<span class="compare-note">カリー観光2,200円＋最寄り〜福岡空港5,600円</span></td>
+                <td class="compare-price">¥7,800</td>
+              </tr>
+              <tr>
+                <td>食事代・その他（入館料・宿泊税等）</td>
+                <td class="compare-price">¥23,500〜¥31,000<span class="compare-note">昼4回・夕4回 2.2〜2.8万＋入館料等1.5〜3千円</span></td>
+                <td class="compare-price">約 ¥18,000〜¥24,000<span class="compare-note">3泊4日分（2027/2〜沖縄県宿泊税2%別途）</span></td>
+              </tr>
+              <tr>
+                <td><strong>総合計（夫婦2名分）</strong></td>
+                <td class="compare-price"><strong>¥148,700〜¥189,100</strong></td>
+                <td class="compare-price"><strong>HISツアー代金 ＋ 約 ¥63,200〜¥72,100</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ⑧ 事前確認 ToDo チェックリスト -->
+      <section class="section" id="todo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            事前確認 ToDo
+          </h2>
+          <p class="section-sub" data-todo-count="016-ishigaki-iriomote">済 0 / 5</p>
+        </div>
+
+        <div class="todo-card">
+          <ul class="todo-grid todo-grid--stack" data-todo-list="016-ishigaki-iriomote">
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="flight-hotel-vs-his">
+                <span class="todo-body">
+                  <span class="todo-text">Peachセール＋ベッセルホテル4泊（8〜11万円）とHISツアー（3泊4日）の料金比較</span>
+                  <span class="todo-note">Peach手荷物は2人で20kg×1個のみ追加。HISは希望日の総額を確認。</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="hitoshi-phone-reserve">
+                <span class="todo-body">
+                  <span class="todo-text">「まぐろ専門居酒屋 ひとし（本店／石敢當店）」の電話予約（1〜2か月前）</span>
+                  <span class="todo-note">水曜定休・現金のみ。予約が取れない日は「ゆたしく」や「あだん亭」を候補に。</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="iriomote-rentalcar-flex">
+                <span class="todo-body">
+                  <span class="todo-text">西表島・由布島午後発ツアー（WEB割）と2日目レンタカーの手配</span>
+                  <span class="todo-note">悪天候時に2日目と3日目を入れ替えられるよう、キャンセル条件を確認。</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="cash-and-seasick">
+                <span class="todo-body">
+                  <span class="todo-text">千円札・小銭の現金準備 ＆ 外洋高速船用の酔い止め薬</span>
+                  <span class="todo-note">とうふの比嘉・知念商会・ひとしは現金のみ。大原港行きは乗船30分前に服用。</span>
+                </span>
+              </label>
+            </li>
+            <li class="todo-item">
+              <label class="todo-label">
+                <input type="checkbox" class="todo-checkbox" data-todo-id="windbreaker-packing">
+                <span class="todo-body">
+                  <span class="todo-text">ウインドブレーカー・薄手のパーカーなど防風上着の準備</span>
+                  <span class="todo-note">高速船デッキや川平湾・玉取崎展望台の海風対策。</span>
+                </span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>

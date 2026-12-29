@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect width="1200" height="675" fill="#f7f2e7"/>
+  <!-- Taketomi Island red-tiled house & white sand lane -->
+  <rect x="0" y="420" width="1200" height="255" fill="#ede4d3"/>
+  <!-- Stone wall -->
+  <rect x="70" y="340" width="520" height="100" rx="6" fill="#b8b0a2" stroke="#8f877a" stroke-width="3"/>
+  <!-- Red-tiled roof -->
+  <polygon points="110,275 330,175 550,275" fill="#c95b45" stroke="#7d3629" stroke-width="4"/>
+  <rect x="145" y="275" width="370" height="70" fill="#e8dcc8"/>
+  <!-- Shisa silhouette on roof -->
+  <circle cx="330" cy="168" r="12" fill="#c95b45"/>
+  <!-- Yaeyama Soba Bowl (right) -->
+  <g transform="translate(885,375)">
+    <path d="M-150,0 Q-140,125 0,130 Q140,125 150,0 Z" fill="#2f3e46"/>
+    <ellipse cx="0" cy="0" rx="150" ry="42" fill="#f2cf7e" stroke="#2f3e46" stroke-width="5"/>
+    <path d="M-85,8 Q-35,-10 15,8 T90,2" fill="none" stroke="#f7e8bd" stroke-width="8"/>
+    <ellipse cx="-48" cy="-10" rx="36" ry="16" fill="#a8643e"/>
+    <ellipse cx="42" cy="-6" rx="30" ry="14" fill="#d99a6c"/>
+    <rect x="-15" y="8" width="34" height="12" rx="4" fill="#5e8762"/>
+  </g>
+</svg>
