@@ -55,6 +55,106 @@
       border-radius: var(--radius-md);
       background: var(--surface);
     }
+    .trip-card {
+      scroll-margin-top: 16px;
+    }
+    .trip-card.is-year-target {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+      transition: outline-color 0.3s ease;
+    }
+    /* Google Photos風 右側 年スケール */
+    .year-scrubber {
+      position: fixed;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 55;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+      padding: 8px 5px;
+      background: rgba(255, 253, 248, 0.86);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      box-shadow: var(--shadow-sm);
+      max-height: 78vh;
+      overflow-y: auto;
+      scrollbar-width: none;
+      touch-action: none;
+      user-select: none;
+    }
+    .year-scrubber::-webkit-scrollbar {
+      display: none;
+    }
+    .year-scrubber-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 4px;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 10px;
+      font-weight: 600;
+      line-height: 1;
+      cursor: pointer;
+      border-radius: 99px;
+      transition: color 0.15s ease, transform 0.15s ease;
+    }
+    .year-scrubber-btn:hover,
+    .year-scrubber-btn.is-active {
+      color: var(--accent-deep, #2f5d46);
+    }
+    .year-scrubber-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--border);
+      flex-shrink: 0;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .year-scrubber-btn:hover .year-scrubber-dot,
+    .year-scrubber-btn.is-active .year-scrubber-dot {
+      background: var(--accent);
+      transform: scale(1.45);
+    }
+    .year-scrubber-bubble {
+      position: fixed;
+      right: 68px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 56;
+      padding: 6px 14px;
+      border-radius: 99px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-md);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s ease;
+    }
+    .year-scrubber-bubble.is-visible {
+      opacity: 1;
+    }
+    @media (max-width: 600px) {
+      .page-wrap {
+        padding-right: 48px;
+      }
+      .year-scrubber {
+        right: 4px;
+        padding: 6px 4px;
+      }
+      .year-scrubber-bubble {
+        right: 58px;
+      }
+    }
   </style>
 </head>
 <body class="trip-done">
@@ -1504,6 +1604,10 @@
       </section>
     </main>
 
+    <!-- Google Photos風 年スケール -->
+    <nav id="year-scrubber" class="year-scrubber" aria-label="年別ジャンプ"></nav>
+    <div id="year-scrubber-bubble" class="year-scrubber-bubble" aria-hidden="true"></div>
+
     <footer class="site-footer">
       <div class="footer-nav" aria-label="ページ移動">
         <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
@@ -1561,7 +1665,121 @@
 
         if (countEl) countEl.textContent = "表示中: " + visible + "件";
         if (emptyEl) emptyEl.hidden = visible > 0;
+        buildScrubber(sorted);
       }
+
+      const scrubberEl = document.getElementById("year-scrubber");
+      const bubbleEl = document.getElementById("year-scrubber-bubble");
+      let yearTargets = [];
+      let bubbleTimer = null;
+
+      function getYearKey(card) {
+        const d = card.dataset.date || "0000-00-00";
+        return d.startsWith("0000") ? "未定" : d.slice(0, 4);
+      }
+
+      function showBubble(label, clientY) {
+        if (!bubbleEl) return;
+        bubbleEl.textContent = label === "未定" ? "時期未定" : label + "年";
+        if (typeof clientY === "number") {
+          const clampedY = Math.max(60, Math.min(window.innerHeight - 60, clientY));
+          bubbleEl.style.top = clampedY + "px";
+        }
+        bubbleEl.classList.add("is-visible");
+        clearTimeout(bubbleTimer);
+        bubbleTimer = setTimeout(() => {
+          bubbleEl.classList.remove("is-visible");
+        }, 900);
+      }
+
+      function jumpToYear(year, clientY) {
+        const target = yearTargets.find((t) => t.year === year);
+        if (!target) return;
+        target.card.scrollIntoView({ behavior: "smooth", block: "start" });
+        cards.forEach((c) => c.classList.remove("is-year-target"));
+        target.card.classList.add("is-year-target");
+        setTimeout(() => target.card.classList.remove("is-year-target"), 1400);
+        updateActiveDot(year);
+        showBubble(year, clientY);
+      }
+
+      function updateActiveDot(activeYear) {
+        if (!scrubberEl) return;
+        scrubberEl.querySelectorAll(".year-scrubber-btn").forEach((btn) => {
+          btn.classList.toggle("is-active", btn.dataset.year === activeYear);
+        });
+      }
+
+      function buildScrubber(sortedCards) {
+        if (!scrubberEl) return;
+        yearTargets = [];
+        const seen = new Set();
+        sortedCards.forEach((card) => {
+          if (card.hidden) return;
+          const y = getYearKey(card);
+          if (!seen.has(y)) {
+            seen.add(y);
+            yearTargets.push({ year: y, card });
+          }
+        });
+
+        scrubberEl.innerHTML = "";
+        scrubberEl.hidden = yearTargets.length === 0;
+        yearTargets.forEach(({ year }) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "year-scrubber-btn";
+          btn.dataset.year = year;
+          btn.setAttribute("aria-label", year === "未定" ? "時期未定へ移動" : year + "年へ移動");
+          btn.innerHTML = '<span>' + year + '</span><span class="year-scrubber-dot" aria-hidden="true"></span>';
+          btn.addEventListener("click", (e) => jumpToYear(year, e.clientY));
+          scrubberEl.appendChild(btn);
+        });
+        updateActiveByScroll();
+      }
+
+      function updateActiveByScroll() {
+        if (!yearTargets.length) return;
+        let current = yearTargets[0].year;
+        const threshold = window.innerHeight * 0.3;
+        for (const item of yearTargets) {
+          const rect = item.card.getBoundingClientRect();
+          if (rect.top <= threshold) {
+            current = item.year;
+          } else {
+            break;
+          }
+        }
+        updateActiveDot(current);
+      }
+
+      if (scrubberEl) {
+        let isDragging = false;
+        let lastDragYear = "";
+        function scrubAtPoint(clientX, clientY) {
+          const el = document.elementFromPoint(clientX, clientY);
+          const btn = el ? el.closest(".year-scrubber-btn") : null;
+          if (btn && btn.dataset.year && btn.dataset.year !== lastDragYear) {
+            lastDragYear = btn.dataset.year;
+            jumpToYear(lastDragYear, clientY);
+          }
+        }
+        scrubberEl.addEventListener("pointerdown", (e) => {
+          isDragging = true;
+          lastDragYear = "";
+          scrubberEl.setPointerCapture(e.pointerId);
+          scrubAtPoint(e.clientX, e.clientY);
+        });
+        scrubberEl.addEventListener("pointermove", (e) => {
+          if (!isDragging) return;
+          scrubAtPoint(e.clientX, e.clientY);
+        });
+        scrubberEl.addEventListener("pointerup", () => { isDragging = false; });
+        scrubberEl.addEventListener("pointercancel", () => { isDragging = false; });
+      }
+
+      window.addEventListener("scroll", updateActiveByScroll, { passive: true });
+      buildScrubber(cards);
 
       areaBtns.forEach((btn) => {
         btn.addEventListener("click", () => {
