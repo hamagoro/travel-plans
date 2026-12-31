@@ -58,6 +58,15 @@
     .trip-card {
       scroll-margin-top: 16px;
     }
+    .trip-card-thumb {
+      aspect-ratio: 4 / 3;
+    }
+    .trip-card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
     .trip-card.is-year-target {
       outline: 3px solid var(--accent);
       outline-offset: 2px;
@@ -145,14 +154,18 @@
     }
     @media (max-width: 600px) {
       .page-wrap {
-        padding-right: 48px;
+        padding-right: 52px;
       }
       .year-scrubber {
         right: 4px;
         padding: 6px 4px;
       }
+      .year-scrubber-btn {
+        padding: 4px 5px;
+        font-size: 9.5px;
+      }
       .year-scrubber-bubble {
-        right: 58px;
+        right: 62px;
       }
     }
   </style>
@@ -1188,22 +1201,22 @@
               </div>
             </div>
           </a>
-          <a class="trip-card trip-card--done" href="past/p10-iya-marugame/index.html" data-order="10" data-date="2010-05-02" data-area="chugoku" data-who="家族">
+          <a class="trip-card trip-card--done" href="past/p10-iya-marugame/index.html" data-order="10" data-date="2010-05-02" data-area="chugoku" data-who="家族・友人">
             <div class="trip-card-thumb">
-              <img src="past/p10-iya-marugame/assets/p10-2010-05-02-iya-oboke.jpeg" alt="祖谷渓・四国・丸亀・松山" loading="lazy">
+              <img src="past/p10-iya-marugame/assets/p10-2010-05-02-iya-onsen-oboke-v2.jpg" alt="祖谷渓・祖谷温泉・金刀比羅宮・丸亀城" loading="lazy">
             </div>
             <div class="trip-card-body">
               <div class="trip-card-meta">
                 <span class="trip-id">P10</span>
                 <span class="trip-id">H37K36S7Y4</span>
                 <span class="trip-status trip-status--done">中国・四国</span>
-                <span class="trip-card-date">2010年5月2日(日)〜4日(火) ｜ 家族</span>
+                <span class="trip-card-date">2010年5月2日(日)〜4日(火) ｜ 家族・友人</span>
               </div>
-              <h3 class="trip-card-title">祖谷渓・四国・丸亀・松山</h3>
-              <p class="trip-card-desc">大鳴門橋から祖谷のかずら橋・大歩危峡、金刀比羅宮・うどん作り・丸亀の骨付き鳥、松山城まで四国を横断したGWの旅。</p>
+              <h3 class="trip-card-title">祖谷渓・祖谷温泉・金刀比羅宮・丸亀城</h3>
+              <p class="trip-card-desc">大鳴門橋から祖谷のかずら橋・大歩危峡、祖谷温泉宿泊、翌日はうどん打ち・金刀比羅宮・金丸座と友人と合流して丸亀の骨付き鳥＆丸亀お城まつり（丸亀アパホテル泊）、最終日は丸亀城と丸亀うちわ作りをめぐったGW四国旅。</p>
               <div class="trip-card-foot">
                 <div class="trip-tags">
-                  <span class="trip-tag">大鳴門橋・祖谷のかずら橋</span><span class="trip-tag">金刀比羅宮</span><span class="trip-tag">うどん作り・骨付き鳥</span><span class="trip-tag">松山城</span>
+                  <span class="trip-tag">祖谷のかずら橋・大歩危</span><span class="trip-tag">祖谷温泉</span><span class="trip-tag">金刀比羅宮・金丸座</span><span class="trip-tag">丸亀城・丸亀うちわ</span><span class="trip-tag">骨付き鳥</span>
                 </div>
                 <span class="trip-open-hint">しおりを開く ›</span>
               </div>
@@ -1330,6 +1343,27 @@
               <div class="trip-card-foot">
                 <div class="trip-tags">
                   <span class="trip-tag">網走</span><span class="trip-tag">知床</span><span class="trip-tag">阿寒湖・摩周湖</span><span class="trip-tag">帯広</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p06-matsue-adachi-izumo/index.html" data-order="6" data-date="2005-05-04" data-area="chugoku" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p06-matsue-adachi-izumo/assets/p06-2005-05-04-adachi-matsue.jpg" alt="松江・足立美術館・出雲大社・日御碕" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P06</span>
+                <span class="trip-id">H32K31S2</span>
+                <span class="trip-status trip-status--done">中国・四国</span>
+                <span class="trip-card-date">2005年5月4日(水)〜5日(木・祝) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">松江・足立美術館・出雲大社・日御碕</h3>
+              <p class="trip-card-desc">ETC（1,000円期間・深夜割引）を活用した弾丸ドライブで山陰へ！足立美術館の日本庭園と横山大観に圧倒され、持参した自転車用チャイルドシートで湖畔サイクリング、松江城のお堀いっぱいの亀、そして宍道湖に沈む夕日に感動した家族旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">足立美術館・横山大観</span><span class="trip-tag">宍道湖の夕日</span><span class="trip-tag">松江城（亀）</span><span class="trip-tag">チャイルドシート持参サイクリング</span><span class="trip-tag">ETC弾丸旅</span>
                 </div>
                 <span class="trip-open-hint">しおりを開く ›</span>
               </div>
@@ -1524,24 +1558,6 @@
               </div>
             </div>
           </a>
-          <a class="trip-card trip-card--done" href="past/p06-matsue-adachi-izumo/index.html" data-order="6" data-date="0000-01-06" data-area="chugoku" data-who="家族">
-
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P06</span>
-                <span class="trip-status trip-status--done">中国・四国</span>
-                <span class="trip-card-date">時期未確認（家族） ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">松江・足立美術館・出雲大社</h3>
-              <p class="trip-card-desc">島根の名所（足立美術館・松江城・宍道湖・出雲大社）をめぐった山陰の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">足立美術館</span><span class="trip-tag">松江城</span><span class="trip-tag">出雲大社</span>
-                </div>
-                <span class="trip-open-hint">しおりを開く ›</span>
-              </div>
-            </div>
-          </a>
           <a class="trip-card trip-card--done" href="past/p04-busan/index.html" data-order="4" data-date="0000-01-04" data-area="overseas" data-who="家族">
 
             <div class="trip-card-body">
@@ -1692,10 +1708,10 @@
         }, 900);
       }
 
-      function jumpToYear(year, clientY) {
+      function jumpToYear(year, clientY, instant) {
         const target = yearTargets.find((t) => t.year === year);
         if (!target) return;
-        target.card.scrollIntoView({ behavior: "smooth", block: "start" });
+        target.card.scrollIntoView({ behavior: instant ? "auto" : "smooth", block: "start" });
         cards.forEach((c) => c.classList.remove("is-year-target"));
         target.card.classList.add("is-year-target");
         setTimeout(() => target.card.classList.remove("is-year-target"), 1400);
@@ -1756,23 +1772,34 @@
       if (scrubberEl) {
         let isDragging = false;
         let lastDragYear = "";
-        function scrubAtPoint(clientX, clientY) {
-          const el = document.elementFromPoint(clientX, clientY);
-          const btn = el ? el.closest(".year-scrubber-btn") : null;
-          if (btn && btn.dataset.year && btn.dataset.year !== lastDragYear) {
-            lastDragYear = btn.dataset.year;
-            jumpToYear(lastDragYear, clientY);
+        function scrubAtPoint(clientX, clientY, instant) {
+          const btns = Array.from(scrubberEl.querySelectorAll(".year-scrubber-btn"));
+          if (!btns.length) return;
+          let closestBtn = btns[0];
+          let minDist = Infinity;
+          for (const b of btns) {
+            const r = b.getBoundingClientRect();
+            const centerY = r.top + r.height / 2;
+            const dist = Math.abs(clientY - centerY);
+            if (dist < minDist) {
+              minDist = dist;
+              closestBtn = b;
+            }
+          }
+          if (closestBtn && closestBtn.dataset.year && closestBtn.dataset.year !== lastDragYear) {
+            lastDragYear = closestBtn.dataset.year;
+            jumpToYear(lastDragYear, clientY, instant);
           }
         }
         scrubberEl.addEventListener("pointerdown", (e) => {
           isDragging = true;
           lastDragYear = "";
-          scrubberEl.setPointerCapture(e.pointerId);
-          scrubAtPoint(e.clientX, e.clientY);
+          try { scrubberEl.setPointerCapture(e.pointerId); } catch (_) {}
+          scrubAtPoint(e.clientX, e.clientY, true);
         });
         scrubberEl.addEventListener("pointermove", (e) => {
           if (!isDragging) return;
-          scrubAtPoint(e.clientX, e.clientY);
+          scrubAtPoint(e.clientX, e.clientY, true);
         });
         scrubberEl.addEventListener("pointerup", () => { isDragging = false; });
         scrubberEl.addEventListener("pointercancel", () => { isDragging = false; });

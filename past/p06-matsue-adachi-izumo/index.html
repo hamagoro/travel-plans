@@ -4,11 +4,91 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>P06 松江・足立美術館・出雲大社｜過去の家族旅行</title>
+  <title>P06 松江・足立美術館・出雲大社・日御碕｜過去の家族旅行</title>
   <link rel="icon" href="../../shared/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../../shared/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../../shared/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="../../shared/style.css">
+  <style>
+    .year-scrubber {
+      position: fixed;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 55;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+      padding: 8px 5px;
+      background: rgba(255, 253, 248, 0.86);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      box-shadow: var(--shadow-sm);
+      max-height: 78vh;
+      overflow-y: auto;
+      scrollbar-width: none;
+      touch-action: none;
+      user-select: none;
+    }
+    .year-scrubber::-webkit-scrollbar { display: none; }
+    .year-scrubber-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 4px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 10px;
+      font-weight: 600;
+      line-height: 1;
+      border-radius: 99px;
+      transition: color 0.15s ease;
+    }
+    .year-scrubber-btn:hover,
+    .year-scrubber-btn.is-active {
+      color: var(--accent-deep, #2f5d46);
+    }
+    .year-scrubber-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--border);
+      flex-shrink: 0;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .year-scrubber-btn:hover .year-scrubber-dot,
+    .year-scrubber-btn.is-active .year-scrubber-dot {
+      background: var(--accent);
+      transform: scale(1.45);
+    }
+    .year-scrubber-bubble {
+      position: fixed;
+      right: 68px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 56;
+      padding: 6px 14px;
+      border-radius: 99px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-md);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s ease;
+    }
+    .year-scrubber-bubble.is-visible { opacity: 1; }
+    @media (max-width: 600px) {
+      .page-wrap { padding-right: 52px; }
+      .year-scrubber { right: 4px; padding: 6px 4px; }
+      .year-scrubber-btn { padding: 4px 5px; font-size: 9.5px; }
+      .year-scrubber-bubble { right: 62px; }
+    }
+  </style>
 </head>
 <body class="trip-done">
 
@@ -41,21 +121,25 @@
     <header class="hero hero--done" id="top">
       <div class="hero-top-row">
         <span class="hero-kicker">過去アーカイブ P06｜中国・四国・家族</span>
-        <a class="hero-back" href="../../past-trips.html">← 過去一覧へ</a>
+        <span class="hero-back-group" style="display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end;">
+          <a class="hero-back" href="../../past-trips.html">← 過去一覧へ</a>
+          <a class="hero-back" href="../../index.html">← ポータルへ</a>
+        </span>
       </div>
-      <h1 class="hero-title">松江・足立美術館・出雲大社</h1>
+      <h1 class="hero-title">松江・足立美術館・出雲大社・日御碕</h1>
       <p class="hero-meta">
-        <span>📅 時期未確認（家族）（1泊2日〜）</span>
+        <span>📅 2005年5月4日(水)〜5日(木・祝)（1泊2日（弾丸））</span>
         <span>📍 中国・四国</span>
         <span>👥 家族</span>
       </p>
       <p class="hero-note">
-        島根の名所（足立美術館・松江城・宍道湖・出雲大社）をめぐった山陰の旅。
+        ETC（1,000円期間・深夜割引）を活用した弾丸ドライブで山陰へ！足立美術館の日本庭園と横山大観に圧倒され、持参した自転車用チャイルドシートで湖畔サイクリング、松江城のお堀いっぱいの亀、そして宍道湖に沈む夕日に感動した家族旅。
       </p>
     </header>
 
     <nav class="quick-nav" aria-label="ページ内メニュー">
       <a href="#illustrations">イラスト</a>
+      <a href="#album">アルバム・動画</a>
       <a href="#map">地図・ルート</a>
       <a href="#itinerary">スケジュール</a>
       <a href="#spots">訪れた場所</a>
@@ -74,14 +158,74 @@
           </h2>
           <p class="section-sub">タップで大きく表示</p>
         </div>
-        <div class="pass-card">
-          <strong>🖼️ イラスト準備中</strong>
-          <ul>
-            <li>この旅の思い出イラストは今後追加予定です。</li>
-          </ul>
+        <div class="thumb-grid thumb-grid--mini">
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/p06-2005-05-04-adachi-matsue.jpg"
+            data-title="1日目：2005年5月4日(水) 足立美術館・松江堀川遊覧・松江城周辺"
+          >
+            <div class="thumb-media thumb-media--illust">
+              <img src="assets/p06-2005-05-04-adachi-matsue.jpg" alt="1日目：2005年5月4日(水) 足立美術館・松江堀川遊覧・松江城周辺" loading="lazy">
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">1日目：2005年5月4日(水) 足立美術館・松江堀川遊覧・松江城周辺</div>
+          </button>
+          <button
+            type="button"
+            class="thumb-card"
+            data-lightbox-group="illust"
+            data-src="assets/p06-2005-05-05-izumo-hinomisaki.jpg"
+            data-title="2日目：2005年5月5日(木・祝) 松江城周辺・出雲大社・日御碕灯台・こいのぼり"
+          >
+            <div class="thumb-media thumb-media--illust">
+              <img src="assets/p06-2005-05-05-izumo-hinomisaki.jpg" alt="2日目：2005年5月5日(木・祝) 松江城周辺・出雲大社・日御碕灯台・こいのぼり" loading="lazy">
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">2日目：2005年5月5日(木・祝) 松江城周辺・出雲大社・日御碕灯台・こいのぼり</div>
+          </button>
         </div>
       </section>
 
+      <!-- 写真アルバム・ハイライト動画 -->
+      <section class="section" id="album">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            写真アルバム・ハイライト動画
+          </h2>
+          <p class="section-sub">Googleフォトで開く</p>
+        </div>
+        <div class="link-grid">
+          <a class="link-tile" href="https://photos.app.goo.gl/sBSkk1WyQDWoy37L6" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">📷</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <img src="assets/p06-album-icon.jpg" alt="アルバム専用イラスト" style="width:56px;height:56px;object-fit:cover;border-radius:10px;flex-shrink:0;border:1px solid var(--border);">
+              <div>
+                <p class="link-tile-name">Googleフォト アルバム</p>
+                <p class="link-tile-note">旅の写真をまとめて閲覧</p>
+              </div>
+            </div>
+          </a>
+          <a class="link-tile" href="https://photos.google.com/share/AF1QipOt6ybm9_oYGl9b4EirFiX4KJbb5kKkzWiDstb4aSHJ09ydXDQgysXSO1X5JygZCg/photo/AF1QipPoX_2C-MAe6vps8KMF5-naqxKhb2qGchkBrD0E?key=NzA1SFdzR3BzQkJIRnBPSnF0SnhId001RkF6cDZR" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">🎬</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <img src="assets/p06-highlight-icon.jpg" alt="ハイライト動画専用イラスト" style="width:56px;height:56px;object-fit:cover;border-radius:10px;flex-shrink:0;border:1px solid var(--border);">
+              <div>
+                <p class="link-tile-name">ハイライト動画（Googleフォト）</p>
+                <p class="link-tile-note">思い出のハイライトムービーを再生</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
       <!-- ② 地図・ルート -->
       <section class="section" id="map">
         <div class="section-header">
@@ -97,12 +241,66 @@
             <h3 class="course-title">🗺️ 旅のルート概要</h3>
             <p class="course-sub">主な立ち寄り順</p>
             <div class="course-badges" style="margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;">
-            <span class="course-badge">1. 足立美術館（安来）</span>
-            <span class="course-badge">2. 松江城・宍道湖</span>
-            <span class="course-badge">3. 出雲大社（出雲）</span>
+            <span class="course-badge">1. 大牟田駅（車出発・ETC深夜割引）</span>
+            <span class="course-badge">2. 足立美術館（日本庭園・横山大観）</span>
+            <span class="course-badge">3. 出雲そば・松江堀川遊覧船</span>
+            <span class="course-badge">4. 持参チャイルドシートで湖畔サイクリング・水掛け地蔵</span>
+            <span class="course-badge">5. 宍道湖の夕日・松江の宿</span>
+            <span class="course-badge">6. 松江城のお堀端（亀がいっぱい）</span>
+            <span class="course-badge">7. 出雲大社・日御碕灯台</span>
+            <span class="course-badge">8. 大牟田駅（帰着）</span>
+            </div>
+            <div style="margin-top:12px;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#f7f4ec;">
+              <svg viewBox="0 0 640 320" width="100%" height="auto" role="img" aria-label="大牟田駅から松江・出雲への概略ドライブ地図" style="display:block;">
+                <rect width="640" height="320" fill="#eef4f6"/>
+                <!-- 九州・中国地方の概略シルエット -->
+                <path d="M 40,295 L 55,220 L 95,180 L 145,175 L 165,205 L 140,275 L 105,305 Z" fill="#e8e2d2" stroke="#c8bfa8" stroke-width="1.5"/>
+                <path d="M 155,170 L 210,125 L 310,92 L 420,76 L 545,88 L 595,130 L 555,175 L 430,175 L 300,178 L 195,185 Z" fill="#e8e2d2" stroke="#c8bfa8" stroke-width="1.5"/>
+                <!-- 宍道湖 -->
+                <ellipse cx="422" cy="96" rx="16" ry="7" fill="#b7d5e2" stroke="#8ab2c4" stroke-width="1"/>
+                <!-- 往路ルート（大牟田→足立→松江→出雲→日御碕） -->
+                <path d="M 108,242 C 155,190 225,155 315,138 C 385,125 435,115 462,100" fill="none" stroke="#3f6a51" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M 462,100 L 434,94 L 395,97 L 376,92" fill="none" stroke="#c76b3c" stroke-width="3.5" stroke-linecap="round"/>
+                <!-- 復路イメージ点線 -->
+                <path d="M 376,92 C 330,145 235,180 108,242" fill="none" stroke="#8c7e6a" stroke-width="2" stroke-dasharray="5,5"/>
+                <!-- 距離・時間ラベル -->
+                <rect x="195" y="136" width="142" height="22" rx="11" fill="#ffffff" stroke="#3f6a51" stroke-width="1.2"/>
+                <text x="266" y="151" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2f5d46">約430km・約5.5〜6時間</text>
+                <rect x="172" y="182" width="128" height="20" rx="10" fill="#ffffff" stroke="#8c7e6a" stroke-width="1"/>
+                <text x="236" y="196" text-anchor="middle" font-size="10" fill="#5b5349">復路 約420km・約5.5h</text>
+                <!-- ピン1: 大牟田駅 -->
+                <circle cx="108" cy="242" r="7" fill="#3f6a51" stroke="#fff" stroke-width="2"/>
+                <text x="108" y="264" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2c2824">① 大牟田駅（車出発）</text>
+                <!-- ピン2: 足立美術館 -->
+                <circle cx="462" cy="100" r="6.5" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="480" y="104" text-anchor="start" font-size="11" font-weight="700" fill="#2c2824">② 足立美術館（安来）</text>
+                <!-- ピン3: 松江城・宍道湖 -->
+                <circle cx="434" cy="94" r="6.5" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="444" y="80" text-anchor="start" font-size="11" font-weight="700" fill="#2c2824">③ 松江城・宍道湖</text>
+                <!-- ピン4: 出雲大社 -->
+                <circle cx="395" cy="97" r="6.5" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="385" y="116" text-anchor="middle" font-size="11" font-weight="700" fill="#2c2824">④ 出雲大社</text>
+                <!-- ピン5: 日御碕灯台 -->
+                <circle cx="376" cy="92" r="6" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="358" y="82" text-anchor="end" font-size="11" font-weight="700" fill="#2c2824">⑤ 日御碕灯台</text>
+                <!-- 凡例 -->
+                <rect x="440" y="246" width="184" height="58" rx="8" fill="rgba(255,253,248,0.92)" stroke="#d8d0c0"/>
+                <text x="452" y="265" font-size="10.5" font-weight="700" fill="#2c2824">往復総走行距離：約920 km</text>
+                <text x="452" y="282" font-size="10.5" font-weight="700" fill="#2c2824">総運転時間：約12.5〜13時間</text>
+                <text x="452" y="297" font-size="9.5" fill="#6b6257">※現地周遊（約70km）含む目安</text>
+              </svg>
+            </div>
+            <div class="pass-card" style="margin-top:12px;">
+              <strong>🚗 往復総走行距離：約920 km ／ 総運転時間：約12時間30分〜13時間（大牟田駅 車出発）</strong>
+              <ul>
+              <li>大牟田駅 → 足立美術館（安来）：約430 km ／ 約5時間30分〜6時間（九州道・中国道・米子道・山陰道）</li>
+              <li>足立美術館 → 松江城・宍道湖：約25 km ／ 約35分</li>
+              <li>松江 → 出雲大社 → 日御碕灯台：約45 km ／ 約1時間10分</li>
+              <li>出雲・日御碕 → 大牟田駅（復路）：約420 km ／ 約5時間30分</li>
+              </ul>
             </div>
             <div class="link-grid" style="margin-top:14px;">
-              <a class="link-tile" href="https://www.google.com/maps/dir/%E8%B6%B3%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8/%E6%9D%BE%E6%B1%9F%E5%9F%8E/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE" target="_blank" rel="noopener noreferrer">
+              <a class="link-tile" href="https://www.google.com/maps/dir/%E5%A4%A7%E7%89%9F%E7%94%B0%E9%A7%85/%E8%B6%B3%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8/%E6%9D%BE%E6%B1%9F%E5%9F%8E/%E5%AE%8D%E9%81%93%E6%B9%96%E5%A4%95%E6%97%A5%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88/%E5%87%BA%E9%9B%B2%E5%A4%A7%E7%A4%BE/%E5%87%BA%E9%9B%B2%E6%97%A5%E5%BE%A1%E7%A2%95%E7%81%AF%E5%8F%B0/%E5%A4%A7%E7%89%9F%E7%94%B0%E9%A7%85" target="_blank" rel="noopener noreferrer">
                 <div class="link-tile-head">
                   <span class="link-tile-icon" aria-hidden="true">🗺️</span>
                   <span class="link-tile-ext" aria-hidden="true">↗</span>
@@ -134,40 +332,151 @@
         <article class="day-card" data-filter-target="itinerary" data-filter-value="day1">
           <div class="day-card-head">
             <span class="day-label">1日目</span>
-            <span class="day-date">安来・松江</span>
+            <span class="day-date">2005年5月4日(水) 弾丸出発・安来・松江</span>
           </div>
           <ol class="timeline">
             <li class="timeline-item">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div style="flex:1 1 200px;min-width:0;">
               <div class="timeline-top">
-                <span class="timeline-time">10:00</span>
-                <span class="timeline-tag">観光</span>
+                <span class="timeline-time">深夜〜早朝</span>
+                <span class="timeline-tag" data-type="move">移動</span>
               </div>
-              <p class="timeline-title">足立美術館</p>
-              <p class="timeline-memo">日本庭園と横山大観コレクションを鑑賞</p>
+              <p class="timeline-title">ETC深夜割引・1,000円期間で弾丸ドライブ</p>
+              <p class="timeline-memo">大牟田駅を車で出発し、高速道路のお得な割引を活用して山陰へ一気に移動</p>
+                </div>
+                <button type="button" data-lightbox-group="spot-sketch" data-src="assets/p06-spot-etc.jpg" data-title="深夜のETC弾丸ドライブ" style="padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fbf9f4;cursor:pointer;flex-shrink:0;width:116px;height:82px;box-shadow:var(--shadow-sm);" title="クリックで拡大">
+                  <img src="assets/p06-spot-etc.jpg" alt="深夜のETC弾丸ドライブ" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+                </button>
+              </div>
             </li>
             <li class="timeline-item">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div style="flex:1 1 200px;min-width:0;">
               <div class="timeline-top">
-                <span class="timeline-time">14:30</span>
+                <span class="timeline-time">午前</span>
                 <span class="timeline-tag">観光</span>
               </div>
-              <p class="timeline-title">松江城・堀川遊覧・宍道湖</p>
-              <p class="timeline-memo">国宝天守閣と城下町・夕景を楽しむ</p>
+              <p class="timeline-title">足立美術館（日本庭園＆横山大観）</p>
+              <p class="timeline-memo">窓越しに広がる日本一の庭園と、横山大観コレクションの迫力に感動</p>
+                </div>
+                <button type="button" data-lightbox-group="spot-sketch" data-src="assets/p06-spot-taikan.jpg" data-title="足立美術館・横山大観に感動" style="padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fbf9f4;cursor:pointer;flex-shrink:0;width:116px;height:82px;box-shadow:var(--shadow-sm);" title="クリックで拡大">
+                  <img src="assets/p06-spot-taikan.jpg" alt="足立美術館・横山大観に感動" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div style="flex:1 1 200px;min-width:0;">
+              <div class="timeline-top">
+                <span class="timeline-time">昼食</span>
+                <span class="timeline-tag">食事</span>
+              </div>
+              <p class="timeline-title">松江で名物・出雲そば</p>
+              <p class="timeline-memo">割子そばを家族みんなで美味しくいただく</p>
+                </div>
+                <button type="button" data-lightbox-group="spot-sketch" data-src="assets/p06-spot-soba.jpg" data-title="松江にてお昼ごはん：名物・出雲そば" style="padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fbf9f4;cursor:pointer;flex-shrink:0;width:116px;height:82px;box-shadow:var(--shadow-sm);" title="クリックで拡大">
+                  <img src="assets/p06-spot-soba.jpg" alt="松江にてお昼ごはん：名物・出雲そば" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div style="flex:1 1 200px;min-width:0;">
+              <div class="timeline-top">
+                <span class="timeline-time">午後</span>
+                <span class="timeline-tag">体験</span>
+              </div>
+              <p class="timeline-title">松江堀川遊覧＆持参チャイルドシートでサイクリング</p>
+              <p class="timeline-memo">低い木橋をくぐる堀川遊覧船で亀を見つけ、家から持参した自転車用チャイルドシートを使って湖畔をサイクリング＆水掛け地蔵お参り</p>
+                </div>
+                <button type="button" data-lightbox-group="spot-sketch" data-src="assets/p06-spot-horikawa.jpg" data-title="松江堀川遊覧：低い橋をくぐり、亀を見つける" style="padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fbf9f4;cursor:pointer;flex-shrink:0;width:116px;height:82px;box-shadow:var(--shadow-sm);" title="クリックで拡大">
+                  <img src="assets/p06-spot-horikawa.jpg" alt="松江堀川遊覧：低い橋をくぐり、亀を見つける" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div style="flex:1 1 200px;min-width:0;">
+              <div class="timeline-top">
+                <span class="timeline-time">夕方</span>
+                <span class="timeline-tag">絶景</span>
+              </div>
+              <p class="timeline-title">宍道湖に沈む夕日に感動</p>
+              <p class="timeline-memo">湖面と嫁ヶ島をオレンジ色に染める圧巻のサンセットを家族で眺める</p>
+                </div>
+                <button type="button" data-lightbox-group="spot-sketch" data-src="assets/p06-spot-sunset.jpg" data-title="宍道湖に沈む感動の夕日" style="padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fbf9f4;cursor:pointer;flex-shrink:0;width:116px;height:82px;box-shadow:var(--shadow-sm);" title="クリックで拡大">
+                  <img src="assets/p06-spot-sunset.jpg" alt="宍道湖に沈む感動の夕日" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div style="flex:1 1 200px;min-width:0;">
+              <div class="timeline-top">
+                <span class="timeline-time">夜</span>
+                <span class="timeline-tag" data-type="stay">宿</span>
+              </div>
+              <p class="timeline-title">松江のホテルに宿泊</p>
+              <p class="timeline-memo">窓から松江の夜景を望む夜（息子がホテルで大泣きするハプニングも良い思い出に）</p>
+                </div>
+                <button type="button" data-lightbox-group="spot-sketch" data-src="assets/p06-spot-hotel-cry.jpg" data-title="ホテルで大泣きハプニング＆松江の夜景" style="padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fbf9f4;cursor:pointer;flex-shrink:0;width:116px;height:82px;box-shadow:var(--shadow-sm);" title="クリックで拡大">
+                  <img src="assets/p06-spot-hotel-cry.jpg" alt="ホテルで大泣きハプニング＆松江の夜景" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+                </button>
+              </div>
             </li>
           </ol>
         </article>
         <article class="day-card" data-filter-target="itinerary" data-filter-value="day2">
           <div class="day-card-head">
             <span class="day-label">2日目</span>
-            <span class="day-date">出雲</span>
+            <span class="day-date">2005年5月5日(木・祝) 松江城〜出雲・日御碕</span>
           </div>
           <ol class="timeline">
             <li class="timeline-item">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div style="flex:1 1 200px;min-width:0;">
               <div class="timeline-top">
-                <span class="timeline-time">09:30</span>
-                <span class="timeline-tag">観光</span>
+                <span class="timeline-time">朝</span>
+                <span class="timeline-tag">散策</span>
               </div>
-              <p class="timeline-title">出雲大社・神門通り</p>
-              <p class="timeline-memo">大しめ縄参拝と出雲そばランチ</p>
+              <p class="timeline-title">松江城のお堀端（亀がいっぱい！）</p>
+              <p class="timeline-memo">鯉にエサをやり、お堀にぎっしり並ぶたくさんの亀に息子も大はしゃぎ</p>
+                </div>
+                <button type="button" data-lightbox-group="spot-sketch" data-src="assets/p06-spot-turtle-bike.jpg" data-title="松江城のお堀の亀＆チャイルドシート自転車" style="padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fbf9f4;cursor:pointer;flex-shrink:0;width:116px;height:82px;box-shadow:var(--shadow-sm);" title="クリックで拡大">
+                  <img src="assets/p06-spot-turtle-bike.jpg" alt="松江城のお堀の亀＆チャイルドシート自転車" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div style="flex:1 1 200px;min-width:0;">
+              <div class="timeline-top">
+                <span class="timeline-time">午前</span>
+                <span class="timeline-tag">参拝</span>
+              </div>
+              <p class="timeline-title">出雲大社</p>
+              <p class="timeline-memo">迫力ある大注連縄の前でたかいたかいをして記念撮影</p>
+                </div>
+                <button type="button" data-lightbox-group="spot-sketch" data-src="assets/p06-spot-izumo-taisha.jpg" data-title="出雲大社：大注連縄の前でたかいたかい" style="padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fbf9f4;cursor:pointer;flex-shrink:0;width:116px;height:82px;box-shadow:var(--shadow-sm);" title="クリックで拡大">
+                  <img src="assets/p06-spot-izumo-taisha.jpg" alt="出雲大社：大注連縄の前でたかいたかい" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                <div style="flex:1 1 200px;min-width:0;">
+              <div class="timeline-top">
+                <span class="timeline-time">午後</span>
+                <span class="timeline-tag">絶景</span>
+              </div>
+              <p class="timeline-title">日御碕灯台＆川辺のこいのぼり・サイクリング</p>
+              <p class="timeline-memo">日本海を望む白亜の灯台を訪ね、こどもの日のこいのぼりや湖畔サイクリングを満喫</p>
+                </div>
+                <button type="button" data-lightbox-group="spot-sketch" data-src="assets/p06-spot-hinomisaki.jpg" data-title="日御碕灯台：日本海を望む白亜の灯台" style="padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fbf9f4;cursor:pointer;flex-shrink:0;width:116px;height:82px;box-shadow:var(--shadow-sm);" title="クリックで拡大">
+                  <img src="assets/p06-spot-hinomisaki.jpg" alt="日御碕灯台：日本海を望む白亜の灯台" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;">
+                </button>
+              </div>
             </li>
           </ol>
         </article>
@@ -186,12 +495,15 @@
         <div class="review-card review-card--extra" style="margin-bottom:14px;">
           <div class="review-card-head">
             <h3 class="review-card-title">📖 訪問スポット解説</h3>
-            <span class="review-card-sub">全3件</span>
+            <span class="review-card-sub">全6件</span>
           </div>
           <ul class="review-list">
-              <li><strong>足立美術館</strong>：日本一の日本庭園と称される枯山水庭・苔庭・池庭と横山大観らの名画が楽しめる。</li>
-              <li><strong>松江城</strong>：現存12天守のひとつで国宝に指定されている名城。</li>
-              <li><strong>出雲大社</strong>：縁結びの神・福の神として名高い日本屈指の古社。</li>
+              <li><strong>足立美術館</strong>：日本一の日本庭園と、質・量ともに圧倒される横山大観コレクションがすごい美術館。</li>
+              <li><strong>松江堀川遊覧船</strong>：国宝・松江城を囲むお堀を小舟で巡る遊覧船。低い橋を屋根を下げてくぐるのが名物。</li>
+              <li><strong>宍道湖（夕日スポット・嫁ヶ島）</strong>：「日本の夕陽百選」にも選ばれた絶景スポット。湖面に沈む夕日は言葉を失う美しさ。</li>
+              <li><strong>松江城</strong>：現存12天守のひとつで国宝。お堀には驚くほどたくさんの亀が生息している。</li>
+              <li><strong>出雲大社</strong>：縁結びの神・福の神として名高い日本屈指の古社。神楽殿の大注連縄が圧巻。</li>
+              <li><strong>出雲日御碕灯台</strong>：島根半島西端の断崖に立つ日本一の高さ（43.65m）を誇る白亜の石造灯台。</li>
           </ul>
         </div>
 
@@ -205,6 +517,26 @@
               </div>
               <div>
                 <p class="link-tile-name">足立美術館</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E6%B1%9F%E5%A0%80%E5%B7%9D%E9%81%8A%E8%A6%A7%E8%88%B9" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">松江堀川遊覧船</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%8D%E9%81%93%E6%B9%96%20%E5%A4%95%E6%97%A5%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">宍道湖（夕日スポット・嫁ヶ島）</p>
                 <p class="link-tile-note">Googleマップで場所を確認</p>
               </div>
             </a>
@@ -228,6 +560,16 @@
                 <p class="link-tile-note">Googleマップで場所を確認</p>
               </div>
             </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%87%BA%E9%9B%B2%E6%97%A5%E5%BE%A1%E7%A2%95%E7%81%AF%E5%8F%B0" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">出雲日御碕灯台</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
           </div>
         </div>
 
@@ -241,6 +583,26 @@
               </div>
               <div>
                 <p class="link-tile-name">足立美術館</p>
+                <p class="link-tile-note">公式サイト・案内ページ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.matsue-horikawameguri.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">松江堀川遊覧船</p>
+                <p class="link-tile-note">公式サイト・案内ページ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.kankou-matsue.jp/shinjiko_sunset" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">宍道湖（夕日スポット・嫁ヶ島）</p>
                 <p class="link-tile-note">公式サイト・案内ページ</p>
               </div>
             </a>
@@ -264,6 +626,16 @@
                 <p class="link-tile-note">公式サイト・案内ページ</p>
               </div>
             </a>
+            <a class="link-tile" href="https://www.izumo-kankou.gr.jp/677" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">出雲日御碕灯台</p>
+                <p class="link-tile-note">公式サイト・案内ページ</p>
+              </div>
+            </a>
           </div>
         </div>
       </section>
@@ -280,17 +652,17 @@
 
         <div class="budget-summary-card">
           <p class="budget-summary-label">旅行費用 合計（概算）</p>
-          <p class="budget-summary-total">約45,000円（概算）</p>
-          <p class="budget-summary-meta">時期未確認（家族） ／ 家族</p>
+          <p class="budget-summary-total">約40,000円（概算）</p>
+          <p class="budget-summary-meta">2005年5月4日(水)〜5日(木・祝) ／ 家族</p>
         </div>
 
         <div class="budget-list">
           <details class="budget-item">
             <summary>
               <div class="budget-row-top">
-                <span class="budget-cat-name">交通・宿泊</span>
+                <span class="budget-cat-name">交通（ETC割引）・宿泊（1泊）</span>
                 <div class="budget-right">
-                  <span class="budget-amount">約30,000円</span>
+                  <span class="budget-amount">約25,000円</span>
                   <span class="budget-chevron" aria-hidden="true">▼</span>
                 </div>
               </div>
@@ -298,17 +670,17 @@
             <div class="budget-detail">
               <div class="budget-detail-list">
                 <div class="budget-detail-row">
-                  <span class="budget-detail-name">交通・宿泊</span>
-                  <span class="budget-detail-price">約30,000円</span>
+                  <span class="budget-detail-name">交通（ETC割引）・宿泊（1泊）</span>
+                  <span class="budget-detail-price">約25,000円</span>
                 </div>
-                <p class="budget-detail-note">高速道路・ガソリン・宿泊</p>
+                <p class="budget-detail-note">ETC1,000円期間・深夜割引活用で高速代を大幅節約＋松江宿泊</p>
               </div>
             </div>
           </details>
           <details class="budget-item">
             <summary>
               <div class="budget-row-top">
-                <span class="budget-cat-name">入館・食事</span>
+                <span class="budget-cat-name">入館・遊覧船・食事</span>
                 <div class="budget-right">
                   <span class="budget-amount">約15,000円</span>
                   <span class="budget-chevron" aria-hidden="true">▼</span>
@@ -318,10 +690,10 @@
             <div class="budget-detail">
               <div class="budget-detail-list">
                 <div class="budget-detail-row">
-                  <span class="budget-detail-name">入館・食事</span>
+                  <span class="budget-detail-name">入館・遊覧船・食事</span>
                   <span class="budget-detail-price">約15,000円</span>
                 </div>
-                <p class="budget-detail-note">美術館・出雲そば等</p>
+                <p class="budget-detail-note">足立美術館・堀川遊覧船・出雲そば等</p>
               </div>
             </div>
           </details>
@@ -345,8 +717,11 @@
               <span class="review-card-sub">ハイライト</span>
             </div>
             <ul class="review-list">
-              <li>足立美術館の額縁庭園の美しさと国宝・松江城の歴史ある佇まい。</li>
-              <li>出雲大社の厳かな空気と出雲そば。</li>
+              <li>ETC（1,000円期間・深夜割引）をフル活用した弾丸ドライブで交通費を抑えつつ大満喫できた。</li>
+              <li>足立美術館の日本庭園はもちろん、横山大観コレクションの凄さに圧倒された。</li>
+              <li>宍道湖に沈む夕日の美しさに家族で心から感動した。</li>
+              <li>自宅から自転車用のチャイルドシートを持参したおかげで、現地での湖畔サイクリングが自由自在だった。</li>
+              <li>松江城のお堀に亀がいっぱいいて、こどもの日のこいのぼりや鯉と合わせて息子が大喜びだった。</li>
             </ul>
           </article>
 
@@ -356,8 +731,8 @@
               <span class="review-card-sub">次回へのメモ</span>
             </div>
             <ul class="review-list">
-              <li>写真が見つかり次第、日付と立ち寄りスポットを追記したい。</li>
-              <li>次回は玉造温泉宿泊や稲佐の浜の夕日もゆっくり楽しみたい。</li>
+              <li>深夜移動の弾丸スケジュールだったが、現地で自転車や遊覧船を組み合わせて無理なく楽しめた。</li>
+              <li>ホテルでの大泣きハプニングも含めて家族の大切な思い出。次回は玉造温泉宿泊でもう少しゆったり巡りたい。</li>
             </ul>
           </article>
         </div>
@@ -373,8 +748,95 @@
       <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
       <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
     </footer>
+
+    <!-- Google Photos風 年スケール（他の年の旅行へジャンプ） -->
+    <nav id="year-scrubber" class="year-scrubber" aria-label="年別ジャンプ">
+      <a class="year-scrubber-btn" href="../p23-hawaii-waikiki/index.html" data-year="2025" title="2025年: ハワイ・オアフ島（ワイキキ・カイルア・ハレイワ）"><span>2025</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p62-fukuoka-itoshima-son-home/index.html" data-year="2024" title="2024年: 息子の家にお泊まり＆福岡・糸島めぐり"><span>2024</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p61-kirishima-kai-relatives/index.html" data-year="2021" title="2021年: 親戚一同で行く！霧島・大浪池・界 霧島"><span>2021</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p57-yufuin-yunohira/index.html" data-year="2020" title="2020年: 大分・湯布院・湯平温泉・城島高原・日田焼きそば"><span>2020</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p55-hakata-yamakasa-suchmos/index.html" data-year="2019" title="2019年: 博多の夏旅（博多祇園山笠・櫛田神社・Suchmosライブ）"><span>2019</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p15-canal-city/index.html" data-year="2018" title="2018年: キャナルシティ博多（娘と夏の博多旅）"><span>2018</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p50-shenzhen-hongkong/index.html" data-year="2017" title="2017年: 深圳・香港家族旅行（上海緊急1泊の大冒険）"><span>2017</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p16-tokyo-mori-kahaku-shibuya/index.html" data-year="2016" title="2016年: 森美術館・五百羅漢・科博・渋谷"><span>2016</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p49-ibusuki-hakusuikan-tosenkyo/index.html" data-year="2015" title="2015年: 指宿・白水館・池田湖・唐船峡そうめん流し"><span>2015</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p14-shanghai-xitang-suzhou/index.html" data-year="2014" title="2014年: 上海・西塘（シータン）・蘇州"><span>2014</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p13-bangkok-chiangmai/index.html" data-year="2013" title="2013年: バンコク・チェンマイ"><span>2013</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p39-fugendake-with-kids/index.html" data-year="2012" title="2012年: 普賢岳登山（娘と息子と3人）"><span>2012</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p33-amami-kakeroma/index.html" data-year="2011" title="2011年: 奄美大島・加計呂麻島・円地区"><span>2011</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p32-kumamoto-camp-shachuhaku/index.html" data-year="2010" title="2010年: 熊本キャンプ・車中泊＆温泉"><span>2010</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p09-kyoto/index.html" data-year="2009" title="2009年: 京都（鞍馬寺・南禅寺・太秦映画村・金閣寺・梅小路）"><span>2009</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p28-unzen-nitatoge/index.html" data-year="2007" title="2007年: 雲仙・仁田峠（紅葉ドライブ）"><span>2007</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p08-hokkaido-abashiri-shiretoko-obihiro/index.html" data-year="2006" title="2006年: 北海道（網走・知床・阿寒・帯広）"><span>2006</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn is-active" href="../p06-matsue-adachi-izumo/index.html" data-year="2005" title="2005年: 松江・足立美術館・出雲大社・日御碕"><span>2005</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p07-takayama-shirakawago-gujo/index.html" data-year="2003" title="2003年: 高山・白川郷・郡上八幡"><span>2003</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p05-aomori-oirase-hirosaki/index.html" data-year="2002" title="2002年: 青森・奥入瀬・弘前"><span>2002</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p26-kamakura/index.html" data-year="2001" title="2001年: 鎌倉（鶴岡八幡宮・鎌倉大仏・竹林・海）"><span>2001</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p65-kagoshima-satamisaki/index.html" data-year="2000" title="2000年: 鹿児島・佐多岬＆錦江湾ドライブ"><span>2000</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p04-busan/index.html" data-year="未定" title="時期未定: プサン（釜山）"><span>未定</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+    </nav>
+    <div id="year-scrubber-bubble" class="year-scrubber-bubble" aria-hidden="true"></div>
   </div>
 
   <script src="../../shared/app.js"></script>
+  <script>
+    (function () {
+      const scrubberEl = document.getElementById("year-scrubber");
+      const bubbleEl = document.getElementById("year-scrubber-bubble");
+      if (!scrubberEl) return;
+      const btns = Array.from(scrubberEl.querySelectorAll(".year-scrubber-btn"));
+      let isDragging = false;
+      let moved = false;
+      let startY = 0;
+      let selectedBtn = null;
+
+      function showBubble(btn, clientY) {
+        if (!bubbleEl || !btn) return;
+        const y = btn.dataset.year;
+        bubbleEl.textContent = y === "未定" ? "時期未定" : y + "年";
+        const clampedY = Math.max(60, Math.min(window.innerHeight - 60, clientY));
+        bubbleEl.style.top = clampedY + "px";
+        bubbleEl.classList.add("is-visible");
+      }
+
+      function findClosest(clientY) {
+        let closest = btns[0];
+        let minDist = Infinity;
+        for (const b of btns) {
+          const r = b.getBoundingClientRect();
+          const dist = Math.abs(clientY - (r.top + r.height / 2));
+          if (dist < minDist) { minDist = dist; closest = b; }
+        }
+        return closest;
+      }
+
+      scrubberEl.addEventListener("pointerdown", (e) => {
+        isDragging = true;
+        moved = false;
+        startY = e.clientY;
+        try { scrubberEl.setPointerCapture(e.pointerId); } catch (_) {}
+        selectedBtn = findClosest(e.clientY);
+        showBubble(selectedBtn, e.clientY);
+      });
+      scrubberEl.addEventListener("pointermove", (e) => {
+        if (!isDragging) return;
+        if (Math.abs(e.clientY - startY) > 6) moved = true;
+        selectedBtn = findClosest(e.clientY);
+        btns.forEach((b) => b.classList.toggle("is-active", b === selectedBtn));
+        showBubble(selectedBtn, e.clientY);
+      });
+      function finishDrag() {
+        if (!isDragging) return;
+        isDragging = false;
+        if (bubbleEl) bubbleEl.classList.remove("is-visible");
+        if (moved && selectedBtn) {
+          window.location.href = selectedBtn.href;
+        }
+      }
+      scrubberEl.addEventListener("pointerup", finishDrag);
+      scrubberEl.addEventListener("pointercancel", finishDrag);
+      window.addEventListener("pointerup", finishDrag);
+    })();
+  </script>
 </body>
 </html>

@@ -4,11 +4,91 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>P10 祖谷渓・四国・丸亀・松山｜過去の家族旅行</title>
+  <title>P10 祖谷渓・祖谷温泉・金刀比羅宮・丸亀城｜過去の家族旅行</title>
   <link rel="icon" href="../../shared/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../../shared/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../../shared/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="../../shared/style.css">
+  <style>
+    .year-scrubber {
+      position: fixed;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 55;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+      padding: 8px 5px;
+      background: rgba(255, 253, 248, 0.86);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      box-shadow: var(--shadow-sm);
+      max-height: 78vh;
+      overflow-y: auto;
+      scrollbar-width: none;
+      touch-action: none;
+      user-select: none;
+    }
+    .year-scrubber::-webkit-scrollbar { display: none; }
+    .year-scrubber-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 4px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 10px;
+      font-weight: 600;
+      line-height: 1;
+      border-radius: 99px;
+      transition: color 0.15s ease;
+    }
+    .year-scrubber-btn:hover,
+    .year-scrubber-btn.is-active {
+      color: var(--accent-deep, #2f5d46);
+    }
+    .year-scrubber-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--border);
+      flex-shrink: 0;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .year-scrubber-btn:hover .year-scrubber-dot,
+    .year-scrubber-btn.is-active .year-scrubber-dot {
+      background: var(--accent);
+      transform: scale(1.45);
+    }
+    .year-scrubber-bubble {
+      position: fixed;
+      right: 68px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 56;
+      padding: 6px 14px;
+      border-radius: 99px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-md);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s ease;
+    }
+    .year-scrubber-bubble.is-visible { opacity: 1; }
+    @media (max-width: 600px) {
+      .page-wrap { padding-right: 52px; }
+      .year-scrubber { right: 4px; padding: 6px 4px; }
+      .year-scrubber-btn { padding: 4px 5px; font-size: 9.5px; }
+      .year-scrubber-bubble { right: 62px; }
+    }
+  </style>
 </head>
 <body class="trip-done">
 
@@ -40,17 +120,20 @@
 
     <header class="hero hero--done" id="top">
       <div class="hero-top-row">
-        <span class="hero-kicker">過去アーカイブ P10｜中国・四国・家族</span>
-        <a class="hero-back" href="../../past-trips.html">← 過去一覧へ</a>
+        <span class="hero-kicker">過去アーカイブ P10｜中国・四国・家族・友人</span>
+        <span class="hero-back-group" style="display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end;">
+          <a class="hero-back" href="../../past-trips.html">← 過去一覧へ</a>
+          <a class="hero-back" href="../../index.html">← ポータルへ</a>
+        </span>
       </div>
-      <h1 class="hero-title">祖谷渓・四国・丸亀・松山</h1>
+      <h1 class="hero-title">祖谷渓・祖谷温泉・金刀比羅宮・丸亀城</h1>
       <p class="hero-meta">
         <span>📅 2010年5月2日(日)〜4日(火)（2泊3日）</span>
         <span>📍 中国・四国</span>
-        <span>👥 家族</span>
+        <span>👥 家族・友人</span>
       </p>
       <p class="hero-note">
-        大鳴門橋から祖谷のかずら橋・大歩危峡、金刀比羅宮・うどん作り・丸亀の骨付き鳥、松山城まで四国を横断したGWの旅。
+        大鳴門橋から祖谷のかずら橋・大歩危峡、祖谷温泉宿泊、翌日はうどん打ち・金刀比羅宮・金丸座と友人と合流して丸亀の骨付き鳥＆丸亀お城まつり（丸亀アパホテル泊）、最終日は丸亀城と丸亀うちわ作りをめぐったGW四国旅。
       </p>
     </header>
 
@@ -79,40 +162,40 @@
             type="button"
             class="thumb-card"
             data-lightbox-group="illust"
-            data-src="assets/p10-2010-05-02-iya-oboke.jpeg"
-            data-title="2010年5月2日(日) 祖谷のかずら橋・大歩危・大鳴門橋"
+            data-src="assets/p10-2010-05-02-iya-onsen-oboke-v2.jpg"
+            data-title="1日目：2010年5月2日(日) 大鳴門橋・祖谷のかずら橋・大歩危・祖谷温泉"
           >
             <div class="thumb-media thumb-media--illust">
-              <img src="assets/p10-2010-05-02-iya-oboke.jpeg" alt="2010年5月2日(日) 祖谷のかずら橋・大歩危・大鳴門橋" loading="lazy">
+              <img src="assets/p10-2010-05-02-iya-onsen-oboke-v2.jpg" alt="1日目：2010年5月2日(日) 大鳴門橋・祖谷のかずら橋・大歩危・祖谷温泉" loading="lazy">
               <span class="thumb-zoom-hint">拡大</span>
             </div>
-            <div class="thumb-caption">2010年5月2日(日) 祖谷のかずら橋・大歩危・大鳴門橋</div>
+            <div class="thumb-caption">1日目：2010年5月2日(日) 大鳴門橋・祖谷のかずら橋・大歩危・祖谷温泉</div>
           </button>
           <button
             type="button"
             class="thumb-card"
             data-lightbox-group="illust"
-            data-src="assets/p10-2010-05-03-konpira-marugame.jpeg"
-            data-title="2010年5月3日(月) 金刀比羅宮・うどん作り・骨付き鳥"
+            data-src="assets/p10-2010-05-03-konpira-marugame-v2.jpg"
+            data-title="2日目：2010年5月3日(月) 祖谷温泉の朝・金刀比羅宮・金丸座・骨付き鳥・丸亀お城まつり"
           >
             <div class="thumb-media thumb-media--illust">
-              <img src="assets/p10-2010-05-03-konpira-marugame.jpeg" alt="2010年5月3日(月) 金刀比羅宮・うどん作り・骨付き鳥" loading="lazy">
+              <img src="assets/p10-2010-05-03-konpira-marugame-v2.jpg" alt="2日目：2010年5月3日(月) 祖谷温泉の朝・金刀比羅宮・金丸座・骨付き鳥・丸亀お城まつり" loading="lazy">
               <span class="thumb-zoom-hint">拡大</span>
             </div>
-            <div class="thumb-caption">2010年5月3日(月) 金刀比羅宮・うどん作り・骨付き鳥</div>
+            <div class="thumb-caption">2日目：2010年5月3日(月) 祖谷温泉の朝・金刀比羅宮・金丸座・骨付き鳥・丸亀お城まつり</div>
           </button>
           <button
             type="button"
             class="thumb-card"
             data-lightbox-group="illust"
-            data-src="assets/p10-2010-05-04-matsuyama-castle.jpeg"
-            data-title="2010年5月4日(火) 松山城・ロープウェイ"
+            data-src="assets/p10-2010-05-04-marugame-castle-uchiwa.jpg"
+            data-title="3日目：2010年5月4日(火) 丸亀城・丸亀うちわ作り・讃岐うどん"
           >
             <div class="thumb-media thumb-media--illust">
-              <img src="assets/p10-2010-05-04-matsuyama-castle.jpeg" alt="2010年5月4日(火) 松山城・ロープウェイ" loading="lazy">
+              <img src="assets/p10-2010-05-04-marugame-castle-uchiwa.jpg" alt="3日目：2010年5月4日(火) 丸亀城・丸亀うちわ作り・讃岐うどん" loading="lazy">
               <span class="thumb-zoom-hint">拡大</span>
             </div>
-            <div class="thumb-caption">2010年5月4日(火) 松山城・ロープウェイ</div>
+            <div class="thumb-caption">3日目：2010年5月4日(火) 丸亀城・丸亀うちわ作り・讃岐うどん</div>
           </button>
         </div>
       </section>
@@ -133,12 +216,15 @@
             <p class="course-sub">主な立ち寄り順</p>
             <div class="course-badges" style="margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;">
             <span class="course-badge">1. 大鳴門橋（渦潮）</span>
-            <span class="course-badge">2. 祖谷のかずら橋・大歩危峡</span>
-            <span class="course-badge">3. 金刀比羅宮・うどん作り・丸亀（骨付き鳥）</span>
-            <span class="course-badge">4. 松山城・うちわ絵付け体験</span>
+            <span class="course-badge">2. 祖谷のかずら橋・大歩危峡（鯉のぼり）</span>
+            <span class="course-badge">3. 祖谷温泉（1泊目）</span>
+            <span class="course-badge">4. うどん打ち・金刀比羅宮・金丸座</span>
+            <span class="course-badge">5. 丸亀（骨付き鳥・丸亀お城まつり・アパホテル泊）</span>
+            <span class="course-badge">6. 丸亀城・丸亀うちわ作り・讃岐うどん</span>
             </div>
+
             <div class="link-grid" style="margin-top:14px;">
-              <a class="link-tile" href="https://www.google.com/maps/dir/%E5%A4%A7%E9%B3%B4%E9%96%80%E6%A9%8B/%E7%A5%96%E8%B0%B7%E3%81%AE%E3%81%8B%E3%81%9A%E3%82%89%E6%A9%8B/%E9%87%91%E5%88%80%E6%AF%94%E7%BE%85%E5%AE%AE/%E6%9D%BE%E5%B1%B1%E5%9F%8E" target="_blank" rel="noopener noreferrer">
+              <a class="link-tile" href="https://www.google.com/maps/dir/%E5%A4%A7%E9%B3%B4%E9%96%80%E6%A9%8B/%E7%A5%96%E8%B0%B7%E3%81%AE%E3%81%8B%E3%81%9A%E3%82%89%E6%A9%8B/%E5%A4%A7%E6%AD%A9%E5%8D%B1%E5%B3%A1/%E7%A5%96%E8%B0%B7%E6%B8%A9%E6%B3%89/%E9%87%91%E5%88%80%E6%AF%94%E7%BE%85%E5%AE%AE/%E4%B8%B8%E4%BA%80%E5%9F%8E" target="_blank" rel="noopener noreferrer">
                 <div class="link-tile-head">
                   <span class="link-tile-icon" aria-hidden="true">🗺️</span>
                   <span class="link-tile-ext" aria-hidden="true">↗</span>
@@ -171,7 +257,7 @@
         <article class="day-card" data-filter-target="itinerary" data-filter-value="day1">
           <div class="day-card-head">
             <span class="day-label">1日目</span>
-            <span class="day-date">2010年5月2日(日) 鳴門・祖谷・大歩危</span>
+            <span class="day-date">2010年5月2日(日) 鳴門・大歩危・祖谷温泉</span>
           </div>
           <ol class="timeline">
             <li class="timeline-item">
@@ -187,47 +273,63 @@
                 <span class="timeline-time">午後</span>
                 <span class="timeline-tag">体験</span>
               </div>
-              <p class="timeline-title">祖谷のかずら橋＆大歩危峡川下り</p>
-              <p class="timeline-memo">スリル満点のかずら橋を渡り、ライフジャケット姿で大歩危の遊覧船に乗船</p>
+              <p class="timeline-title">祖谷のかずら橋＆大歩危峡川下り＆モノレール</p>
+              <p class="timeline-memo">かずら橋を渡り、鯉のぼりが泳ぐ大歩危峡の遊覧船に乗船。てんとう虫モノレールやアンパンマン像前でも遊ぶ</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">夕方〜夜</span>
+                <span class="timeline-tag" data-type="stay">宿</span>
+              </div>
+              <p class="timeline-title">祖谷温泉 宿泊</p>
+              <p class="timeline-memo">和室で鮎の塩焼きや鍋など豪華な夕食を囲み、変顔大会で大笑い</p>
             </li>
           </ol>
         </article>
         <article class="day-card" data-filter-target="itinerary" data-filter-value="day2">
           <div class="day-card-head">
             <span class="day-label">2日目</span>
-            <span class="day-date">2010年5月3日(月) 琴平・丸亀</span>
+            <span class="day-date">2010年5月3日(月) 祖谷温泉〜琴平〜丸亀</span>
           </div>
           <ol class="timeline">
             <li class="timeline-item">
               <div class="timeline-top">
-                <span class="timeline-time">午前</span>
-                <span class="timeline-tag">参拝</span>
+                <span class="timeline-time">朝</span>
+                <span class="timeline-tag">宿</span>
               </div>
-              <p class="timeline-title">金刀比羅宮</p>
-              <p class="timeline-memo">社殿と大きなスクリュー記念碑前で記念撮影</p>
+              <p class="timeline-title">祖谷温泉の朝・渓谷眺望</p>
+              <p class="timeline-memo">美しい祖谷渓の朝を眺め、和室で朝食</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">午前</span>
+                <span class="timeline-tag">体験</span>
+              </div>
+              <p class="timeline-title">さぬきうどん打ち体験</p>
+              <p class="timeline-memo">麺棒を使って生地を伸ばし、本格的な讃岐うどん作りに挑戦</p>
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
                 <span class="timeline-time">午後</span>
-                <span class="timeline-tag">体験</span>
+                <span class="timeline-tag">観光</span>
               </div>
-              <p class="timeline-title">さぬきうどん打ち体験</p>
-              <p class="timeline-memo">麺棒を使って本格的な讃岐うどんの生地伸ばしに挑戦</p>
+              <p class="timeline-title">金刀比羅宮＆旧金毘羅大芝居（金丸座）</p>
+              <p class="timeline-memo">大スクリュー記念碑前で記念撮影し、歴史ある芝居小屋・金丸座も見学</p>
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
-                <span class="timeline-time">夕食</span>
-                <span class="timeline-tag">食事</span>
+                <span class="timeline-time">夜</span>
+                <span class="timeline-tag" data-type="stay">食事・祭り</span>
               </div>
-              <p class="timeline-title">丸亀名物「骨付き鳥」</p>
-              <p class="timeline-memo">座敷でジューシーな骨付き鳥とビールを囲んで乾杯</p>
+              <p class="timeline-title">友人と「骨付き鳥」＆丸亀お城まつり（丸亀アパホテル泊）</p>
+              <p class="timeline-memo">名物の骨付き鳥と餃子で乾杯し、提灯と踊り連で賑わう丸亀お城まつりを見物。宿泊はアパホテル〈丸亀駅前大通〉</p>
             </li>
           </ol>
         </article>
         <article class="day-card" data-filter-target="itinerary" data-filter-value="day3">
           <div class="day-card-head">
             <span class="day-label">3日目</span>
-            <span class="day-date">2010年5月4日(火) 松山</span>
+            <span class="day-date">2010年5月4日(火) 丸亀城・うちわ作り</span>
           </div>
           <ol class="timeline">
             <li class="timeline-item">
@@ -235,16 +337,24 @@
                 <span class="timeline-time">午前</span>
                 <span class="timeline-tag">観光</span>
               </div>
-              <p class="timeline-title">松山城・リフト</p>
-              <p class="timeline-memo">一人乗りリフトで山頂へ上がり、天守閣と市街地をバックに記念写真</p>
+              <p class="timeline-title">丸亀城（現存天守＆石垣）</p>
+              <p class="timeline-memo">高石垣と白い三層天守閣前で記念撮影、キャラクター顔出しパネルや瀬戸内海の展望を楽しむ</p>
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
                 <span class="timeline-time">午後</span>
                 <span class="timeline-tag">体験</span>
               </div>
-              <p class="timeline-title">うちわの絵付け体験</p>
-              <p class="timeline-memo">工房で先生に教わりながら家族でうちわ作り</p>
+              <p class="timeline-title">丸亀うちわ製作体験（うちわの港ミュージアム等）</p>
+              <p class="timeline-memo">竹骨に紙を貼り絵付けをしてオリジナルうちわを制作</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">昼食</span>
+                <span class="timeline-tag">食事</span>
+              </div>
+              <p class="timeline-title">本場の讃岐うどんで締めくくり</p>
+              <p class="timeline-memo">家族で美味しいうどんを味わって帰路へ</p>
             </li>
           </ol>
         </article>
@@ -263,13 +373,17 @@
         <div class="review-card review-card--extra" style="margin-bottom:14px;">
           <div class="review-card-head">
             <h3 class="review-card-title">📖 訪問スポット解説</h3>
-            <span class="review-card-sub">全4件</span>
+            <span class="review-card-sub">全8件</span>
           </div>
           <ul class="review-list">
               <li><strong>祖谷のかずら橋</strong>：シラクチカズラで編まれた日本三奇橋のひとつ。足元の隙間から渓流が見えるスリル満点の橋。</li>
-              <li><strong>大歩危峡観光遊覧船</strong>：吉野川の激流が創り出した渓谷美を船上から間近に楽しめる。</li>
-              <li><strong>金刀比羅宮</strong>：「こんぴらさん」の名で親しまれる海の神様。長い石段の先にある本宮からの眺めは格別。</li>
-              <li><strong>松山城</strong>：現存12天守のひとつ。ロープウェイやリフトで登れる城山公園の頂上に建つ。</li>
+              <li><strong>大歩危峡観光遊覧船</strong>：吉野川の激流が創り出した渓谷美を船上から間近に楽しめる。GWは鯉のぼりが泳ぐ。</li>
+              <li><strong>和の宿 ホテル祖谷温泉</strong>：祖谷渓の断崖に建つ温泉宿。渓谷美を望む客室やケーブルカーで下る露天風呂が名物。</li>
+              <li><strong>金刀比羅宮</strong>：「こんぴらさん」の名で親しまれる海の神様。長い石段や大スクリュー記念碑が見どころ。</li>
+              <li><strong>旧金毘羅大芝居（金丸座）</strong>：天保6年（1835年）建築の日本最古の現存する芝居小屋（国指定重要文化財）。</li>
+              <li><strong>アパホテル〈丸亀駅前大通〉</strong>：丸亀城や商店街・飲食店街へのアクセスが良く、家族旅行の拠点に便利なホテル。</li>
+              <li><strong>丸亀城</strong>：現存12天守のひとつ。日本一高い石垣（総高約60m）と美しい三層天守で知られる。</li>
+              <li><strong>うちわの港ミュージアム</strong>：国の伝統的工芸品「丸亀うちわ」の歴史展示と製作体験ができる施設。</li>
           </ul>
         </div>
 
@@ -296,6 +410,16 @@
                 <p class="link-tile-note">Googleマップで場所を確認</p>
               </div>
             </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E7%A5%96%E8%B0%B7%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">和の宿 ホテル祖谷温泉</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
             <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E9%87%91%E5%88%80%E6%AF%94%E7%BE%85%E5%AE%AE" target="_blank" rel="noopener noreferrer">
               <div class="link-tile-head">
                 <span class="link-tile-icon" aria-hidden="true">📍</span>
@@ -306,13 +430,43 @@
                 <p class="link-tile-note">Googleマップで場所を確認</p>
               </div>
             </a>
-            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E5%B1%B1%E5%9F%8E" target="_blank" rel="noopener noreferrer">
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E9%87%91%E6%AF%98%E7%BE%85%E5%A4%A7%E8%8A%9D%E5%B1%85%20%E9%87%91%E4%B8%B8%E5%BA%A7" target="_blank" rel="noopener noreferrer">
               <div class="link-tile-head">
                 <span class="link-tile-icon" aria-hidden="true">📍</span>
                 <span class="link-tile-ext" aria-hidden="true">↗</span>
               </div>
               <div>
-                <p class="link-tile-name">松山城</p>
+                <p class="link-tile-name">旧金毘羅大芝居（金丸座）</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%91%E3%83%9B%E3%83%86%E3%83%AB%20%E4%B8%B8%E4%BA%80%E9%A7%85%E5%89%8D%E5%A4%A7%E9%80%9A" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">アパホテル〈丸亀駅前大通〉</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E4%BA%80%E5%9F%8E" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">丸亀城</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%A1%E3%82%8F%E3%81%AE%E6%B8%AF%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%20%E4%B8%B8%E4%BA%80" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">うちわの港ミュージアム</p>
                 <p class="link-tile-note">Googleマップで場所を確認</p>
               </div>
             </a>
@@ -342,6 +496,16 @@
                 <p class="link-tile-note">公式サイト・案内ページ</p>
               </div>
             </a>
+            <a class="link-tile" href="https://www.iyaonsen.co.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">和の宿 ホテル祖谷温泉</p>
+                <p class="link-tile-note">公式サイト・案内ページ</p>
+              </div>
+            </a>
             <a class="link-tile" href="https://www.konpira.or.jp/" target="_blank" rel="noopener noreferrer">
               <div class="link-tile-head">
                 <span class="link-tile-icon" aria-hidden="true">🌐</span>
@@ -352,13 +516,43 @@
                 <p class="link-tile-note">公式サイト・案内ページ</p>
               </div>
             </a>
-            <a class="link-tile" href="https://www.matsuyamajo.jp/" target="_blank" rel="noopener noreferrer">
+            <a class="link-tile" href="https://www.konpirakabuki.jp/" target="_blank" rel="noopener noreferrer">
               <div class="link-tile-head">
                 <span class="link-tile-icon" aria-hidden="true">🌐</span>
                 <span class="link-tile-ext" aria-hidden="true">↗</span>
               </div>
               <div>
-                <p class="link-tile-name">松山城</p>
+                <p class="link-tile-name">旧金毘羅大芝居（金丸座）</p>
+                <p class="link-tile-note">公式サイト・案内ページ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.apahotel.com/hotel/chugoku-shikoku/kagawa/marugame-ekimaeodori/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">アパホテル〈丸亀駅前大通〉</p>
+                <p class="link-tile-note">公式サイト・案内ページ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.city.marugame.lg.jp/site/castle/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">丸亀城</p>
+                <p class="link-tile-note">公式サイト・案内ページ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.marugame-kankou.jp/uchiwa/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">うちわの港ミュージアム</p>
                 <p class="link-tile-note">公式サイト・案内ページ</p>
               </div>
             </a>
@@ -379,16 +573,16 @@
         <div class="budget-summary-card">
           <p class="budget-summary-label">旅行費用 合計（概算）</p>
           <p class="budget-summary-total">約95,000円（概算）</p>
-          <p class="budget-summary-meta">2010年5月2日(日)〜4日(火) ／ 家族</p>
+          <p class="budget-summary-meta">2010年5月2日(日)〜4日(火) ／ 家族・友人</p>
         </div>
 
         <div class="budget-list">
           <details class="budget-item">
             <summary>
               <div class="budget-row-top">
-                <span class="budget-cat-name">交通・宿泊（2泊）</span>
+                <span class="budget-cat-name">宿泊費（2泊）</span>
                 <div class="budget-right">
-                  <span class="budget-amount">約60,000円</span>
+                  <span class="budget-amount">約45,000円</span>
                   <span class="budget-chevron" aria-hidden="true">▼</span>
                 </div>
               </div>
@@ -396,19 +590,19 @@
             <div class="budget-detail">
               <div class="budget-detail-list">
                 <div class="budget-detail-row">
-                  <span class="budget-detail-name">交通・宿泊（2泊）</span>
-                  <span class="budget-detail-price">約60,000円</span>
+                  <span class="budget-detail-name">宿泊費（2泊）</span>
+                  <span class="budget-detail-price">約45,000円</span>
                 </div>
-                <p class="budget-detail-note">高速道路・宿泊費</p>
+                <p class="budget-detail-note">祖谷温泉（1泊2食）・アパホテル丸亀駅前大通</p>
               </div>
             </div>
           </details>
           <details class="budget-item">
             <summary>
               <div class="budget-row-top">
-                <span class="budget-cat-name">体験・拝観料</span>
+                <span class="budget-cat-name">交通・体験・入場料</span>
                 <div class="budget-right">
-                  <span class="budget-amount">約15,000円</span>
+                  <span class="budget-amount">約25,000円</span>
                   <span class="budget-chevron" aria-hidden="true">▼</span>
                 </div>
               </div>
@@ -416,10 +610,10 @@
             <div class="budget-detail">
               <div class="budget-detail-list">
                 <div class="budget-detail-row">
-                  <span class="budget-detail-name">体験・拝観料</span>
-                  <span class="budget-detail-price">約15,000円</span>
+                  <span class="budget-detail-name">交通・体験・入場料</span>
+                  <span class="budget-detail-price">約25,000円</span>
                 </div>
-                <p class="budget-detail-note">遊覧船・うどん体験・松山城リフト等</p>
+                <p class="budget-detail-note">高速道路・遊覧船・うどん打ち・うちわ体験・丸亀城</p>
               </div>
             </div>
           </details>
@@ -428,7 +622,7 @@
               <div class="budget-row-top">
                 <span class="budget-cat-name">食事・お土産</span>
                 <div class="budget-right">
-                  <span class="budget-amount">約20,000円</span>
+                  <span class="budget-amount">約25,000円</span>
                   <span class="budget-chevron" aria-hidden="true">▼</span>
                 </div>
               </div>
@@ -437,9 +631,9 @@
               <div class="budget-detail-list">
                 <div class="budget-detail-row">
                   <span class="budget-detail-name">食事・お土産</span>
-                  <span class="budget-detail-price">約20,000円</span>
+                  <span class="budget-detail-price">約25,000円</span>
                 </div>
-                <p class="budget-detail-note">骨付き鳥・讃岐うどん等</p>
+                <p class="budget-detail-note">骨付き鳥・讃岐うどん・お城まつり屋台等</p>
               </div>
             </div>
           </details>
@@ -463,8 +657,9 @@
               <span class="review-card-sub">ハイライト</span>
             </div>
             <ul class="review-list">
-              <li>かずら橋・大歩危川下り・うどん打ち・うちわ絵付けと、子どもたちが夢中になる体験が満載だった。</li>
-              <li>丸亀の座敷で食べた名物「骨付き鳥」の美味しさ。</li>
+              <li>祖谷温泉での鮎の塩焼き夕食や家族での変顔大会など、笑いあふれる宿泊体験だった。</li>
+              <li>大歩危の鯉のぼり川下り・うどん打ち・丸亀お城まつり・丸亀うちわ作りとイベントや体験が盛りだくさん。</li>
+              <li>丸亀で友人と合流して囲んだ名物「骨付き鳥」が絶品。</li>
             </ul>
           </article>
 
@@ -474,8 +669,8 @@
               <span class="review-card-sub">次回へのメモ</span>
             </div>
             <ul class="review-list">
-              <li>GWの移動は距離が長かったが、四国4県に近いエリアを効率よく巡れた。</li>
-              <li>次回は道後温泉本館への入浴やしまなみ海道サイクリングも組み合わせてみたい。</li>
+              <li>2泊目を市街地の丸亀アパホテルにしたことで、夜の丸亀お城まつりや骨付き鳥を徒歩圏内で楽しめて大正解だった。</li>
+              <li>次は瀬戸大橋や直島・小豆島など香川の島々にも足を延ばしたい。</li>
             </ul>
           </article>
         </div>
@@ -491,8 +686,95 @@
       <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
       <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
     </footer>
+
+    <!-- Google Photos風 年スケール（他の年の旅行へジャンプ） -->
+    <nav id="year-scrubber" class="year-scrubber" aria-label="年別ジャンプ">
+      <a class="year-scrubber-btn" href="../p23-hawaii-waikiki/index.html" data-year="2025" title="2025年: ハワイ・オアフ島（ワイキキ・カイルア・ハレイワ）"><span>2025</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p62-fukuoka-itoshima-son-home/index.html" data-year="2024" title="2024年: 息子の家にお泊まり＆福岡・糸島めぐり"><span>2024</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p61-kirishima-kai-relatives/index.html" data-year="2021" title="2021年: 親戚一同で行く！霧島・大浪池・界 霧島"><span>2021</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p57-yufuin-yunohira/index.html" data-year="2020" title="2020年: 大分・湯布院・湯平温泉・城島高原・日田焼きそば"><span>2020</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p55-hakata-yamakasa-suchmos/index.html" data-year="2019" title="2019年: 博多の夏旅（博多祇園山笠・櫛田神社・Suchmosライブ）"><span>2019</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p15-canal-city/index.html" data-year="2018" title="2018年: キャナルシティ博多（娘と夏の博多旅）"><span>2018</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p50-shenzhen-hongkong/index.html" data-year="2017" title="2017年: 深圳・香港家族旅行（上海緊急1泊の大冒険）"><span>2017</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p16-tokyo-mori-kahaku-shibuya/index.html" data-year="2016" title="2016年: 森美術館・五百羅漢・科博・渋谷"><span>2016</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p49-ibusuki-hakusuikan-tosenkyo/index.html" data-year="2015" title="2015年: 指宿・白水館・池田湖・唐船峡そうめん流し"><span>2015</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p14-shanghai-xitang-suzhou/index.html" data-year="2014" title="2014年: 上海・西塘（シータン）・蘇州"><span>2014</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p13-bangkok-chiangmai/index.html" data-year="2013" title="2013年: バンコク・チェンマイ"><span>2013</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p39-fugendake-with-kids/index.html" data-year="2012" title="2012年: 普賢岳登山（娘と息子と3人）"><span>2012</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p33-amami-kakeroma/index.html" data-year="2011" title="2011年: 奄美大島・加計呂麻島・円地区"><span>2011</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn is-active" href="../p32-kumamoto-camp-shachuhaku/index.html" data-year="2010" title="2010年: 熊本キャンプ・車中泊＆温泉"><span>2010</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p09-kyoto/index.html" data-year="2009" title="2009年: 京都（鞍馬寺・南禅寺・太秦映画村・金閣寺・梅小路）"><span>2009</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p28-unzen-nitatoge/index.html" data-year="2007" title="2007年: 雲仙・仁田峠（紅葉ドライブ）"><span>2007</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p08-hokkaido-abashiri-shiretoko-obihiro/index.html" data-year="2006" title="2006年: 北海道（網走・知床・阿寒・帯広）"><span>2006</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p06-matsue-adachi-izumo/index.html" data-year="2005" title="2005年: 松江・足立美術館・出雲大社・日御碕"><span>2005</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p07-takayama-shirakawago-gujo/index.html" data-year="2003" title="2003年: 高山・白川郷・郡上八幡"><span>2003</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p05-aomori-oirase-hirosaki/index.html" data-year="2002" title="2002年: 青森・奥入瀬・弘前"><span>2002</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p26-kamakura/index.html" data-year="2001" title="2001年: 鎌倉（鶴岡八幡宮・鎌倉大仏・竹林・海）"><span>2001</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p65-kagoshima-satamisaki/index.html" data-year="2000" title="2000年: 鹿児島・佐多岬＆錦江湾ドライブ"><span>2000</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p04-busan/index.html" data-year="未定" title="時期未定: プサン（釜山）"><span>未定</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+    </nav>
+    <div id="year-scrubber-bubble" class="year-scrubber-bubble" aria-hidden="true"></div>
   </div>
 
   <script src="../../shared/app.js"></script>
+  <script>
+    (function () {
+      const scrubberEl = document.getElementById("year-scrubber");
+      const bubbleEl = document.getElementById("year-scrubber-bubble");
+      if (!scrubberEl) return;
+      const btns = Array.from(scrubberEl.querySelectorAll(".year-scrubber-btn"));
+      let isDragging = false;
+      let moved = false;
+      let startY = 0;
+      let selectedBtn = null;
+
+      function showBubble(btn, clientY) {
+        if (!bubbleEl || !btn) return;
+        const y = btn.dataset.year;
+        bubbleEl.textContent = y === "未定" ? "時期未定" : y + "年";
+        const clampedY = Math.max(60, Math.min(window.innerHeight - 60, clientY));
+        bubbleEl.style.top = clampedY + "px";
+        bubbleEl.classList.add("is-visible");
+      }
+
+      function findClosest(clientY) {
+        let closest = btns[0];
+        let minDist = Infinity;
+        for (const b of btns) {
+          const r = b.getBoundingClientRect();
+          const dist = Math.abs(clientY - (r.top + r.height / 2));
+          if (dist < minDist) { minDist = dist; closest = b; }
+        }
+        return closest;
+      }
+
+      scrubberEl.addEventListener("pointerdown", (e) => {
+        isDragging = true;
+        moved = false;
+        startY = e.clientY;
+        try { scrubberEl.setPointerCapture(e.pointerId); } catch (_) {}
+        selectedBtn = findClosest(e.clientY);
+        showBubble(selectedBtn, e.clientY);
+      });
+      scrubberEl.addEventListener("pointermove", (e) => {
+        if (!isDragging) return;
+        if (Math.abs(e.clientY - startY) > 6) moved = true;
+        selectedBtn = findClosest(e.clientY);
+        btns.forEach((b) => b.classList.toggle("is-active", b === selectedBtn));
+        showBubble(selectedBtn, e.clientY);
+      });
+      function finishDrag() {
+        if (!isDragging) return;
+        isDragging = false;
+        if (bubbleEl) bubbleEl.classList.remove("is-visible");
+        if (moved && selectedBtn) {
+          window.location.href = selectedBtn.href;
+        }
+      }
+      scrubberEl.addEventListener("pointerup", finishDrag);
+      scrubberEl.addEventListener("pointercancel", finishDrag);
+      window.addEventListener("pointerup", finishDrag);
+    })();
+  </script>
 </body>
 </html>

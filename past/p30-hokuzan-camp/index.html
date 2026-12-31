@@ -9,6 +9,86 @@
   <link rel="icon" href="../../shared/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../../shared/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="../../shared/style.css">
+  <style>
+    .year-scrubber {
+      position: fixed;
+      right: 6px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 55;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+      padding: 8px 5px;
+      background: rgba(255, 253, 248, 0.86);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      box-shadow: var(--shadow-sm);
+      max-height: 78vh;
+      overflow-y: auto;
+      scrollbar-width: none;
+      touch-action: none;
+      user-select: none;
+    }
+    .year-scrubber::-webkit-scrollbar { display: none; }
+    .year-scrubber-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 4px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 10px;
+      font-weight: 600;
+      line-height: 1;
+      border-radius: 99px;
+      transition: color 0.15s ease;
+    }
+    .year-scrubber-btn:hover,
+    .year-scrubber-btn.is-active {
+      color: var(--accent-deep, #2f5d46);
+    }
+    .year-scrubber-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--border);
+      flex-shrink: 0;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .year-scrubber-btn:hover .year-scrubber-dot,
+    .year-scrubber-btn.is-active .year-scrubber-dot {
+      background: var(--accent);
+      transform: scale(1.45);
+    }
+    .year-scrubber-bubble {
+      position: fixed;
+      right: 68px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 56;
+      padding: 6px 14px;
+      border-radius: 99px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-md);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s ease;
+    }
+    .year-scrubber-bubble.is-visible { opacity: 1; }
+    @media (max-width: 600px) {
+      .page-wrap { padding-right: 52px; }
+      .year-scrubber { right: 4px; padding: 6px 4px; }
+      .year-scrubber-btn { padding: 4px 5px; font-size: 9.5px; }
+      .year-scrubber-bubble { right: 62px; }
+    }
+  </style>
 </head>
 <body class="trip-done">
 
@@ -41,7 +121,10 @@
     <header class="hero hero--done" id="top">
       <div class="hero-top-row">
         <span class="hero-kicker">過去アーカイブ P30｜九州・息子と</span>
-        <a class="hero-back" href="../../past-trips.html">← 過去一覧へ</a>
+        <span class="hero-back-group" style="display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end;">
+          <a class="hero-back" href="../../past-trips.html">← 過去一覧へ</a>
+          <a class="hero-back" href="../../index.html">← ポータルへ</a>
+        </span>
       </div>
       <h1 class="hero-title">佐賀・北山キャンプ場（父子キャンプ）</h1>
       <p class="hero-meta">
@@ -109,6 +192,7 @@
             <span class="course-badge">1. 北山ダム・北山湖（スワンボート）</span>
             <span class="course-badge">2. 北山キャンプ場（テント泊・キャンプ飯）</span>
             </div>
+
             <div class="link-grid" style="margin-top:14px;">
               <a class="link-tile" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E5%B1%B1%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E5%A0%B4+%E4%BD%90%E8%B3%AA" target="_blank" rel="noopener noreferrer">
                 <div class="link-tile-head">
@@ -318,8 +402,95 @@
       <p>家族の旅行計画共有しおり（個人情報非掲載ポリシー適用）</p>
       <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
     </footer>
+
+    <!-- Google Photos風 年スケール（他の年の旅行へジャンプ） -->
+    <nav id="year-scrubber" class="year-scrubber" aria-label="年別ジャンプ">
+      <a class="year-scrubber-btn" href="../p23-hawaii-waikiki/index.html" data-year="2025" title="2025年: ハワイ・オアフ島（ワイキキ・カイルア・ハレイワ）"><span>2025</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p62-fukuoka-itoshima-son-home/index.html" data-year="2024" title="2024年: 息子の家にお泊まり＆福岡・糸島めぐり"><span>2024</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p61-kirishima-kai-relatives/index.html" data-year="2021" title="2021年: 親戚一同で行く！霧島・大浪池・界 霧島"><span>2021</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p57-yufuin-yunohira/index.html" data-year="2020" title="2020年: 大分・湯布院・湯平温泉・城島高原・日田焼きそば"><span>2020</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p55-hakata-yamakasa-suchmos/index.html" data-year="2019" title="2019年: 博多の夏旅（博多祇園山笠・櫛田神社・Suchmosライブ）"><span>2019</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p15-canal-city/index.html" data-year="2018" title="2018年: キャナルシティ博多（娘と夏の博多旅）"><span>2018</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p50-shenzhen-hongkong/index.html" data-year="2017" title="2017年: 深圳・香港家族旅行（上海緊急1泊の大冒険）"><span>2017</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p16-tokyo-mori-kahaku-shibuya/index.html" data-year="2016" title="2016年: 森美術館・五百羅漢・科博・渋谷"><span>2016</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p49-ibusuki-hakusuikan-tosenkyo/index.html" data-year="2015" title="2015年: 指宿・白水館・池田湖・唐船峡そうめん流し"><span>2015</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p14-shanghai-xitang-suzhou/index.html" data-year="2014" title="2014年: 上海・西塘（シータン）・蘇州"><span>2014</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p13-bangkok-chiangmai/index.html" data-year="2013" title="2013年: バンコク・チェンマイ"><span>2013</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p39-fugendake-with-kids/index.html" data-year="2012" title="2012年: 普賢岳登山（娘と息子と3人）"><span>2012</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p33-amami-kakeroma/index.html" data-year="2011" title="2011年: 奄美大島・加計呂麻島・円地区"><span>2011</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p32-kumamoto-camp-shachuhaku/index.html" data-year="2010" title="2010年: 熊本キャンプ・車中泊＆温泉"><span>2010</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn is-active" href="../p09-kyoto/index.html" data-year="2009" title="2009年: 京都（鞍馬寺・南禅寺・太秦映画村・金閣寺・梅小路）"><span>2009</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p28-unzen-nitatoge/index.html" data-year="2007" title="2007年: 雲仙・仁田峠（紅葉ドライブ）"><span>2007</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p08-hokkaido-abashiri-shiretoko-obihiro/index.html" data-year="2006" title="2006年: 北海道（網走・知床・阿寒・帯広）"><span>2006</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p06-matsue-adachi-izumo/index.html" data-year="2005" title="2005年: 松江・足立美術館・出雲大社・日御碕"><span>2005</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p07-takayama-shirakawago-gujo/index.html" data-year="2003" title="2003年: 高山・白川郷・郡上八幡"><span>2003</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p05-aomori-oirase-hirosaki/index.html" data-year="2002" title="2002年: 青森・奥入瀬・弘前"><span>2002</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p26-kamakura/index.html" data-year="2001" title="2001年: 鎌倉（鶴岡八幡宮・鎌倉大仏・竹林・海）"><span>2001</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p65-kagoshima-satamisaki/index.html" data-year="2000" title="2000年: 鹿児島・佐多岬＆錦江湾ドライブ"><span>2000</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../p04-busan/index.html" data-year="未定" title="時期未定: プサン（釜山）"><span>未定</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+    </nav>
+    <div id="year-scrubber-bubble" class="year-scrubber-bubble" aria-hidden="true"></div>
   </div>
 
   <script src="../../shared/app.js"></script>
+  <script>
+    (function () {
+      const scrubberEl = document.getElementById("year-scrubber");
+      const bubbleEl = document.getElementById("year-scrubber-bubble");
+      if (!scrubberEl) return;
+      const btns = Array.from(scrubberEl.querySelectorAll(".year-scrubber-btn"));
+      let isDragging = false;
+      let moved = false;
+      let startY = 0;
+      let selectedBtn = null;
+
+      function showBubble(btn, clientY) {
+        if (!bubbleEl || !btn) return;
+        const y = btn.dataset.year;
+        bubbleEl.textContent = y === "未定" ? "時期未定" : y + "年";
+        const clampedY = Math.max(60, Math.min(window.innerHeight - 60, clientY));
+        bubbleEl.style.top = clampedY + "px";
+        bubbleEl.classList.add("is-visible");
+      }
+
+      function findClosest(clientY) {
+        let closest = btns[0];
+        let minDist = Infinity;
+        for (const b of btns) {
+          const r = b.getBoundingClientRect();
+          const dist = Math.abs(clientY - (r.top + r.height / 2));
+          if (dist < minDist) { minDist = dist; closest = b; }
+        }
+        return closest;
+      }
+
+      scrubberEl.addEventListener("pointerdown", (e) => {
+        isDragging = true;
+        moved = false;
+        startY = e.clientY;
+        try { scrubberEl.setPointerCapture(e.pointerId); } catch (_) {}
+        selectedBtn = findClosest(e.clientY);
+        showBubble(selectedBtn, e.clientY);
+      });
+      scrubberEl.addEventListener("pointermove", (e) => {
+        if (!isDragging) return;
+        if (Math.abs(e.clientY - startY) > 6) moved = true;
+        selectedBtn = findClosest(e.clientY);
+        btns.forEach((b) => b.classList.toggle("is-active", b === selectedBtn));
+        showBubble(selectedBtn, e.clientY);
+      });
+      function finishDrag() {
+        if (!isDragging) return;
+        isDragging = false;
+        if (bubbleEl) bubbleEl.classList.remove("is-visible");
+        if (moved && selectedBtn) {
+          window.location.href = selectedBtn.href;
+        }
+      }
+      scrubberEl.addEventListener("pointerup", finishDrag);
+      scrubberEl.addEventListener("pointercancel", finishDrag);
+      window.addEventListener("pointerup", finishDrag);
+    })();
+  </script>
 </body>
 </html>
