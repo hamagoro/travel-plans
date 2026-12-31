@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>過去の家族旅行アーカイブ（P01〜P23）｜家族の旅行しおり</title>
+  <title>過去の家族旅行アーカイブ（P01〜P66）｜家族の旅行しおり</title>
   <link rel="icon" href="shared/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="shared/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="shared/apple-touch-icon.png" sizes="180x180">
@@ -87,17 +87,17 @@
 
     <header class="hero hero--done" id="top">
       <div class="hero-top-row">
-        <span class="hero-kicker">思い出アーカイブ｜別ナンバー P01〜P23</span>
+        <span class="hero-kicker">思い出アーカイブ｜別ナンバー P01〜P66</span>
         <a class="hero-back" href="index.html">← ポータルへ</a>
       </div>
       <h1 class="hero-title">過去の家族旅行アーカイブ</h1>
       <p class="hero-meta">
-        <span>📚 全23件</span>
-        <span>🕰 古い順（P01 → P23）</span>
-        <span>📝 構成作成済み</span>
+        <span>📚 全66件</span>
+        <span>📅 日付の新しい順（デフォルト）</span>
+        <span>🖼️ イラスト・記録充実</span>
       </p>
       <p class="hero-note">
-        これまでの家族旅行・新婚旅行・子どもとの二人旅などを、現在の計画（001〜）とは別のナンバー（<strong>P01〜P23</strong>）で古い順に整理したアーカイブです。まずは全体の構成を作成しており、今後それぞれの旅の思い出やイラスト・詳細を充実させていきます。
+        これまでの家族旅行・新婚旅行・子どもとの二人旅などを、現在の計画（001〜）とは別のナンバー（<strong>P01〜P66</strong>）で整理したアーカイブです。デフォルトでは日付の新しい順に並んでいます。各ページでは旅のイラスト、地図ルート、スケジュール、訪問スポット、費用、振り返りをまとめています。
       </p>
     </header>
 
@@ -105,411 +105,1332 @@
       <section class="section" id="past-list-section">
         <div class="past-controls">
           <div class="filter-pills" id="past-area-filters" role="tablist" aria-label="エリアで絞り込み" style="margin-bottom:0;">
-            <button type="button" class="pill-btn is-active" data-area-filter="all">すべて（23）</button>
-            <button type="button" class="pill-btn" data-area-filter="kyushu">九州</button>
-            <button type="button" class="pill-btn" data-area-filter="chugoku">中国・四国</button>
-            <button type="button" class="pill-btn" data-area-filter="kansai">関西</button>
-            <button type="button" class="pill-btn" data-area-filter="chubu">中部・北陸</button>
-            <button type="button" class="pill-btn" data-area-filter="kanto">関東</button>
-            <button type="button" class="pill-btn" data-area-filter="tohoku">東北・北海道</button>
-            <button type="button" class="pill-btn" data-area-filter="overseas">海外</button>
+            <button type="button" class="pill-btn is-active" data-area-filter="all">すべて（66）</button>
+            <button type="button" class="pill-btn" data-area-filter="kyushu">九州（39）</button>
+            <button type="button" class="pill-btn" data-area-filter="chugoku">中国・四国（9）</button>
+            <button type="button" class="pill-btn" data-area-filter="kansai">関西（4）</button>
+            <button type="button" class="pill-btn" data-area-filter="chubu">中部・北陸（21）</button>
+            <button type="button" class="pill-btn" data-area-filter="kanto">関東（5）</button>
+            <button type="button" class="pill-btn" data-area-filter="tohoku">東北・北海道（2）</button>
+            <button type="button" class="pill-btn" data-area-filter="overseas">海外（6）</button>
           </div>
           <div class="past-control-row">
-            <input type="search" id="past-search" class="past-search" placeholder="キーワード検索（例：松江、ハワイ、娘と、P03）" aria-label="キーワード検索">
-            <button type="button" id="past-sort-btn" class="compare-dir-btn" data-dir="asc">🕰 古い順（P01→P23）</button>
-            <span id="past-visible-count" class="past-count">表示中: 23件</span>
+            <input type="search" id="past-search" class="past-search" placeholder="キーワード検索（例：霧島、ハワイ、娘と、2025、P03）" aria-label="キーワード検索">
+            <button type="button" id="past-sort-btn" class="compare-dir-btn" data-dir="desc">📅 新しい順（日付降順）</button>
+            <span id="past-visible-count" class="past-count">表示中: 66件</span>
           </div>
         </div>
 
         <div class="trip-list" id="past-trip-list">
-          <a class="trip-card trip-card--done" href="past/p01-fukuoka-karatsu/index.html" data-order="1" data-area="kyushu" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P01</span>
-                <span class="trip-status trip-status--done">九州</span>
-                <span class="trip-card-date">古い順 #1 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">福岡水族館・唐津</h3>
-              <p class="trip-card-desc">家族で出かけた福岡の水族館と唐津の思い出の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">福岡の水族館（マリンワールド海の中道）</span><span class="trip-tag">唐津（唐津城・虹の松原など）</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
+          <a class="trip-card trip-card--done" href="past/p23-hawaii-waikiki/index.html" data-order="23" data-date="2025-11-01" data-area="overseas" data-who="夫婦">
+            <div class="trip-card-thumb">
+              <img src="past/p23-hawaii-waikiki/assets/p23-2025-11-01-hawaii-1-waikiki-alamoana.jpeg" alt="ハワイ・オアフ島（ワイキキ・カイルア・ハレイワ）" loading="lazy">
             </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p02-osaka-nara/index.html" data-order="2" data-area="kansai" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P02</span>
-                <span class="trip-status trip-status--done">関西</span>
-                <span class="trip-card-date">古い順 #2 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">海遊館・薬師寺・若草山・東大寺</h3>
-              <p class="trip-card-desc">大阪の海遊館と奈良の寺社・若草山をめぐった関西の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">海遊館（大阪）</span><span class="trip-tag">薬師寺</span><span class="trip-tag">若草山</span><span class="trip-tag">東大寺（奈良）</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p03-honeymoon-hk-nl-be/index.html" data-order="3" data-area="overseas" data-who="夫婦">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P03</span>
-                <span class="trip-status trip-status--done">海外</span>
-                <span class="trip-card-date">古い順 #3 ｜ 夫婦</span>
-              </div>
-              <h3 class="trip-card-title">新婚旅行（香港・オランダ・ベルギー）</h3>
-              <p class="trip-card-desc">香港・オランダ・ベルギーを巡った新婚旅行の記録。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">香港</span><span class="trip-tag">オランダ</span><span class="trip-tag">ベルギー</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p04-busan/index.html" data-order="4" data-area="overseas" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P04</span>
-                <span class="trip-status trip-status--done">海外</span>
-                <span class="trip-card-date">古い順 #4 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">プサン（釜山）</h3>
-              <p class="trip-card-desc">韓国・釜山への海外旅行の記録。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">プサン（釜山）</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p05-aomori-oirase-hirosaki/index.html" data-order="5" data-area="tohoku" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P05</span>
-                <span class="trip-status trip-status--done">東北・北海道</span>
-                <span class="trip-card-date">古い順 #5 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">青森・奥入瀬・弘前</h3>
-              <p class="trip-card-desc">青森・奥入瀬渓流の自然と弘前をめぐった東北の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">青森</span><span class="trip-tag">奥入瀬渓流</span><span class="trip-tag">弘前（弘前城・弘前公園など）</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p06-matsue-adachi-izumo/index.html" data-order="6" data-area="chugoku" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P06</span>
-                <span class="trip-status trip-status--done">中国・四国</span>
-                <span class="trip-card-date">古い順 #6 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">松江・足立美術館・出雲大社</h3>
-              <p class="trip-card-desc">島根の名所（足立美術館・松江・出雲大社）をめぐった山陰の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">足立美術館</span><span class="trip-tag">松江（松江城・宍道湖など）</span><span class="trip-tag">出雲大社</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p07-takayama-shirakawago-gujo/index.html" data-order="7" data-area="chubu" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P07</span>
-                <span class="trip-status trip-status--done">中部・北陸</span>
-                <span class="trip-card-date">古い順 #7 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">高山・白川郷・郡上八幡</h3>
-              <p class="trip-card-desc">飛騨高山・世界遺産白川郷・郡上八幡をめぐった岐阜の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">飛騨高山</span><span class="trip-tag">白川郷</span><span class="trip-tag">郡上八幡</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p08-hokkaido-abashiri-shiretoko-obihiro/index.html" data-order="8" data-area="tohoku" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P08</span>
-                <span class="trip-status trip-status--done">東北・北海道</span>
-                <span class="trip-card-date">古い順 #8 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">北海道（網走・知床・帯広）</h3>
-              <p class="trip-card-desc">網走・知床・帯広と道東の大自然をめぐった北海道の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">網走</span><span class="trip-tag">知床</span><span class="trip-tag">帯広</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p09-kyoto/index.html" data-order="9" data-area="kansai" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P09</span>
-                <span class="trip-status trip-status--done">関西</span>
-                <span class="trip-card-date">古い順 #9 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">京都（鞍馬寺・清水寺・金閣寺・南禅寺）</h3>
-              <p class="trip-card-desc">鞍馬寺から清水寺・金閣寺・南禅寺まで京都の名刹をめぐった旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">鞍馬寺</span><span class="trip-tag">清水寺</span><span class="trip-tag">金閣寺</span><span class="trip-tag">南禅寺</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p10-iya-marugame/index.html" data-order="10" data-area="chugoku" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P10</span>
-                <span class="trip-status trip-status--done">中国・四国</span>
-                <span class="trip-card-date">古い順 #10 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">祖谷渓・四国・丸亀</h3>
-              <p class="trip-card-desc">秘境・祖谷渓や丸亀など四国をめぐった旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">祖谷渓（徳島）</span><span class="trip-tag">丸亀（香川）</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p11-kobe/index.html" data-order="11" data-area="kansai" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P11</span>
-                <span class="trip-status trip-status--done">関西</span>
-                <span class="trip-card-date">古い順 #11 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">神戸</h3>
-              <p class="trip-card-desc">神戸を訪れた家族の思い出の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">神戸市内・港エリアなど</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p12-geihoku-ski/index.html" data-order="12" data-area="chugoku" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P12</span>
-                <span class="trip-status trip-status--done">中国・四国</span>
-                <span class="trip-card-date">古い順 #12 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">芸北国際スキー</h3>
-              <p class="trip-card-desc">芸北国際スキー場へ出かけた冬のスキー旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">芸北国際スキー場（広島）</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p13-bangkok-chiangmai/index.html" data-order="13" data-area="overseas" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P13</span>
-                <span class="trip-status trip-status--done">海外</span>
-                <span class="trip-card-date">古い順 #13 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">バンコク・チェンマイ</h3>
-              <p class="trip-card-desc">タイの首都バンコクと古都チェンマイをめぐった海外旅行。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">バンコク</span><span class="trip-tag">チェンマイ</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p14-shanghai-xitang-suzhou/index.html" data-order="14" data-area="overseas" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P14</span>
-                <span class="trip-status trip-status--done">海外</span>
-                <span class="trip-card-date">古い順 #14 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">上海・西塘（シータン）・蘇州</h3>
-              <p class="trip-card-desc">上海と水郷の古鎮・西塘（シータン）、蘇州をめぐった中国の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">上海</span><span class="trip-tag">西塘（シータン）</span><span class="trip-tag">蘇州</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p15-canal-city/index.html" data-order="15" data-area="kyushu" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P15</span>
-                <span class="trip-status trip-status--done">九州</span>
-                <span class="trip-card-date">古い順 #15 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">キャナルシティ博多</h3>
-              <p class="trip-card-desc">キャナルシティ博多へ出かけたおでかけ記録。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">キャナルシティ博多</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p16-tokyo-mori-kahaku-shibuya/index.html" data-order="16" data-area="kanto" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P16</span>
-                <span class="trip-status trip-status--done">関東</span>
-                <span class="trip-card-date">古い順 #16 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">森美術館・五百羅漢・科博・渋谷</h3>
-              <p class="trip-card-desc">森美術館・五百羅漢・国立科学博物館・渋谷をめぐった東京の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">森美術館（六本木）</span><span class="trip-tag">五百羅漢寺（50羅漢）</span><span class="trip-tag">国立科学博物館（上野）</span><span class="trip-tag">渋谷</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p17-disneyland/index.html" data-order="17" data-area="kanto" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P17</span>
-                <span class="trip-status trip-status--done">関東</span>
-                <span class="trip-card-date">古い順 #17 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">東京ディズニーランド</h3>
-              <p class="trip-card-desc">東京ディズニーランドへ出かけた家族の思い出。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">東京ディズニーランド</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p18-hagi-with-son/index.html" data-order="18" data-area="chugoku" data-who="息子と">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P18</span>
-                <span class="trip-status trip-status--done">中国・四国</span>
-                <span class="trip-card-date">古い順 #18 ｜ 息子と</span>
-              </div>
-              <h3 class="trip-card-title">息子と萩</h3>
-              <p class="trip-card-desc">息子と一緒に山口・萩をめぐった旅の記録。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">萩（城下町・松陰神社など）</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p19-tokyo-with-daughter/index.html" data-order="19" data-area="kanto" data-who="娘と">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P19</span>
-                <span class="trip-status trip-status--done">関東</span>
-                <span class="trip-card-date">古い順 #19 ｜ 娘と</span>
-              </div>
-              <h3 class="trip-card-title">娘と東京（下北・ジブリ・浅草・上野科博・吉祥寺）</h3>
-              <p class="trip-card-desc">娘と一緒に下北沢・ジブリ美術館・浅草・上野科博・吉祥寺をめぐった東京旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">下北沢</span><span class="trip-tag">三鷹の森ジブリ美術館</span><span class="trip-tag">浅草</span><span class="trip-tag">上野・国立科学博物館</span><span class="trip-tag">吉祥寺</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p20-kure-with-daughter/index.html" data-order="20" data-area="chugoku" data-who="娘と">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P20</span>
-                <span class="trip-status trip-status--done">中国・四国</span>
-                <span class="trip-card-date">古い順 #20 ｜ 娘と</span>
-              </div>
-              <h3 class="trip-card-title">娘と呉</h3>
-              <p class="trip-card-desc">娘と一緒に広島・呉を訪れた旅の記録。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">呉（大和ミュージアム・港エリアなど）</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p21-narita-sakura-kawamura/index.html" data-order="21" data-area="kanto" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P21</span>
-                <span class="trip-status trip-status--done">関東</span>
-                <span class="trip-card-date">古い順 #21 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">成田（成田山・八千代・佐倉・川村美術館）</h3>
-              <p class="trip-card-desc">成田山から八千代・佐倉・川村美術館をめぐった千葉の旅。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">成田山新勝寺</span><span class="trip-tag">八千代</span><span class="trip-tag">佐倉</span><span class="trip-tag">DIC川村記念美術館</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p22-tokushima-otsuka-museum/index.html" data-order="22" data-area="chugoku" data-who="家族">
-            <div class="trip-card-body">
-              <div class="trip-card-meta">
-                <span class="trip-id">P22</span>
-                <span class="trip-status trip-status--done">中国・四国</span>
-                <span class="trip-card-date">古い順 #22 ｜ 家族</span>
-              </div>
-              <h3 class="trip-card-title">家族で徳島・大塚国際美術館</h3>
-              <p class="trip-card-desc">家族みんなで徳島・大塚国際美術館をめぐった旅の記録。</p>
-              <div class="trip-card-foot">
-                <div class="trip-tags">
-                  <span class="trip-tag">徳島</span><span class="trip-tag">大塚国際美術館（鳴門）</span>
-                </div>
-                <span class="trip-open-hint">構成を開く ›</span>
-              </div>
-            </div>
-          </a>
-          <a class="trip-card trip-card--done" href="past/p23-hawaii-waikiki/index.html" data-order="23" data-area="overseas" data-who="家族">
             <div class="trip-card-body">
               <div class="trip-card-meta">
                 <span class="trip-id">P23</span>
                 <span class="trip-status trip-status--done">海外</span>
-                <span class="trip-card-date">古い順 #23 ｜ 家族</span>
+                <span class="trip-card-date">2025年11月1日(土)〜 ｜ 夫婦</span>
               </div>
-              <h3 class="trip-card-title">ハワイ（ワイキキ）</h3>
-              <p class="trip-card-desc">ハワイ・ワイキキで過ごした家族旅行の思い出。</p>
+              <h3 class="trip-card-title">ハワイ・オアフ島（ワイキキ・カイルア・ハレイワ）</h3>
+              <p class="trip-card-desc">ダブルツリー・バイ・ヒルトンを拠点に、アラモアナ・パラセーリング、カイルア＆ラニカイで自転車＆シーカヤック、ノースショア・ハレイワ散策、ワイキキのサンセット＆ナイトバーを夫婦で満喫したハワイ旅。</p>
               <div class="trip-card-foot">
                 <div class="trip-tags">
-                  <span class="trip-tag">ハワイ・オアフ島（ワイキキ）</span>
+                  <span class="trip-tag">ワイキキ</span><span class="trip-tag">カイルア・ラニカイ</span><span class="trip-tag">ハレイワ</span><span class="trip-tag">パラセーリング・カヤック</span>
                 </div>
-                <span class="trip-open-hint">構成を開く ›</span>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p22-tokushima-otsuka-museum/index.html" data-order="22" data-date="2025-05-03" data-area="chugoku" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p22-tokushima-otsuka-museum/assets/p22-2025-05-03-05-tokushima-onomichi.jpeg" alt="家族で徳島・大塚国際美術館＆尾道" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P22</span>
+                <span class="trip-status trip-status--done">中国・四国</span>
+                <span class="trip-card-date">2025年5月3日(土)〜5日(月・祝) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">家族で徳島・大塚国際美術館＆尾道</h3>
+              <p class="trip-card-desc">社会人になった息子の初勤務地・徳島を訪ねるGW家族旅行！大塚国際美術館・阿波おどり会館・大鳴門橋を楽しみ、帰路は尾道（千光寺山・尾道ラーメン）を満喫。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">大塚国際美術館</span><span class="trip-tag">阿波おどり会館</span><span class="trip-tag">大鳴門橋</span><span class="trip-tag">尾道・千光寺山</span><span class="trip-tag">尾道ラーメン</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p21-narita-sakura-kawamura/index.html" data-order="21" data-date="2025-01-11" data-area="kanto" data-who="同僚Y氏と">
+            <div class="trip-card-thumb">
+              <img src="past/p21-narita-sakura-kawamura/assets/p21-2025-01-11-13-narita-sakura-yachiyo.jpeg" alt="成田（成田山・八千代・佐倉・川村美術館）＆鳥栖ブルー" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P21</span>
+                <span class="trip-status trip-status--done">関東</span>
+                <span class="trip-card-date">2025年1月11日(土)〜13日(月・祝) ｜ 同僚Y氏と</span>
+              </div>
+              <h3 class="trip-card-title">成田（成田山・八千代・佐倉・川村美術館）＆鳥栖ブルー</h3>
+              <p class="trip-card-desc">東京営業所の同僚Y氏たちと成田山新勝寺・DIC川村記念美術館・国立歴史民俗博物館（歴博）・八千代をめぐり、帰路に佐賀・鳥栖「ブルー」のパフェで締めた3日間。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">成田山新勝寺</span><span class="trip-tag">DIC川村記念美術館</span><span class="trip-tag">国立歴史民俗博物館</span><span class="trip-tag">八千代</span><span class="trip-tag">鳥栖ブルー</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p63-soeda-kagoshima-newyear/index.html" data-order="63" data-date="2025-01-01" data-area="kyushu" data-who="家族・親戚・愛犬">
+            <div class="trip-card-thumb">
+              <img src="past/p63-soeda-kagoshima-newyear/assets/p63-2025-01-01-03-soeda-kagoshima.jpeg" alt="両方の実家へ新春帰省！福岡・添田＆鹿児島・日置・姶良" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P63</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2025年1月1日(元旦)〜3日(金) ｜ 家族・親戚・愛犬</span>
+              </div>
+              <h3 class="trip-card-title">両方の実家へ新春帰省！福岡・添田＆鹿児島・日置・姶良</h3>
+              <p class="trip-card-desc">2025年のお正月は両方の実家へ帰省！元旦は福岡・添田町の英彦山神宮でスロープカーに乗って親戚一同で初詣、2〜3日は愛犬も一緒に鹿児島へドライブし、日置・吹上浜と姶良・蒲生の大楠を訪ねた晴れやかな3日間。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">英彦山神宮</span><span class="trip-tag">吹上浜（日置市）</span><span class="trip-tag">蒲生の大楠（姶良市）</span><span class="trip-tag">愛犬とドライブ</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p62-fukuoka-itoshima-son-home/index.html" data-order="62" data-date="2024-12-28" data-area="kyushu" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p62-fukuoka-itoshima-son-home/assets/p62-2024-12-28-29-itoshima-son-home.jpeg" alt="息子の家にお泊まり＆福岡・糸島めぐり" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P62</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2024年12月28日(土)〜29日(日) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">息子の家にお泊まり＆福岡・糸島めぐり</h3>
+              <p class="trip-card-desc">福岡に住む息子の家にお泊まりし、みんなで糸島ドライブ！芥屋「トトロの森」の緑のトンネル、冬の糸島海岸散歩、美術館アート巡り、カフェランチ、夜は居酒屋で乾杯した幸せな年末の2日間。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">息子の家</span><span class="trip-tag">糸島海岸</span><span class="trip-tag">トトロの森（芥屋）</span><span class="trip-tag">居酒屋で乾杯</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p61-kirishima-kai-relatives/index.html" data-order="61" data-date="2021-11-13" data-area="kyushu" data-who="親戚一同">
+            <div class="trip-card-thumb">
+              <img src="past/p61-kirishima-kai-relatives/assets/p61-2021-11-13-onami-kai-kirishima.jpeg" alt="親戚一同で行く！霧島・大浪池・界 霧島" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P61</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2021年11月13日(土)〜14日(日) ｜ 親戚一同</span>
+              </div>
+              <h3 class="trip-card-title">親戚一同で行く！霧島・大浪池・界 霧島</h3>
+              <p class="trip-card-desc">親戚みんなで霧島へ！大浪池ハイキング、霧島アートの森の彫刻、上床牧場の動物ふれあいを経て、憧れの「星野リゾート 界 霧島」へ宿泊。スロープカーで下る湯小屋の絶景露天風呂と雲海を堪能。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">界 霧島</span><span class="trip-tag">大浪池</span><span class="trip-tag">霧島アートの森</span><span class="trip-tag">上床牧場</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p59-kagoshima-sakurajima-with-son/index.html" data-order="59" data-date="2021-08-01" data-area="kyushu" data-who="息子と">
+            <div class="trip-card-thumb">
+              <img src="past/p59-kagoshima-sakurajima-with-son/assets/p59-2021-summer-sakurajima-kagoshima.jpeg" alt="息子と鹿児島帰省の旅（桜島・天文館・こむらさき）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P59</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2021年夏 ｜ 息子と</span>
+              </div>
+              <h3 class="trip-card-title">息子と鹿児島帰省の旅（桜島・天文館・こむらさき）</h3>
+              <p class="trip-card-desc">早朝5:02に出発して鹿児島へ！桜島を一周して黒神埋没鳥居・有村溶岩展望所を巡り、桜島フェリーで錦江湾を渡って天文館「こむらさき」のラーメンを味わい、実家でルーツを辿った父子帰省旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">桜島</span><span class="trip-tag">黒神埋没鳥居</span><span class="trip-tag">桜島フェリー</span><span class="trip-tag">天文館・こむらさき</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p60-misato-fukukakematsu-with-daughter/index.html" data-order="60" data-date="2021-07-24" data-area="kyushu" data-who="娘と">
+            <div class="trip-card-thumb">
+              <img src="past/p60-misato-fukukakematsu-with-daughter/assets/p60-2021-07-24-25-misato-camp.jpeg" alt="娘と行く！熊本・美里＆服掛松キャンプ場" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P60</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2021年7月24日(土)〜25日(日) ｜ 娘と</span>
+              </div>
+              <h3 class="trip-card-title">娘と行く！熊本・美里＆服掛松キャンプ場</h3>
+              <p class="trip-card-desc">娘と二人で熊本・美里＆山都町へ！フォレストアドベンチャー・美里でスリル満点の空中アスレチック＆ジップスライドに挑戦し、服掛松キャンプ場でテント設営＆焚き火キャンプを満喫。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">フォレストアドベンチャー・美里</span><span class="trip-tag">服掛松キャンプ場</span><span class="trip-tag">娘と二人キャンプ</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p58-nankan-hatsumode-2021/index.html" data-order="58" data-date="2021-01-01" data-area="kyushu" data-who="家族・祖父母">
+            <div class="trip-card-thumb">
+              <img src="past/p58-nankan-hatsumode-2021/assets/p58-2021-01-01-otsuyama-hatsumode.jpeg" alt="家族で南関（難関）突破！初詣の旅（大津山阿蘇神社）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P58</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2021年1月1日(元旦) ｜ 家族・祖父母</span>
+              </div>
+              <h3 class="trip-card-title">家族で南関（難関）突破！初詣の旅（大津山阿蘇神社）</h3>
+              <p class="trip-card-desc">2021年元旦、家族みんなで熊本県南関町の大津山阿蘇神社へ初詣！手づくりの巡拝マップとスタンプを集めて「南関（難関）突破」を祈願し、お正月の食卓を6人で囲んだ温かい新年。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">大津山阿蘇神社</span><span class="trip-tag">元旦初詣</span><span class="trip-tag">南関突破</span><span class="trip-tag">お正月</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p57-yufuin-yunohira/index.html" data-order="57" data-date="2020-01-12" data-area="kyushu" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p57-yufuin-yunohira/assets/p57-2020-01-12-yufuin-yunohira.jpeg" alt="大分・湯布院・湯平温泉・城島高原・日田焼きそば" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P57</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2020年1月12日(日)〜13日(月・祝) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">大分・湯布院・湯平温泉・城島高原・日田焼きそば</h3>
+              <p class="trip-card-desc">1日目は湯布院のCOMICO ART MUSEUMとトリックアート、赤提灯灯る湯平温泉の石畳と温泉宿を満喫。2日目は雄大な由布岳から城島高原パーク、帰りは名物・日田焼きそばで締めた家族4人の旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">COMICO ART MUSEUM</span><span class="trip-tag">湯平温泉</span><span class="trip-tag">城島高原パーク</span><span class="trip-tag">日田焼きそば</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p56-miyazaki-nichinan/index.html" data-order="56" data-date="2020-01-02" data-area="kyushu" data-who="家族・甥っ子">
+            <div class="trip-card-thumb">
+              <img src="past/p56-miyazaki-nichinan/assets/p56-2020-01-02-aoshima-udo.jpeg" alt="宮崎・日南 家族旅行記（青島神社・鵜戸神宮）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P56</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2020年1月2日(木) ｜ 家族・甥っ子</span>
+              </div>
+              <h3 class="trip-card-title">宮崎・日南 家族旅行記（青島神社・鵜戸神宮）</h3>
+              <p class="trip-card-desc">お正月の1月2日に家族と甥っ子の5人で日南海岸ドライブ！青島神社と鬼の洗濯板を歩き、鵜戸神宮では新春の餅まきと洞窟の社殿、海を望むラウンジでの珈琲を楽しんだ晴れやかな旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">青島神社</span><span class="trip-tag">鬼の洗濯板</span><span class="trip-tag">鵜戸神宮</span><span class="trip-tag">日南海岸</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p55-hakata-yamakasa-suchmos/index.html" data-order="55" data-date="2019-07-15" data-area="kyushu" data-who="母と娘">
+            <div class="trip-card-thumb">
+              <img src="past/p55-hakata-yamakasa-suchmos/assets/p55-2019-07-15-hakata-yamakasa-live.jpeg" alt="博多の夏旅（博多祇園山笠・櫛田神社・Suchmosライブ）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P55</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2019年7月15日(月・祝) ｜ 母と娘</span>
+              </div>
+              <h3 class="trip-card-title">博多の夏旅（博多祇園山笠・櫛田神社・Suchmosライブ）</h3>
+              <p class="trip-card-desc">早朝4:59の博多祇園山笠「追い山」から櫛田神社参拝、そしてSuchmos『THE LIVE』コンサート参戦、締めの博多グルメ＆中洲の夜まで、祭りと音楽に染まった母娘の博多旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">博多祇園山笠（追い山）</span><span class="trip-tag">櫛田神社</span><span class="trip-tag">Suchmosライブ</span><span class="trip-tag">中洲</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p54-kyoto-nara-relatives/index.html" data-order="54" data-date="2019-05-02" data-area="kansai" data-who="妻側親戚と">
+            <div class="trip-card-thumb">
+              <img src="past/p54-kyoto-nara-relatives/assets/p54-2019-05-02-03-ferry-kyoto.jpeg" alt="妻側親戚と行く！京都・奈良 家族旅行記" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P54</span>
+                <span class="trip-status trip-status--done">関西</span>
+                <span class="trip-card-date">2019年5月2日(木)〜6日(月) ｜ 妻側親戚と</span>
+              </div>
+              <h3 class="trip-card-title">妻側親戚と行く！京都・奈良 家族旅行記</h3>
+              <p class="trip-card-desc">新門司港〜大阪南港の名門大洋フェリーと貸切マイクロバスで巡る親戚大旅行！二条城・宇治平等院鳳凰堂、奈良公園・東大寺大仏殿の柱くぐり、法隆寺五重塔、明石海峡大橋の夕日まで。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">名門大洋フェリー</span><span class="trip-tag">二条城・平等院</span><span class="trip-tag">東大寺・奈良公園</span><span class="trip-tag">法隆寺</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p53-kirishima-karakunidake-camp/index.html" data-order="53" data-date="2019-04-27" data-area="kyushu" data-who="同僚と娘">
+            <div class="trip-card-thumb">
+              <img src="past/p53-kirishima-karakunidake-camp/assets/p53-2019-04-27-karakunidake-ebino.jpeg" alt="鹿児島・霧島 登山＆キャンプ旅（韓国岳・えびの高原）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P53</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2019年4月27日(土)〜28日(日) ｜ 同僚と娘</span>
+              </div>
+              <h3 class="trip-card-title">鹿児島・霧島 登山＆キャンプ旅（韓国岳・えびの高原）</h3>
+              <p class="trip-card-desc">会社の同僚と娘の4人で、大浪池から霧島連山最高峰・韓国岳（1,700m）へ登頂！えびの高原キャンプ場で焚き火BBQを楽しみ、翌日は丸尾の滝・龍門滝と出来たておまんじゅうを味わったGW旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">大浪池</span><span class="trip-tag">韓国岳（1,700m）</span><span class="trip-tag">えびの高原キャンプ</span><span class="trip-tag">丸尾の滝・龍門滝</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p52-yoshinogari-with-daughter/index.html" data-order="52" data-date="2019-01-04" data-area="kyushu" data-who="娘と">
+            <div class="trip-card-thumb">
+              <img src="past/p52-yoshinogari-with-daughter/assets/p52-2019-01-04-yoshinogari.jpeg" alt="娘と二人の吉野ヶ里歴史公園旅行記" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P52</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2019年1月4日(金) ｜ 娘と</span>
+              </div>
+              <h3 class="trip-card-title">娘と二人の吉野ヶ里歴史公園旅行記</h3>
+              <p class="trip-card-desc">お正月の1月4日に娘と二人で佐賀・吉野ヶ里歴史公園へ！物見やぐらからの絶景、竪穴住居探検、背負い籠や火おこし・勾玉づくり体験まで弥生時代を満喫した一日。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">吉野ヶ里歴史公園</span><span class="trip-tag">火おこし・勾玉づくり</span><span class="trip-tag">娘と二人旅</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p15-canal-city/index.html" data-order="15" data-date="2018-07-27" data-area="kyushu" data-who="娘と">
+            <div class="trip-card-thumb">
+              <img src="past/p15-canal-city/assets/p15-2018-07-27-canal-city-hakata.jpeg" alt="キャナルシティ博多（娘と夏の博多旅）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P15</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2018年7月27日(金) ｜ 娘と</span>
+              </div>
+              <h3 class="trip-card-title">キャナルシティ博多（娘と夏の博多旅）</h3>
+              <p class="trip-card-desc">娘と二人で夏の博多へ！元祖「肉肉うどん」、キャナルシティ博多で話題の映画『カメラを止めるな！』鑑賞、中洲ぜんざいのかき氷と那珂川夕涼み散歩。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">キャナルシティ博多</span><span class="trip-tag">肉肉うどん</span><span class="trip-tag">中洲ぜんざい</span><span class="trip-tag">カメラを止めるな！</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p20-kure-with-daughter/index.html" data-order="20" data-date="2018-02-24" data-area="chugoku" data-who="娘と">
+            <div class="trip-card-thumb">
+              <img src="past/p20-kure-with-daughter/assets/p20-2018-02-24-kure-okonomimura.jpeg" alt="娘と呉・宮島・広島" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P20</span>
+                <span class="trip-status trip-status--done">中国・四国</span>
+                <span class="trip-card-date">2018年2月24日(土)〜25日(日) ｜ 娘と</span>
+              </div>
+              <h3 class="trip-card-title">娘と呉・宮島・広島</h3>
+              <p class="trip-card-desc">1日目は呉の大和ミュージアム・てつのくじら館・軍港クルーズとお好み村、2日目は宮島・厳島神社と原爆ドーム・平和記念公園をめぐった父と娘の二人旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">大和ミュージアム</span><span class="trip-tag">てつのくじら館</span><span class="trip-tag">厳島神社（宮島）</span><span class="trip-tag">平和記念公園</span><span class="trip-tag">お好み村</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p51-nankan-gokaku-2018/index.html" data-order="51" data-date="2018-01-13" data-area="kyushu" data-who="父母と娘">
+            <div class="trip-card-thumb">
+              <img src="past/p51-nankan-gokaku-2018/assets/p51-2018-01-13-otsuyama-aso-shrine.jpeg" alt="息子のために！南関（難関）突破・合格祈願（大津山阿蘇神社）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P51</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2018年1月13日(土) ｜ 父母と娘</span>
+              </div>
+              <h3 class="trip-card-title">息子のために！南関（難関）突破・合格祈願（大津山阿蘇神社）</h3>
+              <p class="trip-card-desc">息子の受験合格を願い、父母と娘の3人で熊本県南関町の大津山阿蘇神社へ！108段の石段を登り、難関突破石に祈りを捧げ、絵馬を奉納した心温まる合格祈願の旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">大津山阿蘇神社</span><span class="trip-tag">南関（難関）突破</span><span class="trip-tag">合格祈願</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p50-shenzhen-hongkong/index.html" data-order="50" data-date="2017-04-05" data-area="overseas" data-who="家族・祖父">
+            <div class="trip-card-thumb">
+              <img src="past/p50-shenzhen-hongkong/assets/p50-2017-04-05-hk-arrival.jpeg" alt="深圳・香港家族旅行（上海緊急1泊の大冒険）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P50</span>
+                <span class="trip-status trip-status--done">海外</span>
+                <span class="trip-card-date">2017年4月5日(水)〜10日(月) ｜ 家族・祖父</span>
+              </div>
+              <h3 class="trip-card-title">深圳・香港家族旅行（上海緊急1泊の大冒険）</h3>
+              <p class="trip-card-desc">香港の2階建てトラム・飲茶・ビクトリアピーク・スターフェリー・夜景バスから、深圳の大芬油画村・錦繡中華・海底撈火鍋まで満喫！帰国便の遅延で上海緊急1泊という忘れられない大冒険も経験。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">香港（ピーク・夜景）</span><span class="trip-tag">深圳（大芬油画村・錦繡中華）</span><span class="trip-tag">海底撈火鍋</span><span class="trip-tag">上海緊急1泊</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p16-tokyo-mori-kahaku-shibuya/index.html" data-order="16" data-date="2016-02-11" data-area="kanto" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p16-tokyo-mori-kahaku-shibuya/assets/p16-2016-02-11-tokyo-shibuya.jpeg" alt="森美術館・五百羅漢・科博・渋谷" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P16</span>
+                <span class="trip-status trip-status--done">関東</span>
+                <span class="trip-card-date">2016年2月11日(木)〜13日(土) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">森美術館・五百羅漢・科博・渋谷</h3>
+              <p class="trip-card-desc">渋谷のクレープ・駄菓子屋から、東京駅・六本木ヒルズ森美術館（村上隆「五百羅漢図展」）と東京タワー夜景、築地朝ごはん・国立科学博物館・アメ横・西日暮里まで巡った東京家族旅行。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">森美術館（五百羅漢図展）</span><span class="trip-tag">国立科学博物館</span><span class="trip-tag">渋谷</span><span class="trip-tag">築地・西日暮里</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p49-ibusuki-hakusuikan-tosenkyo/index.html" data-order="49" data-date="2015-09-21" data-area="kyushu" data-who="親戚一同">
+            <div class="trip-card-thumb">
+              <img src="past/p49-ibusuki-hakusuikan-tosenkyo/assets/p49-2015-09-21-ibusuki-hakusuikan.jpeg" alt="指宿・白水館・池田湖・唐船峡そうめん流し" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P49</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2015年9月21日(月)〜22日(火) ｜ 親戚一同</span>
+              </div>
+              <h3 class="trip-card-title">指宿・白水館・池田湖・唐船峡そうめん流し</h3>
+              <p class="trip-card-desc">親戚一同（約12名）で指宿白水館に宿泊！海辺のハンモックとプール、大広間での大宴会、翌日は池田湖・開聞岳と唐船峡の回転式そうめん流しを満喫したシルバーウィーク。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">指宿白水館</span><span class="trip-tag">池田湖・開聞岳</span><span class="trip-tag">唐船峡そうめん流し</span><span class="trip-tag">親戚旅行</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p19-tokyo-with-daughter/index.html" data-order="19" data-date="2015-06-26" data-area="kanto" data-who="娘と">
+            <div class="trip-card-thumb">
+              <img src="past/p19-tokyo-with-daughter/assets/p19-2015-06-26-asakusa-kichijoji.jpeg" alt="娘と東京（浅草・吉祥寺シアター・ジブリ・下北沢・上野科博）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P19</span>
+                <span class="trip-status trip-status--done">関東</span>
+                <span class="trip-card-date">2015年6月26日(金)〜28日(日) ｜ 娘と</span>
+              </div>
+              <h3 class="trip-card-title">娘と東京（浅草・吉祥寺シアター・ジブリ・下北沢・上野科博）</h3>
+              <p class="trip-card-desc">娘と二人で梅雨の東京へ！浅草雷門・原宿、吉祥寺シアターで青年団『冒険王・新冒険王』二本立て観劇、井の頭公園・ジブリ美術館・下北沢、上野・国立科学博物館をめぐった親子旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">吉祥寺シアター</span><span class="trip-tag">三鷹の森ジブリ美術館</span><span class="trip-tag">下北沢</span><span class="trip-tag">浅草</span><span class="trip-tag">国立科学博物館</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p14-shanghai-xitang-suzhou/index.html" data-order="14" data-date="2014-12-27" data-area="overseas" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p14-shanghai-xitang-suzhou/assets/p14-2014-12-27-shanghai-maglev.jpeg" alt="上海・西塘（シータン）・蘇州" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P14</span>
+                <span class="trip-status trip-status--done">海外</span>
+                <span class="trip-card-date">2014年12月27日(土)〜2015年1月2日(金) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">上海・西塘（シータン）・蘇州</h3>
+              <p class="trip-card-desc">リニアモーターカー、水郷古鎮・西塘、上海雑技団、外灘の年越し夜景、世界遺産・蘇州庭園、上海当代芸術博物館まで巡った年末年始の中国家族旅行。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">上海・外灘</span><span class="trip-tag">西塘（シータン）</span><span class="trip-tag">蘇州</span><span class="trip-tag">上海雑技団</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p18-hagi-with-son/index.html" data-order="18" data-date="2014-07-19" data-area="chugoku" data-who="息子と">
+            <div class="trip-card-thumb">
+              <img src="past/p18-hagi-with-son/assets/p18-2014-07-19-kokura.jpeg" alt="息子と萩（小倉・山陰線・萩ユースホステル）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P18</span>
+                <span class="trip-status trip-status--done">中国・四国</span>
+                <span class="trip-card-date">2014年7月19日(土)〜21日(月) ｜ 息子と</span>
+              </div>
+              <h3 class="trip-card-title">息子と萩（小倉・山陰線・萩ユースホステル）</h3>
+              <p class="trip-card-desc">1日目は小倉祇園太鼓とカプセルホテル、2〜3日目はローカル線で萩へ渡り、萩ユースホステル・城下町サイクリング・海岸・萩城跡を巡った父と息子の男二人旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">小倉カプセルホテル</span><span class="trip-tag">萩ユースホステル</span><span class="trip-tag">萩城下町</span><span class="trip-tag">ローカル線</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p17-disneyland/index.html" data-order="17" data-date="2014-05-23" data-area="kanto" data-who="家族・親戚">
+            <div class="trip-card-thumb">
+              <img src="past/p17-disneyland/assets/p17-2014-05-23-tdl-day1.jpeg" alt="東京ディズニーリゾート（親戚大集合）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P17</span>
+                <span class="trip-status trip-status--done">関東</span>
+                <span class="trip-card-date">2014年5月23日(金)〜25日(日) ｜ 家族・親戚</span>
+              </div>
+              <h3 class="trip-card-title">東京ディズニーリゾート（親戚大集合）</h3>
+              <p class="trip-card-desc">親戚一同（約15名）で東京ディズニーランドホテルに宿泊し、ディズニーランド＆ディズニーシーを3日間たっぷり満喫した賑やかな旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">東京ディズニーランド</span><span class="trip-tag">東京ディズニーシー</span><span class="trip-tag">ディズニーランドホテル</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p48-aso-nakadake-camp/index.html" data-order="48" data-date="2014-05-10" data-area="kyushu" data-who="父・息子・娘">
+            <div class="trip-card-thumb">
+              <img src="past/p48-aso-nakadake-camp/assets/p48-2014-05-10-aso-nakadake-camp.jpeg" alt="阿蘇中岳登山・キャンプ" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P48</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2014年5月10日(土) ｜ 父・息子・娘</span>
+              </div>
+              <h3 class="trip-card-title">阿蘇中岳登山・キャンプ</h3>
+              <p class="trip-card-desc">息子は登山口でお留守番し、娘と二人で噴煙が上がる阿蘇中岳（1,506m）の尾根道と退避壕を登頂！下山後は草原のキャンプ場で合流した初夏の阿蘇旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">阿蘇中岳</span><span class="trip-tag">火口・尾根道</span><span class="trip-tag">草原キャンプ</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p47-kumamoto-camk-kusama/index.html" data-order="47" data-date="2014-04-26" data-area="kyushu" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p47-kumamoto-camk-kusama/assets/p47-2014-04-26-kumamoto-kusama.jpeg" alt="熊本市現代美術館 草間彌生展＆やよい軒" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P47</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2014年4月26日(土) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">熊本市現代美術館 草間彌生展＆やよい軒</h3>
+              <p class="trip-card-desc">熊本市現代美術館で開催された草間彌生展へ！赤い水玉模様の展示室や巨大な黄色いカボチャを家族4人で鑑賞し、帰りは「やよい軒」で定食を味わった一日。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">熊本市現代美術館</span><span class="trip-tag">草間彌生展</span><span class="trip-tag">やよい軒</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p46-geihoku-ski-relatives/index.html" data-order="46" data-date="2014-01-12" data-area="chugoku" data-who="家族・義理の弟家族">
+            <div class="trip-card-thumb">
+              <img src="past/p46-geihoku-ski-relatives/assets/p46-2014-01-12-geihoku-ski-relatives.jpeg" alt="芸北国際スキー（義理の弟家族と）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P46</span>
+                <span class="trip-status trip-status--done">中国・四国</span>
+                <span class="trip-card-date">2014年1月12日(日) ｜ 家族・義理の弟家族</span>
+              </div>
+              <h3 class="trip-card-title">芸北国際スキー（義理の弟家族と）</h3>
+              <p class="trip-card-desc">義理の弟家族も一緒にみんなで芸北国際スキー場へ！子どもたちもスキー板を持ってゲレンデに並び、赤ちゃんは母の抱っこで雪景色を楽しんだ冬のスキー旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">芸北国際スキー場</span><span class="trip-tag">親戚スキー</span><span class="trip-tag">雪遊び</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p13-bangkok-chiangmai/index.html" data-order="13" data-date="2013-12-26" data-area="overseas" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p13-bangkok-chiangmai/assets/p13-2013-12-26-departure-bangkok.jpeg" alt="バンコク・チェンマイ" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P13</span>
+                <span class="trip-status trip-status--done">海外</span>
+                <span class="trip-card-date">2013年12月26日(木)〜2014年1月3日(金) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">バンコク・チェンマイ</h3>
+              <p class="trip-card-desc">チェンマイでの象乗り・寺院巡りからバンコク王宮・アジアティークの年越し花火、同級生宅訪問、メークローン線路市場まで大満喫した年末年始タイ家族旅行。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">チェンマイ</span><span class="trip-tag">バンコク</span><span class="trip-tag">メークローン線路市場</span><span class="trip-tag">ワット・アルン</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p45-moji-tobu-gekijo/index.html" data-order="45" data-date="2013-12-01" data-area="kyushu" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p45-moji-tobu-gekijo/assets/p45-2013-12-01-moji-kojo-s.jpeg" alt="門司・飛ぶ劇場『工場S』観劇" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P45</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2013年12月1日(日) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">門司・飛ぶ劇場『工場S』観劇</h3>
+              <p class="trip-card-desc">赤レンガ倉庫や大きな金属タンク・配管が残る門司の工場空間で、北九州の劇団・飛ぶ劇場の公演『工場S』を家族4人で観劇したアートな一日。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">門司</span><span class="trip-tag">飛ぶ劇場</span><span class="trip-tag">工場S</span><span class="trip-tag">演劇鑑賞</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p44-nekodake-camp/index.html" data-order="44" data-date="2013-11-03" data-area="kyushu" data-who="父・息子・娘">
+            <div class="trip-card-thumb">
+              <img src="past/p44-nekodake-camp/assets/p44-2013-11-03-04-nekodake-camp.jpeg" alt="根子岳登山・キャンプ" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P44</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2013年11月3日(日)〜4日(月) ｜ 父・息子・娘</span>
+              </div>
+              <h3 class="trip-card-title">根子岳登山・キャンプ</h3>
+              <p class="trip-card-desc">紅葉と荒々しい岩峰が美しい阿蘇・根子岳に登り、草原の牛を眺め、ハンバーガーを食べ、夜はテントで鍋を囲んで寝袋で眠った秋の3人キャンプ登山。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">根子岳</span><span class="trip-tag">紅葉登山</span><span class="trip-tag">テント泊</span><span class="trip-tag">ハンバーガー</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p43-hirado-camp/index.html" data-order="43" data-date="2013-07-14" data-area="kyushu" data-who="父・息子・娘">
+            <div class="trip-card-thumb">
+              <img src="past/p43-hirado-camp/assets/p43-2013-07-14-15-hirado-camp.jpeg" alt="平戸キャンプ（娘と息子と3人）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P43</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2013年7月14日(日)〜15日(月) ｜ 父・息子・娘</span>
+              </div>
+              <h3 class="trip-card-title">平戸キャンプ（娘と息子と3人）</h3>
+              <p class="trip-card-desc">赤い平戸大橋を渡り、ヤシの木が揺れる海辺で青いテントを張って海水浴、かき氷を分け合いながら夏を満喫した3人の海キャンプ。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">平戸大橋</span><span class="trip-tag">海辺キャンプ</span><span class="trip-tag">海水浴・かき氷</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p42-miyazaki-seinendan-kagoshima/index.html" data-order="42" data-date="2013-07-06" data-area="kyushu" data-who="父・息子・娘">
+            <div class="trip-card-thumb">
+              <img src="past/p42-miyazaki-seinendan-kagoshima/assets/p42-2013-07-06-07-miyazaki-kagoshima.jpeg" alt="宮崎 青年団『銀河鉄道の夜』観劇・鹿児島の実家" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P42</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2013年7月6日(土)〜7日(日) ｜ 父・息子・娘</span>
+              </div>
+              <h3 class="trip-card-title">宮崎 青年団『銀河鉄道の夜』観劇・鹿児島の実家</h3>
+              <p class="trip-card-desc">宮崎のアーケード街を歩き、劇団・青年団の舞台『銀河鉄道の夜』を観劇！その後は鹿児島の実家へ帰省し、祖父や親戚と畳の部屋でくつろいだ週末旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">青年団『銀河鉄道の夜』</span><span class="trip-tag">宮崎</span><span class="trip-tag">鹿児島実家</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p41-takasakiyama-yufudake-shidakako/index.html" data-order="41" data-date="2013-04-27" data-area="kyushu" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p41-takasakiyama-yufudake-shidakako/assets/p41-2013-04-27-28-yufudake-shidakako.jpeg" alt="高崎山・由布岳登山・志高湖キャンプ" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P41</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2013年4月27日(土)〜28日(日) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">高崎山・由布岳登山・志高湖キャンプ</h3>
+              <p class="trip-card-desc">高崎山でニホンザルと触れ合い、由布岳を望む草原から森の登山道へ！夜は志高湖畔のキャンプ場で過ごしたGW前半の大分旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">高崎山自然動物園</span><span class="trip-tag">由布岳</span><span class="trip-tag">志高湖キャンプ場</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p40-osaski/index.html" data-order="40" data-date="2013-02-10" data-area="chugoku" data-who="家族・祖父母">
+            <div class="trip-card-thumb">
+              <img src="past/p40-osaski/assets/p40-2013-02-10-osaski.jpeg" alt="大佐スキー場" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P40</span>
+                <span class="trip-status trip-status--done">中国・四国</span>
+                <span class="trip-card-date">2013年2月10日(日) ｜ 家族・祖父母</span>
+              </div>
+              <h3 class="trip-card-title">大佐スキー場</h3>
+              <p class="trip-card-desc">雪道を走って大佐スキー場へ！レストハウスでひと休みし、夜は祖父母も一緒に和室の座卓でうどんやお膳を囲んだ冬のスキー旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">大佐スキー場</span><span class="trip-tag">スキー</span><span class="trip-tag">祖父母と食事</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p39-fugendake-with-kids/index.html" data-order="39" data-date="2012-11-03" data-area="kyushu" data-who="父・息子・娘">
+            <div class="trip-card-thumb">
+              <img src="past/p39-fugendake-with-kids/assets/p39-2012-11-03-fugendake.jpeg" alt="普賢岳登山（娘と息子と3人）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P39</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2012年11月3日(土) ｜ 父・息子・娘</span>
+              </div>
+              <h3 class="trip-card-title">普賢岳登山（娘と息子と3人）</h3>
+              <p class="trip-card-desc">雲仙ロープウェイで紅葉の山々を眺め、登山道で可愛い犬と出会いながら標高1,359mの普賢岳山頂を目指した秋の親子3人登山。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">雲仙ロープウェイ</span><span class="trip-tag">普賢岳（1,359m）</span><span class="trip-tag">紅葉登山</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p38-kujusan-with-son/index.html" data-order="38" data-date="2012-10-07" data-area="kyushu" data-who="息子と">
+            <div class="trip-card-thumb">
+              <img src="past/p38-kujusan-with-son/assets/p38-2012-10-07-kujusan-with-son.jpeg" alt="九重山・久住山 登山（息子と二人）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P38</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2012年10月7日(日) ｜ 息子と</span>
+              </div>
+              <h3 class="trip-card-title">九重山・久住山 登山（息子と二人）</h3>
+              <p class="trip-card-desc">牧ノ戸峠の登山口から出発し、秋の岩場・草原の登山道を登って標高1,787mの久住山山頂を踏破した父と息子の登山記録。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">牧ノ戸峠</span><span class="trip-tag">久住山（1,787m）</span><span class="trip-tag">父子登山</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p64-nagasaki-penguin-chinatown/index.html" data-order="64" data-date="2012-09-22" data-area="kyushu" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p64-nagasaki-penguin-chinatown/assets/p64-2012-09-22-nagasaki-penguin-ferry.jpg" alt="長崎ペンギン水族館・長崎新地中華街・有明フェリー" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P64</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2012年9月22日(土) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">長崎ペンギン水族館・長崎新地中華街・有明フェリー</h3>
+              <p class="trip-card-desc">家族4人で有明フェリーに乗って長崎へ！船内でおやつ休憩を楽しみ、長崎ペンギン水族館でペンギンのお散歩＆ふれあい、雨の長崎新地中華街でランタン輝く街並みと中華＆ケーキを堪能した一日。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">長崎ペンギン水族館</span><span class="trip-tag">有明フェリー</span><span class="trip-tag">長崎新地中華街</span><span class="trip-tag">ペンギンパレード</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p37-kuju-camp-kurokawa-aso/index.html" data-order="37" data-date="2012-08-25" data-area="kyushu" data-who="父・息子・娘">
+            <div class="trip-card-thumb">
+              <img src="past/p37-kuju-camp-kurokawa-aso/assets/p37-2012-08-25-26-kuju-kurokawa-aso.jpeg" alt="九重キャンプ・黒川温泉・阿蘇" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P37</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2012年8月25日(土)〜26日(日) ｜ 父・息子・娘</span>
+              </div>
+              <h3 class="trip-card-title">九重キャンプ・黒川温泉・阿蘇</h3>
+              <p class="trip-card-desc">九重キャンプ場でランタンを灯してカレーを食べ、夕暮れの提灯が灯る黒川温泉街を歩き、翌日は阿蘇外輪山から阿蘇五岳の絶景を眺めた3人旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">九重キャンプ</span><span class="trip-tag">黒川温泉</span><span class="trip-tag">阿蘇外輪山</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p36-beppu-suginoi-safari/index.html" data-order="36" data-date="2012-07-28" data-area="kyushu" data-who="親戚一同">
+            <div class="trip-card-thumb">
+              <img src="past/p36-beppu-suginoi-safari/assets/p36-2012-07-28-29-beppu-suginoi-safari.jpeg" alt="別府・杉乃井ホテル・アフリカンサファリ" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P36</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2012年7月28日(土)〜29日(日) ｜ 親戚一同</span>
+              </div>
+              <h3 class="trip-card-title">別府・杉乃井ホテル・アフリカンサファリ</h3>
+              <p class="trip-card-desc">親戚一同（約10名）でアフリカンサファリのジャングルバスからライオンに餌やりをし、杉乃井ホテルの豪華ビュッフェ（蟹・寿司・肉）で大宴会をした夏の思い出。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">アフリカンサファリ</span><span class="trip-tag">杉乃井ホテル</span><span class="trip-tag">別府温泉</span><span class="trip-tag">親戚旅行</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p35-nomozaki-camp/index.html" data-order="35" data-date="2012-07-27" data-area="kyushu" data-who="息子と">
+            <div class="trip-card-thumb">
+              <img src="past/p35-nomozaki-camp/assets/p35-2012-07-27-nomozaki-camp.jpeg" alt="野母崎キャンプ（父子キャンプ）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P35</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2012年7月27日(金) ｜ 息子と</span>
+              </div>
+              <h3 class="trip-card-title">野母崎キャンプ（父子キャンプ）</h3>
+              <p class="trip-card-desc">海の見える食堂で長崎ちゃんぽんを食べ、磯のタイドプールでカニ観察、砂浜のキャンプ場で海を眺めてくつろいだ父と息子の夏キャンプ。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">野母崎</span><span class="trip-tag">磯遊び</span><span class="trip-tag">ちゃんぽん</span><span class="trip-tag">父子キャンプ</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p11-kobe/index.html" data-order="11" data-date="2012-05-03" data-area="kansai" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p11-kobe/assets/p11-2012-05-03-kitano-nankinmachi.jpeg" alt="神戸（北野・南京町・メリケンパーク・六甲山牧場）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P11</span>
+                <span class="trip-status trip-status--done">関西</span>
+                <span class="trip-card-date">2012年5月3日(木)〜5日(土) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">神戸（北野・南京町・メリケンパーク・六甲山牧場）</h3>
+              <p class="trip-card-desc">北野異人館街と南京町の中華街、カワサキワールド＆神戸港クルーズ、六甲山牧場をめぐったGWの神戸家族旅行。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">北野異人館街</span><span class="trip-tag">南京町</span><span class="trip-tag">カワサキワールド</span><span class="trip-tag">六甲山牧場</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p34-kikuchigawa-camp/index.html" data-order="34" data-date="2012-04-28" data-area="kyushu" data-who="父・息子・娘">
+            <div class="trip-card-thumb">
+              <img src="past/p34-kikuchigawa-camp/assets/p34-2012-04-28-kikuchigawa-camp.jpeg" alt="菊池川キャンプ（父・息子・娘）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P34</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2012年4月28日(土) ｜ 父・息子・娘</span>
+              </div>
+              <h3 class="trip-card-title">菊池川キャンプ（父・息子・娘）</h3>
+              <p class="trip-card-desc">春の菊池川沿いに青いテントを張り、浅瀬で泳ぐカモを眺めながらのんびり過ごした3人キャンプ。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">菊池川</span><span class="trip-tag">川辺キャンプ</span><span class="trip-tag">GW</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p12-geihoku-ski/index.html" data-order="12" data-date="2012-01-08" data-area="chugoku" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p12-geihoku-ski/assets/p12-2012-01-08-geihoku-ski.jpeg" alt="芸北国際スキー場" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P12</span>
+                <span class="trip-status trip-status--done">中国・四国</span>
+                <span class="trip-card-date">2012年1月8日(日) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">芸北国際スキー場</h3>
+              <p class="trip-card-desc">家族4人で芸北国際スキー場へ出かけた冬のスキー＆雪遊び旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">芸北国際スキー場</span><span class="trip-tag">スキー</span><span class="trip-tag">雪遊び</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p33-amami-kakeroma/index.html" data-order="33" data-date="2011-07-21" data-area="kyushu" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p33-amami-kakeroma/assets/p33-2011-07-21-amami-tatsugo.jpeg" alt="奄美大島・加計呂麻島・円地区" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P33</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2011年7月21日(木)〜29日(金) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">奄美大島・加計呂麻島・円地区</h3>
+              <p class="trip-card-desc">龍郷の古民家や海辺のカフェ、加計呂麻島の白い砂浜と桟橋、円（えん）地区でのペダルカートや夕暮れの散歩まで、南の島の夏をたっぷり過ごした奄美群島の旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">奄美大島・龍郷</span><span class="trip-tag">加計呂麻島</span><span class="trip-tag">円地区</span><span class="trip-tag">南国ビーチ</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p32-kumamoto-camp-shachuhaku/index.html" data-order="32" data-date="2010-09-18" data-area="kyushu" data-who="父・息子・娘">
+            <div class="trip-card-thumb">
+              <img src="past/p32-kumamoto-camp-shachuhaku/assets/p32-2010-09-18-kumamoto-camp.jpeg" alt="熊本キャンプ・車中泊＆温泉" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P32</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2010年9月18日(土) ｜ 父・息子・娘</span>
+              </div>
+              <h3 class="trip-card-title">熊本キャンプ・車中泊＆温泉</h3>
+              <p class="trip-card-desc">キャンプ場でカレーライスを食べ、露天風呂の温泉で温まり、車のハッチバックに布団を敷いて3人で車中泊を楽しんだ熊本の秋旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">熊本キャンプ</span><span class="trip-tag">車中泊</span><span class="trip-tag">温泉</span><span class="trip-tag">カレーライス</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p10-iya-marugame/index.html" data-order="10" data-date="2010-05-02" data-area="chugoku" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p10-iya-marugame/assets/p10-2010-05-02-iya-oboke.jpeg" alt="祖谷渓・四国・丸亀・松山" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P10</span>
+                <span class="trip-status trip-status--done">中国・四国</span>
+                <span class="trip-card-date">2010年5月2日(日)〜4日(火) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">祖谷渓・四国・丸亀・松山</h3>
+              <p class="trip-card-desc">大鳴門橋から祖谷のかずら橋・大歩危峡、金刀比羅宮・うどん作り・丸亀の骨付き鳥、松山城まで四国を横断したGWの旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">大鳴門橋・祖谷のかずら橋</span><span class="trip-tag">金刀比羅宮</span><span class="trip-tag">うどん作り・骨付き鳥</span><span class="trip-tag">松山城</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p09-kyoto/index.html" data-order="9" data-date="2009-09-19" data-area="kansai" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p09-kyoto/assets/p09-2009-09-19-kurama.jpeg" alt="京都（鞍馬寺・南禅寺・太秦映画村・金閣寺・梅小路）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P09</span>
+                <span class="trip-status trip-status--done">関西</span>
+                <span class="trip-card-date">2009年9月19日(土)〜22日(火) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">京都（鞍馬寺・南禅寺・太秦映画村・金閣寺・梅小路）</h3>
+              <p class="trip-card-desc">鞍馬寺の天狗から南禅寺・水路閣、太秦映画村・金閣寺、梅小路蒸気機関車館まで京都を満喫したシルバーウィーク4日間の旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">鞍馬寺</span><span class="trip-tag">南禅寺・水路閣</span><span class="trip-tag">太秦映画村</span><span class="trip-tag">金閣寺</span><span class="trip-tag">梅小路蒸気機関車館</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p31-ryumon-falls-camp/index.html" data-order="31" data-date="2009-08-22" data-area="kyushu" data-who="息子と">
+            <div class="trip-card-thumb">
+              <img src="past/p31-ryumon-falls-camp/assets/p31-2009-08-22-23-ryumon-falls-camp.jpeg" alt="大分・竜門滝キャンプ場（父子キャンプ）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P31</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2009年8月22日(土)〜23日(日) ｜ 息子と</span>
+              </div>
+              <h3 class="trip-card-title">大分・竜門滝キャンプ場（父子キャンプ）</h3>
+              <p class="trip-card-desc">竜門の滝下の清流で水遊び、シングルバーナーでのキャンプ飯、夜の懐中電灯でのカニ捕りを楽しんだ父と息子の夏休みキャンプ。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">竜門の滝</span><span class="trip-tag">キャンプ</span><span class="trip-tag">川遊び・カニ捕り</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p30-hokuzan-camp/index.html" data-order="30" data-date="2009-08-01" data-area="kyushu" data-who="息子と">
+            <div class="trip-card-thumb">
+              <img src="past/p30-hokuzan-camp/assets/p30-2009-08-01-02-hokuzan-camp.jpeg" alt="佐賀・北山キャンプ場（父子キャンプ）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P30</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2009年8月1日(土)〜2日(日) ｜ 息子と</span>
+              </div>
+              <h3 class="trip-card-title">佐賀・北山キャンプ場（父子キャンプ）</h3>
+              <p class="trip-card-desc">森の中のウッドデッキでテント泊！カセットコンロでの鍋料理、北山湖でのスワンボート、夜のランタンタイムを楽しんだ父と息子の夏キャンプ。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">北山キャンプ場</span><span class="trip-tag">スワンボート</span><span class="trip-tag">父子キャンプ</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p29-yobuko/index.html" data-order="29" data-date="2009-05-24" data-area="kyushu" data-who="母と子どもたち">
+            <div class="trip-card-thumb">
+              <img src="past/p29-yobuko/assets/p29-2009-05-24-yobuko.jpeg" alt="呼子（朝市通り・イカの活き造り）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P29</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2009年5月24日(日) ｜ 母と子どもたち</span>
+              </div>
+              <h3 class="trip-card-title">呼子（朝市通り・イカの活き造り）</h3>
+              <p class="trip-card-desc">呼子の朝市通りを歩き、漁港の大きなイカの水槽を覗き、名物「イカの活き造り」を味わった初夏の呼子ドライブ。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">呼子朝市</span><span class="trip-tag">イカの活き造り</span><span class="trip-tag">唐津</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p28-unzen-nitatoge/index.html" data-order="28" data-date="2007-11-23" data-area="kyushu" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p28-unzen-nitatoge/assets/p28-2007-11-23-unzen-nitatoge.jpeg" alt="雲仙・仁田峠（紅葉ドライブ）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P28</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2007年11月23日(金) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">雲仙・仁田峠（紅葉ドライブ）</h3>
+              <p class="trip-card-desc">乳幼児の2人の子どもたちを連れて、紅葉に染まる雲仙・仁田峠の遊歩道と展望所を歩いた秋の家族ドライブ。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">雲仙</span><span class="trip-tag">仁田峠</span><span class="trip-tag">紅葉</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p08-hokkaido-abashiri-shiretoko-obihiro/index.html" data-order="8" data-date="2006-07-21" data-area="tohoku" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p08-hokkaido-abashiri-shiretoko-obihiro/assets/p08-2006-07-21-abashiri.jpeg" alt="北海道（網走・知床・阿寒・帯広）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P08</span>
+                <span class="trip-status trip-status--done">東北・北海道</span>
+                <span class="trip-card-date">2006年7月21日(金)〜24日(月) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">北海道（網走・知床・阿寒・帯広）</h3>
+              <p class="trip-card-desc">網走から知床の断崖クルーズ、阿寒湖・摩周湖・足寄、帯広のスイーツまで道東の大自然をめぐった家族4人の北海道旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">網走</span><span class="trip-tag">知床</span><span class="trip-tag">阿寒湖・摩周湖</span><span class="trip-tag">帯広</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p27-daikanbo-kurokawa/index.html" data-order="27" data-date="2005-02-06" data-area="kyushu" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p27-daikanbo-kurokawa/assets/p27-2005-02-06-daikanbo-kurokawa.jpeg" alt="大観峰・黒川温泉（雪景色）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P27</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2005年2月6日(日) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">大観峰・黒川温泉（雪景色）</h3>
+              <p class="trip-card-desc">雪の残る阿蘇・大観峰のカルデラ絶景と、雪化粧した黒川温泉街・薪ストーブのある和室で温かいお茶を楽しんだ冬の家族旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">大観峰</span><span class="trip-tag">黒川温泉</span><span class="trip-tag">雪景色</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p07-takayama-shirakawago-gujo/index.html" data-order="7" data-date="2003-11-08" data-area="chubu" data-who="家族">
+            <div class="trip-card-thumb">
+              <img src="past/p07-takayama-shirakawago-gujo/assets/p07-2003-11-08-shirakawago.jpeg" alt="高山・白川郷・郡上八幡" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P07</span>
+                <span class="trip-status trip-status--done">中部・北陸</span>
+                <span class="trip-card-date">2003年11月8日(土)〜10日(月) ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">高山・白川郷・郡上八幡</h3>
+              <p class="trip-card-desc">赤ちゃん連れの3人で飛騨高山・世界遺産白川郷・郡上八幡の秋の紅葉をめぐった岐阜の旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">白川郷</span><span class="trip-tag">飛騨高山</span><span class="trip-tag">郡上八幡</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p05-aomori-oirase-hirosaki/index.html" data-order="5" data-date="2002-07-20" data-area="tohoku" data-who="夫婦">
+            <div class="trip-card-thumb">
+              <img src="past/p05-aomori-oirase-hirosaki/assets/p05-2002-07-20-towada-hotel.jpeg" alt="青森・奥入瀬・弘前" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P05</span>
+                <span class="trip-status trip-status--done">東北・北海道</span>
+                <span class="trip-card-date">2002年7月20日(土)〜22日(月) ｜ 夫婦</span>
+              </div>
+              <h3 class="trip-card-title">青森・奥入瀬・弘前</h3>
+              <p class="trip-card-desc">十和田ホテルの木造建築、弘前公園とねぷた、新緑の奥入瀬渓流と蔦温泉をめぐった夫婦の青森旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">十和田湖・十和田ホテル</span><span class="trip-tag">弘前公園・ねぷた</span><span class="trip-tag">奥入瀬渓流</span><span class="trip-tag">蔦温泉</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p26-kamakura/index.html" data-order="26" data-date="2001-11-25" data-area="kanto" data-who="夫婦">
+            <div class="trip-card-thumb">
+              <img src="past/p26-kamakura/assets/p26-2001-11-25-kamakura-hachimangu-daibutsu.jpeg" alt="鎌倉（鶴岡八幡宮・鎌倉大仏・竹林・海）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P26</span>
+                <span class="trip-status trip-status--done">関東</span>
+                <span class="trip-card-date">2001年11月25日(日) ｜ 夫婦</span>
+              </div>
+              <h3 class="trip-card-title">鎌倉（鶴岡八幡宮・鎌倉大仏・竹林・海）</h3>
+              <p class="trip-card-desc">晩秋の紅葉と大イチョウに彩られた鶴岡八幡宮、鎌倉大仏、竹林の参道、夕暮れの海岸展望台を夫婦で巡った鎌倉旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">鶴岡八幡宮</span><span class="trip-tag">鎌倉大仏</span><span class="trip-tag">竹林・紅葉</span><span class="trip-tag">鎌倉海岸</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p66-taketa-okajo-sobo/index.html" data-order="66" data-date="2001-11-10" data-area="kyushu" data-who="夫婦">
+            <div class="trip-card-thumb">
+              <img src="past/p66-taketa-okajo-sobo/assets/p66-2001-11-10-taketa-okajo-sobo.jpg" alt="竹田・岡城跡・祖母山麓（紅葉ドライブ）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P66</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2001年11月10日(土) ｜ 夫婦</span>
+              </div>
+              <h3 class="trip-card-title">竹田・岡城跡・祖母山麓（紅葉ドライブ）</h3>
+              <p class="trip-card-desc">2001年11月、秋の紅葉が美しい大分県竹田市の岡城跡と、透き通った清流が流れる祖母山麓（神原渓谷方面）を夫婦で巡った秋のドライブ旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">岡城跡</span><span class="trip-tag">竹田</span><span class="trip-tag">祖母山麓（清流・紅葉）</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p25-shimabara-unzen-ferry/index.html" data-order="25" data-date="2001-09-24" data-area="kyushu" data-who="夫婦">
+            <div class="trip-card-thumb">
+              <img src="past/p25-shimabara-unzen-ferry/assets/p25-2001-09-24-shimabara-unzen.jpeg" alt="島原・雲仙・有明フェリー" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P25</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2001年9月24日(月) ｜ 夫婦</span>
+              </div>
+              <h3 class="trip-card-title">島原・雲仙・有明フェリー</h3>
+              <p class="trip-card-desc">有明フェリーで海を渡り、雲仙岳の展望と小地獄温泉の湯浴みを夫婦で楽しんだ秋のドライブ旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">小地獄温泉</span><span class="trip-tag">雲仙岳</span><span class="trip-tag">有明フェリー</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p24-shimonoseki-karato-monet/index.html" data-order="24" data-date="2001-09-16" data-area="chugoku" data-who="夫婦">
+            <div class="trip-card-thumb">
+              <img src="past/p24-shimonoseki-karato-monet/assets/p24-2001-09-16-shimonoseki.jpeg" alt="山口・下関（唐戸魚市場・下関市立美術館モネ展）" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P24</span>
+                <span class="trip-status trip-status--done">中国・四国</span>
+                <span class="trip-card-date">2001年9月16日(日) ｜ 夫婦</span>
+              </div>
+              <h3 class="trip-card-title">山口・下関（唐戸魚市場・下関市立美術館モネ展）</h3>
+              <p class="trip-card-desc">唐戸魚市場専門センターでの食べ歩き・散策と、赤レンガの下関市立美術館で開催されていた『クロード・モネ展』を夫婦で楽しんだ下関日帰り旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">唐戸市場</span><span class="trip-tag">下関市立美術館</span><span class="trip-tag">モネ展</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p65-kagoshima-satamisaki/index.html" data-order="65" data-date="2000-08-18" data-area="kyushu" data-who="夫婦">
+            <div class="trip-card-thumb">
+              <img src="past/p65-kagoshima-satamisaki/assets/p65-2000-08-18-kagoshima-satamisaki.jpg" alt="鹿児島・佐多岬＆錦江湾ドライブ" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P65</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">2000年8月18日(金)〜 ｜ 夫婦</span>
+              </div>
+              <h3 class="trip-card-title">鹿児島・佐多岬＆錦江湾ドライブ</h3>
+              <p class="trip-card-desc">2000年8月、夫婦で巡った大隅半島の夏のドライブ旅！錦江湾越しの開聞岳、展望台からの眺望、本土最南端・佐多岬と佐多岬灯台をめぐる南国旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">佐多岬</span><span class="trip-tag">錦江湾・開聞岳</span><span class="trip-tag">大隅半島ドライブ</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p02-osaka-nara/index.html" data-order="2" data-date="2000-04-29" data-area="kansai" data-who="夫婦">
+            <div class="trip-card-thumb">
+              <img src="past/p02-osaka-nara/assets/p02-2000-04-29-yakushiji.jpg" alt="海遊館・薬師寺・若草山・東大寺" loading="lazy">
+            </div>
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P02</span>
+                <span class="trip-status trip-status--done">関西</span>
+                <span class="trip-card-date">2000年4月29日(土)〜 ｜ 夫婦</span>
+              </div>
+              <h3 class="trip-card-title">海遊館・薬師寺・若草山・東大寺</h3>
+              <p class="trip-card-desc">2000年春のGW、大阪の海遊館と奈良の世界遺産（薬師寺・東大寺）・若草山をめぐった夫婦の関西旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">海遊館</span><span class="trip-tag">薬師寺（2000/4/29）</span><span class="trip-tag">若草山</span><span class="trip-tag">東大寺</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p06-matsue-adachi-izumo/index.html" data-order="6" data-date="0000-01-06" data-area="chugoku" data-who="家族">
+
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P06</span>
+                <span class="trip-status trip-status--done">中国・四国</span>
+                <span class="trip-card-date">時期未確認（家族） ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">松江・足立美術館・出雲大社</h3>
+              <p class="trip-card-desc">島根の名所（足立美術館・松江城・宍道湖・出雲大社）をめぐった山陰の旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">足立美術館</span><span class="trip-tag">松江城</span><span class="trip-tag">出雲大社</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p04-busan/index.html" data-order="4" data-date="0000-01-04" data-area="overseas" data-who="家族">
+
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P04</span>
+                <span class="trip-status trip-status--done">海外</span>
+                <span class="trip-card-date">時期未確認（家族） ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">プサン（釜山）</h3>
+              <p class="trip-card-desc">韓国・釜山への家族海外旅行の記録。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">釜山</span><span class="trip-tag">チャガルチ市場</span><span class="trip-tag">南浦洞</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p03-honeymoon-hk-nl-be/index.html" data-order="3" data-date="0000-01-03" data-area="overseas" data-who="夫婦">
+
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P03</span>
+                <span class="trip-status trip-status--done">海外</span>
+                <span class="trip-card-date">新婚旅行（夫婦） ｜ 夫婦</span>
+              </div>
+              <h3 class="trip-card-title">新婚旅行（香港・オランダ・ベルギー）</h3>
+              <p class="trip-card-desc">香港・オランダ・ベルギーを巡った夫婦の新婚旅行の記録。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">香港</span><span class="trip-tag">オランダ</span><span class="trip-tag">ベルギー</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
+              </div>
+            </div>
+          </a>
+          <a class="trip-card trip-card--done" href="past/p01-fukuoka-karatsu/index.html" data-order="1" data-date="0000-01-01" data-area="kyushu" data-who="家族">
+
+            <div class="trip-card-body">
+              <div class="trip-card-meta">
+                <span class="trip-id">P01</span>
+                <span class="trip-status trip-status--done">九州</span>
+                <span class="trip-card-date">時期未確認（家族） ｜ 家族</span>
+              </div>
+              <h3 class="trip-card-title">福岡水族館・唐津</h3>
+              <p class="trip-card-desc">家族で出かけた福岡のマリンワールド海の中道と唐津（唐津城・虹の松原）の思い出の旅。</p>
+              <div class="trip-card-foot">
+                <div class="trip-tags">
+                  <span class="trip-tag">マリンワールド海の中道</span><span class="trip-tag">唐津城</span><span class="trip-tag">虹の松原</span>
+                </div>
+                <span class="trip-open-hint">しおりを開く ›</span>
               </div>
             </div>
           </a>
@@ -543,7 +1464,7 @@
       if (!listEl) return;
 
       let activeArea = "all";
-      let sortDir = "asc";
+      let sortDir = "desc";
       const cards = Array.from(listEl.querySelectorAll(".trip-card"));
       cards.forEach((c) => {
         c.dataset.search = c.textContent.replace(/\s+/g, " ").toLowerCase();
@@ -552,9 +1473,18 @@
       function render() {
         const terms = (searchEl ? searchEl.value.trim().toLowerCase() : "").split(/\s+/).filter(Boolean);
         const sorted = cards.slice().sort((a, b) => {
-          const oa = Number(a.dataset.order);
-          const ob = Number(b.dataset.order);
-          return sortDir === "asc" ? oa - ob : ob - oa;
+          const da = a.dataset.date || "0000-00-00";
+          const db = b.dataset.date || "0000-00-00";
+          if (sortDir === "desc") {
+            if (da !== db) return db.localeCompare(da);
+            return Number(b.dataset.order) - Number(a.dataset.order);
+          } else {
+            const aUndated = da.startsWith("0000");
+            const bUndated = db.startsWith("0000");
+            if (aUndated !== bUndated) return aUndated ? 1 : -1;
+            if (da !== db) return da.localeCompare(db);
+            return Number(a.dataset.order) - Number(b.dataset.order);
+          }
         });
 
         let visible = 0;
@@ -583,9 +1513,9 @@
       if (searchEl) searchEl.addEventListener("input", render);
       if (sortBtn) {
         sortBtn.addEventListener("click", () => {
-          sortDir = sortDir === "asc" ? "desc" : "asc";
+          sortDir = sortDir === "desc" ? "asc" : "desc";
           sortBtn.dataset.dir = sortDir;
-          sortBtn.textContent = sortDir === "asc" ? "🕰 古い順（P01→P23）" : "🕰 新しい順（P23→P01）";
+          sortBtn.textContent = sortDir === "desc" ? "📅 新しい順（日付降順）" : "📅 古い順（日付昇順）";
           render();
         });
       }

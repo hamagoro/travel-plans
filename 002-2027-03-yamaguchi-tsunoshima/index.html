@@ -51,12 +51,13 @@
         <span>🚗 自家用車 ／ 👥 3名</span>
       </p>
       <p class="hero-note">
-        金曜夜に出発して湯田温泉に前泊＆ご当地グルメを満喫。土曜は焼きたてパンの朝食から山口県立美術館の特別展、桜ほころぶ瑠璃光寺五重塔、角島大橋の絶景ドライブ（雨天切替案あり）、元祖瓦そば「たかせ」＆川棚温泉の立ち寄り湯までめぐる1泊2日のしおりです。
+        金曜夜に出発して湯田温泉に前泊＆ご当地グルメを満喫。土曜は焼きたてパンの朝食から山口県立美術館の特別展、桜ほころぶ瑠璃光寺五重塔、仙崎駅＆Cafe Struggleでの珈琲ブレイク、角島大橋の絶景ドライブ（雨天切替案あり）、元祖瓦そば「たかせ」＆川棚温泉「元湯 青竜泉」までめぐる1泊2日のしおりです。
       </p>
     </header>
 
     <!-- スマホ用クイックナビ -->
     <nav class="quick-nav" aria-label="ページ内メニュー">
+      <a href="#drive-map">マップ</a>
       <a href="#illustrations">イラスト</a>
       <a href="#itinerary">旅程</a>
       <a href="#links">リンク集</a>
@@ -66,6 +67,128 @@
     </nav>
 
     <main>
+      <!-- ① ドライブマップ（山口県側・関門橋〜湯田〜仙崎〜角島〜川棚） -->
+      <section class="section" id="drive-map">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            ドライブマップ（山口県側）
+          </h2>
+          <p class="section-sub">関門橋から時計回り</p>
+        </div>
+
+        <div style="background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px; box-shadow: 0 2px 8px rgba(42, 37, 32, 0.04);">
+          <p style="font-size: 12.5px; color: var(--text-sub); margin: 0 0 10px; line-height: 1.6;">
+            関門橋を渡って<strong>湯田温泉</strong>に前泊し、土曜日に<strong>山口市内 → 仙崎 → 角島大橋 → 川棚温泉</strong>をぐるっとめぐるルートです。
+          </p>
+
+          <svg viewBox="0 0 420 330" width="100%" style="max-width: 520px; display: block; margin: 0 auto; background: #eef4f7; border: 1px solid var(--border); border-radius: 12px;" role="img" aria-label="山口県側のドライブマップ：関門橋から湯田温泉、山口県立美術館・瑠璃光寺、仙崎駅・Cafe Struggle、角島大橋、川棚温泉をめぐるルート図">
+            <!-- 海域ラベル -->
+            <text x="128" y="32" font-size="11" fill="#5e7f91" font-weight="600" letter-spacing="2">日 本 海</text>
+            <text x="34" y="156" font-size="10" fill="#5e7f91" font-weight="600">響 灘</text>
+            <text x="278" y="302" font-size="10.5" fill="#5e7f91" font-weight="600">瀬戸内海（周防灘）</text>
+
+            <!-- 山口県西部の陸地シルエット（簡略図） -->
+            <path d="M 88,292 L 72,276 L 78,248 L 84,218 L 82,190 L 78,158 L 72,126 L 68,94 L 84,80 L 118,74 L 160,64 L 204,54 L 236,52 L 268,48 L 320,42 L 404,42 L 404,256 L 348,256 L 314,270 L 268,266 L 232,276 L 194,280 L 154,288 L 118,294 Z" fill="#f7f4ec" stroke="#d5cfc2" stroke-width="1.5" />
+
+            <!-- 角島（島影） -->
+            <ellipse cx="52" cy="78" rx="14" ry="7" transform="rotate(-18 52 78)" fill="#f7f4ec" stroke="#d5cfc2" stroke-width="1.2" />
+
+            <!-- 関門海峡・九州側シルエット -->
+            <path d="M 60,330 L 60,312 L 106,304 L 146,314 L 168,330 Z" fill="#eae5d9" stroke="#d5cfc2" stroke-width="1.2" />
+            <text x="112" y="322" text-anchor="middle" font-size="9.5" fill="#7a7268" font-weight="600">九州側（関門海峡）</text>
+
+            <!-- 関門橋 -->
+            <line x1="102" y1="286" x2="102" y2="306" stroke="#2c5f7c" stroke-width="3" />
+            <rect x="30" y="280" width="62" height="20" rx="5" fill="#2c5f7c" />
+            <text x="61" y="294" text-anchor="middle" font-size="9.5" fill="#ffffff" font-weight="700">関門橋</text>
+
+            <!-- 1日目ルート（高速：関門橋 → 下関IC → 小郡IC → 湯田温泉） -->
+            <polyline points="102,286 102,268 186,232 284,206 344,184" fill="none" stroke="#2c5f7c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" />
+            <text x="226" y="232" text-anchor="middle" font-size="9" fill="#2c5f7c" font-weight="700">1日目：中国道 約67km / 約50分</text>
+
+            <!-- 2日目ルート（湯田 → 美術館・瑠璃光寺 → 仙崎 → 角島 → 川棚 → 下関IC） -->
+            <polyline points="344,184 352,158 294,108 220,62 142,74 72,82 88,140 94,194 102,268" fill="none" stroke="#c2593f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+            <!-- 雨天代替ルート（仙崎 → 川棚直行） -->
+            <line x1="220" y1="62" x2="94" y2="194" stroke="#7c9070" stroke-width="2" stroke-dasharray="4 4" />
+            <text x="166" y="138" text-anchor="middle" font-size="8" fill="#526a48" font-weight="600" transform="rotate(-45 166 138)">雨天：約48km / 約65分</text>
+
+            <!-- 路線メモ -->
+            <text x="302" y="96" text-anchor="middle" font-size="8.5" fill="#a8442c" font-weight="700">約53km / 約70分</text>
+            <text x="148" y="65" text-anchor="middle" font-size="8.5" fill="#a8442c" font-weight="700">約35km / 約45分</text>
+            <text x="48" y="142" text-anchor="middle" font-size="8.5" fill="#a8442c" font-weight="700">約29km</text>
+            <text x="48" y="153" text-anchor="middle" font-size="8.5" fill="#a8442c" font-weight="700">約40分</text>
+            <text x="142" y="254" text-anchor="middle" font-size="8.5" fill="#a8442c" font-weight="700">約20km / 約30分</text>
+
+            <!-- ① 湯田温泉（前泊・朝食） -->
+            <circle cx="344" cy="184" r="6" fill="#2c5f7c" stroke="#ffffff" stroke-width="1.5" />
+            <rect x="276" y="192" width="126" height="30" rx="7" fill="#2c5f7c" />
+            <text x="339" y="205" text-anchor="middle" font-size="10" fill="#ffffff" font-weight="700">① 湯田温泉（1泊）</text>
+            <text x="339" y="217" text-anchor="middle" font-size="8" fill="#dcebf2">ホテル・夜グルメ・パン朝食</text>
+
+            <!-- ② 山口県立美術館・瑠璃光寺 -->
+            <circle cx="352" cy="158" r="6" fill="#c2593f" stroke="#ffffff" stroke-width="1.5" />
+            <rect x="266" y="122" width="142" height="30" rx="7" fill="#3d4f40" />
+            <text x="337" y="135" text-anchor="middle" font-size="10" fill="#ffffff" font-weight="700">② 美術館・瑠璃光寺</text>
+            <text x="337" y="147" text-anchor="middle" font-size="8" fill="#e2ece3">10:45〜13:30（山口市内）</text>
+
+            <!-- ③ 仙崎駅 ＆ Cafe Struggle -->
+            <circle cx="220" cy="62" r="6" fill="#c2593f" stroke="#ffffff" stroke-width="1.5" />
+            <rect x="150" y="16" width="148" height="30" rx="7" fill="#c2593f" />
+            <text x="224" y="29" text-anchor="middle" font-size="10" fill="#ffffff" font-weight="700">③ 仙崎駅・Cafe Struggle</text>
+            <text x="224" y="41" text-anchor="middle" font-size="8" fill="#fdebe6">14:45〜15:30（珈琲ブレイク）</text>
+
+            <!-- ④ 角島大橋 -->
+            <circle cx="72" cy="82" r="6" fill="#c2593f" stroke="#ffffff" stroke-width="1.5" />
+            <rect x="12" y="92" width="108" height="30" rx="7" fill="#c2593f" />
+            <text x="66" y="105" text-anchor="middle" font-size="10" fill="#ffffff" font-weight="700">④ 角島大橋</text>
+            <text x="66" y="117" text-anchor="middle" font-size="8" fill="#fdebe6">16:15〜16:50（絶景）</text>
+
+            <!-- ⑤ 川棚温泉（たかせ・元湯 青竜泉） -->
+            <circle cx="94" cy="194" r="6" fill="#c2593f" stroke="#ffffff" stroke-width="1.5" />
+            <rect x="110" y="178" width="144" height="32" rx="7" fill="#c2593f" />
+            <text x="182" y="192" text-anchor="middle" font-size="10" fill="#ffffff" font-weight="700">⑤ 川棚温泉（夕・湯）</text>
+            <text x="182" y="204" text-anchor="middle" font-size="8" fill="#fdebe6">瓦そばたかせ・元湯 青竜泉</text>
+
+            <!-- 下関IC -->
+            <circle cx="102" cy="268" r="4.5" fill="#2c5f7c" stroke="#ffffff" stroke-width="1.2" />
+            <text x="134" y="272" text-anchor="middle" font-size="9" fill="#2c5f7c" font-weight="700">下関IC</text>
+
+            <!-- 方位 -->
+            <text x="392" y="26" text-anchor="middle" font-size="10.5" fill="#5e7f91" font-weight="700">↑ N</text>
+          </svg>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 10px 16px; justify-content: center; margin-top: 10px; font-size: 11.5px; color: var(--text-sub);">
+            <span><strong style="color: #2c5f7c;">━ ━</strong> 1日目夜（往路・高速）</span>
+            <span><strong style="color: #c2593f;">━━</strong> 2日目（観光ルート）</span>
+            <span><strong style="color: #7c9070;">┈ ┈</strong> 雨天時（川棚直行）</span>
+          </div>
+
+          <div style="margin-top: 12px; padding: 10px 12px; background: #fbf9f4; border: 1px solid var(--border); border-radius: 10px; font-size: 12px; color: var(--text); line-height: 1.75;">
+            <strong style="display: block; margin-bottom: 4px; color: var(--text);">🚗 区間距離・所要時間（山口県側 合計 約208km）</strong>
+            <div>• 関門橋（下関IC） → ① 湯田温泉：<strong>約67km ／ 約50分</strong>（中国道・小郡IC経由）</div>
+            <div>• ① 湯田温泉 → ② 美術館・瑠璃光寺：<strong>約4km ／ 約10〜15分</strong></div>
+            <div>• ② 瑠璃光寺 → ③ 仙崎駅・Cafe Struggle：<strong>約53km ／ 約1時間10〜15分</strong>（小郡萩道路・R490）</div>
+            <div>• ③ 仙崎 → ④ 角島大橋：<strong>約35km ／ 約45分</strong>（R191）</div>
+            <div>• ④ 角島大橋 → ⑤ 川棚温泉：<strong>約29km ／ 約40分</strong>（R191南下）</div>
+            <div>• ⑤ 川棚温泉 → 下関IC（関門橋）：<strong>約20km ／ 約30分</strong></div>
+            <div style="color: #526a48; font-size: 11.5px; margin-top: 2px;">※雨天時（③ 仙崎 → ⑤ 川棚温泉へ直行）：約48km ／ 約1時間5分</div>
+          </div>
+
+          <p style="margin: 12px 0 0; text-align: center;">
+            <a
+              href="https://www.google.com/maps/dir/?api=1&origin=%E9%96%A2%E9%96%80%E6%A9%8B&destination=%E9%96%A2%E9%96%80%E6%A9%8B&waypoints=%E6%B9%AF%E7%94%B0%E6%B8%A9%E6%B3%89%7C%E5%B1%B1%E5%8F%A3%E7%9C%8C%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A8%7C%E7%91%A0%E7%92%83%E5%85%89%E5%AF%BA%E4%BA%94%E9%87%8D%E5%A1%94%7C%E4%BB%99%E5%B4%8E%E9%A7%85%7C%E8%A7%92%E5%B3%B6%E5%A4%A7%E6%A9%8B%7C%E5%B7%9D%E6%A3%9A%E6%B8%A9%E6%B3%89&travelmode=driving"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="display: inline-block; padding: 8px 14px; border-radius: 999px; background: var(--accent-soft, #eef3ec); color: var(--accent, #4a6b48); font-size: 12.5px; font-weight: 700; text-decoration: none; border: 1px solid var(--border);"
+            >
+              📍 Googleマップで全体のドライブルートを開く ↗
+            </a>
+          </p>
+        </div>
+      </section>
+
       <!-- ② しおりイラスト（コンパクトサムネイル・タップで拡大） -->
       <section class="section" id="illustrations">
         <div class="section-header">
@@ -81,30 +204,30 @@
             type="button"
             class="thumb-card"
             data-lightbox-group="illust"
-            data-src="assets/illust-shiori.jpg"
-            data-title="山口・角島・川棚温泉 1泊2日 ドライブ旅のしおり"
+            data-src="assets/illust-day1.jpg"
+            data-title="DAY 1（3/26）夜出発（19:00発）→ 湯田温泉泊・ばりそば／チキンチキンごぼう・天然温泉"
           >
             <div class="thumb-media thumb-media--mini">
-              <img src="assets/illust-shiori.jpg" alt="山口・角島・川棚温泉 1泊2日 ドライブ旅のしおり" loading="lazy">
-              <span class="thumb-page-badge">しおり</span>
+              <img src="assets/illust-day1.jpg" alt="DAY 1 高速ドライブ・湯田温泉・ばりそば・チキンチキンごぼう・温泉" loading="lazy">
+              <span class="thumb-page-badge">DAY 1</span>
               <span class="thumb-zoom-hint">拡大</span>
             </div>
-            <div class="thumb-caption">ドライブ旅のしおり</div>
+            <div class="thumb-caption">3/26 夜発→湯田温泉</div>
           </button>
 
           <button
             type="button"
             class="thumb-card"
             data-lightbox-group="illust"
-            data-src="assets/portal-cover.jpg?v=2"
-            data-title="旅のイメージイラスト（角島大橋・瑠璃光寺五重塔・絵画・温泉・瓦そば）"
+            data-src="assets/illust-day2.jpg"
+            data-title="DAY 2（3/27）パン＆足湯 → 美術館・瑠璃光寺 → 角島大橋 → 瓦そば・川棚温泉 → 関門橋帰路"
           >
             <div class="thumb-media thumb-media--mini">
-              <img src="assets/portal-cover.jpg?v=2" alt="角島大橋・瑠璃光寺五重塔・絵画・露天風呂・瓦そばの水彩イラスト" loading="lazy">
-              <span class="thumb-page-badge">イメージ</span>
+              <img src="assets/illust-day2.jpg" alt="DAY 2 THE BAKERS LOAF・山口県立美術館・瑠璃光寺五重塔・角島大橋・瓦そば・川棚温泉・関門橋" loading="lazy">
+              <span class="thumb-page-badge">DAY 2</span>
               <span class="thumb-zoom-hint">拡大</span>
             </div>
-            <div class="thumb-caption">角島・五重塔・絵画・温泉</div>
+            <div class="thumb-caption">3/27 山口・角島・川棚</div>
           </button>
         </div>
       </section>
@@ -216,39 +339,55 @@
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
-                <span class="timeline-time">12:55 - 13:45</span>
+                <span class="timeline-time">12:55 - 13:30</span>
                 <span class="timeline-tag">観光</span>
               </div>
               <p class="timeline-title">瑠璃光寺 五重塔（香山公園）</p>
-              <p class="timeline-memo">桜が咲き始める庭園と五重塔を約50分散策。※13時前後は花見客ピークのため駐車場待ち10〜15分程度に注意。</p>
+              <p class="timeline-memo">桜が咲き始める庭園と五重塔を散策。※13時前後は花見客ピークのため駐車場待ちに注意。</p>
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
-                <span class="timeline-time">13:45 - 15:05</span>
+                <span class="timeline-time">13:30 - 14:45</span>
                 <span class="timeline-tag" data-type="move">移動</span>
               </div>
-              <p class="timeline-title">移動（日本海側へ絶景ドライブ）</p>
-              <p class="timeline-memo">車で約1時間20分（美祢西IC方面・国道435号／国道191号経由）。</p>
+              <p class="timeline-title">移動（長門・仙崎へ）</p>
+              <p class="timeline-memo">車で約1時間10分〜1時間15分（小郡萩道路（無料区間）〜国道490号経由）。</p>
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
-                <span class="timeline-time">15:05 - 16:15</span>
+                <span class="timeline-time">14:45 - 15:30</span>
+                <span class="timeline-tag">立ち寄り・カフェ</span>
+              </div>
+              <p class="timeline-title">仙崎駅 ＆ Cafe Struggle（カフェ ストラグル）</p>
+              <p class="timeline-memo">レトロな駅舎の仙崎駅に立ち寄り、近くの自家焙煎珈琲店「Cafe Struggle」（営業 10:00〜18:00・L.O.17:30／木曜定休）でコーヒーブレイク。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">15:30 - 16:15</span>
+                <span class="timeline-tag" data-type="move">移動</span>
+              </div>
+              <p class="timeline-title">移動（角島大橋へ）</p>
+              <p class="timeline-memo">仙崎から国道191号を西へ車で約45分。</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <span class="timeline-time">16:15 - 16:50</span>
                 <span class="timeline-tag">晴れ〜薄曇り</span>
               </div>
               <p class="timeline-title">角島大橋・島内散策</p>
-              <p class="timeline-memo">エメラルドグリーンの海にかかる絶景ブリッジを渡り、展望台や島内を約1時間10分散策。<strong>16:15出発厳守！</strong></p>
+              <p class="timeline-memo">エメラルドグリーンの海にかかる絶景ブリッジを渡り、展望台や島内を散策。<strong>16:50出発厳守！</strong></p>
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
-                <span class="timeline-time">14:40 - 16:45</span>
+                <span class="timeline-time">15:30 - 17:25</span>
                 <span class="timeline-tag" data-type="stay">雨天・悪天候時</span>
               </div>
               <p class="timeline-title">代替案：雪舟庭 ＆ 響灘・厚島展望公園</p>
-              <p class="timeline-memo">本曇り・雨天・強風時は角島を見送り川棚へ直行（約55分）。室町時代の庭園「雪舟庭（妙青寺）」や「響灘・厚島展望公園」をゆったり散策。</p>
+              <p class="timeline-memo">本曇り・雨天・強風時は角島を見送り、仙崎から川棚へ直行（約1時間5分）。室町時代の庭園「雪舟庭（妙青寺）」や「響灘・厚島展望公園」をゆったり散策。</p>
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
-                <span class="timeline-time">16:15 - 17:00</span>
+                <span class="timeline-time">16:50 - 17:35</span>
                 <span class="timeline-tag" data-type="move">移動</span>
               </div>
               <p class="timeline-title">移動（川棚温泉へ）</p>
@@ -256,23 +395,23 @@
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
-                <span class="timeline-time">17:00 - 18:15</span>
+                <span class="timeline-time">17:35 - 18:50</span>
                 <span class="timeline-tag">夕食</span>
               </div>
               <p class="timeline-title">元祖瓦そば たかせ 川棚南本館</p>
-              <p class="timeline-memo">早めの夕食で熱々の瓦そば・うなめしを堪能。※本館は土曜15:00閉店の為、20:00まで営業の南本館を利用。17:00到着が混雑回避のカギ！</p>
+              <p class="timeline-memo">早めの夕食で熱々の瓦そば・うなめしを堪能。※本館は土曜15:00閉店の為、20:00まで営業の南本館を利用。18:00前の到着が混雑回避のカギ！</p>
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
-                <span class="timeline-time">18:30 - 20:15</span>
+                <span class="timeline-time">18:55 - 20:15</span>
                 <span class="timeline-tag" data-type="stay">温泉</span>
               </div>
-              <p class="timeline-title">川棚グランドホテル 立ち寄り湯（山頭火）</p>
-              <p class="timeline-memo">大浴場・露天風呂でゆったり入浴（土日祝料金：大人1,150円・小人550円）。※タオルは料金に含まれないため持参推奨。</p>
+              <p class="timeline-title">川棚温泉 元湯 青竜泉（ぴーすふる青竜泉）</p>
+              <p class="timeline-memo">川棚温泉の元湯でゆったり入浴（大浴場：大人520円／小人180円、営業10:00〜21:00・最終入場20:30）。※タオルは持参推奨。</p>
             </li>
             <li class="timeline-item">
               <div class="timeline-top">
-                <span class="timeline-time">20:30 - 23:00</span>
+                <span class="timeline-time">20:20 - 22:50</span>
                 <span class="timeline-tag" data-type="move">移動</span>
               </div>
               <p class="timeline-title">川棚温泉 出発 → 帰路</p>
@@ -290,9 +429,9 @@
           <div class="info-box-body">
             <ul>
               <li><strong>美術館の学生証持参：</strong>「ホキ美術館所蔵名品展」は学生料金（1,400円／一般1,600円）の適用に学生証提示が必要です。</li>
-              <li><strong>最大のカギは「17:00のたかせ川棚南本館到着」：</strong>土曜夜は本館が閉まっているため南本館に集中します。18:00を過ぎると30〜60分待ちになるため、角島は<strong>16:15出発厳守</strong>がおすすめです。</li>
+              <li><strong>最大のカギは「18:00前のたかせ川棚南本館到着」：</strong>土曜夜は本館が閉まっているため南本館に集中します。18:00を過ぎると30〜60分待ちになるため、角島は<strong>16:50出発厳守</strong>がおすすめです。</li>
               <li><strong>瑠璃光寺周辺の昼ピーク：</strong>13:00前後は桜シーズンの土曜と重なり駐車場が混雑します。10〜15分程度の空き待ちを見込んでおくと安心です。</li>
-              <li><strong>2日目の昼食と持ち物：</strong>9:00にパンの朝食、17:00に早めの夕食のため昼食は省略（小腹が空いたらSA・PA等で軽食）。川棚立ち寄り湯用の<strong>タオル持参</strong>をおすすめします。</li>
+              <li><strong>2日目の軽食と温泉の持ち物：</strong>9:00にパンの朝食、午後に仙崎の「Cafe Struggle」でカフェ休憩（木曜定休／10:00〜18:00）、17:35頃に早めの夕食（瓦そば）のため昼食は省略。川棚温泉「元湯 青竜泉」（最終入場20:30）用の<strong>タオル持参</strong>をおすすめします。</li>
               <li><strong>1日目夜の予約メモ：</strong>夕食ケースB（福の花 湯田本店）を選ぶ場合、金曜夜のため事前席予約が安心です。</li>
             </ul>
           </div>
@@ -351,24 +490,24 @@
                 <p class="link-tile-note">2日目朝の足湯めぐり・街歩き案内</p>
               </div>
             </a>
-            <a class="link-tile" href="http://www.kgh-otafuku.co.jp/" target="_blank" rel="noopener noreferrer">
+            <a class="link-tile" href="https://www.seiryusen.com/" target="_blank" rel="noopener noreferrer">
               <div class="link-tile-head">
                 <span class="link-tile-icon" aria-hidden="true">♨️</span>
                 <span class="link-tile-ext" aria-hidden="true">↗</span>
               </div>
               <div>
-                <p class="link-tile-name">川棚グランドホテルお多福</p>
-                <p class="link-tile-note">立ち寄り湯「山頭火」公式サイト</p>
+                <p class="link-tile-name">川棚温泉 元湯 青竜泉</p>
+                <p class="link-tile-note">公式サイト（大人520円／最終入場20:30）</p>
               </div>
             </a>
-            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E6%A3%9A%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9B%E3%83%86%E3%83%AB%E3%81%8A%E5%A4%9A%E7%A6%8F" target="_blank" rel="noopener noreferrer">
+            <a class="link-tile" href="https://maps.app.goo.gl/2zLr1As91nmGt4aN9" target="_blank" rel="noopener noreferrer">
               <div class="link-tile-head">
                 <span class="link-tile-icon" aria-hidden="true">📍</span>
                 <span class="link-tile-ext" aria-hidden="true">↗</span>
               </div>
               <div>
-                <p class="link-tile-name">川棚グランドホテル マップ</p>
-                <p class="link-tile-note">立ち寄り湯ナビ（タオル持参推奨）</p>
+                <p class="link-tile-name">元湯 青竜泉 マップ</p>
+                <p class="link-tile-note">川棚温泉立ち寄り湯ナビ（タオル持参推奨）</p>
               </div>
             </a>
           </div>
@@ -408,6 +547,16 @@
                 <p class="link-tile-note">桜シーズン・昼は駐車場待ち注意</p>
               </div>
             </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E4%BB%99%E5%B4%8E%E9%A7%85" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🚉</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">仙崎駅 マップ</p>
+                <p class="link-tile-note">2日目 14:45頃立ち寄り（長門市仙崎）</p>
+              </div>
+            </a>
             <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E8%A7%92%E5%B3%B6%E5%A4%A7%E6%A9%8B+%E6%B5%B7%E5%A3%AB%E3%82%B1%E7%80%AC%E5%85%AC%E5%9C%92" target="_blank" rel="noopener noreferrer">
               <div class="link-tile-head">
                 <span class="link-tile-icon" aria-hidden="true">🌊</span>
@@ -415,7 +564,7 @@
               </div>
               <div>
                 <p class="link-tile-name">角島大橋・海士ヶ瀬公園</p>
-                <p class="link-tile-note">晴れ時ルート・16:15出発厳守</p>
+                <p class="link-tile-note">晴れ時ルート・16:50出発厳守</p>
               </div>
             </a>
             <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%A6%99%E9%9D%92%E5%AF%BA+%E9%9B%AA%E8%88%9F%E5%BA%AD+%E4%B8%8B%E9%96%A2" target="_blank" rel="noopener noreferrer">
@@ -493,6 +642,16 @@
               <div>
                 <p class="link-tile-name">【2日目朝】THE BAKERS LOAF</p>
                 <p class="link-tile-note">9:00開店の焼きたてパン朝食</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://maps.app.goo.gl/AwfUBWW1ZSPeGEQLA" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">☕</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">【2日目午後】Cafe Struggle</p>
+                <p class="link-tile-note">仙崎駅近くの自家焙煎珈琲（10:00〜18:00）</p>
               </div>
             </a>
             <a class="link-tile" href="https://www.kawarasoba.jp/" target="_blank" rel="noopener noreferrer">
@@ -626,8 +785,8 @@
 
         <div class="budget-summary-card">
           <span class="budget-summary-label">概算総合計（3名分）</span>
-          <span class="budget-summary-total">¥45,850〜¥57,350</span>
-          <span class="budget-summary-meta">1名あたり目安 ¥15,280〜¥19,120（1日目夕食の選択や高速・ガソリン代で変動／お土産・軽食は別途）</span>
+          <span class="budget-summary-total">¥45,460〜¥57,960</span>
+          <span class="budget-summary-meta">1名あたり目安 ¥15,150〜¥19,320（1日目夕食の選択や高速・ガソリン代で変動／お土産・軽食は別途）</span>
         </div>
 
         <div class="budget-list">
@@ -636,12 +795,12 @@
               <div class="budget-row-top">
                 <span class="budget-cat-name">🍽 現地飲食費</span>
                 <span class="budget-right">
-                  <span class="budget-amount">¥13,000〜¥22,500</span>
+                  <span class="budget-amount">¥14,500〜¥25,000</span>
                   <span class="budget-chevron" aria-hidden="true">▼</span>
                 </span>
               </div>
               <div class="budget-bar-track">
-                <div class="budget-bar-fill" style="width: 34%;"></div>
+                <div class="budget-bar-fill" style="width: 38%;"></div>
               </div>
             </summary>
             <div class="budget-detail">
@@ -659,6 +818,13 @@
                     <span class="budget-detail-note">THE BAKERS LOAF（パン・ドリンク × 3名分）</span>
                   </div>
                   <span class="budget-detail-price">¥3,000〜¥4,000</span>
+                </li>
+                <li class="budget-detail-row">
+                  <div>
+                    <span class="budget-detail-name">2日目 カフェ代</span>
+                    <span class="budget-detail-note">Cafe Struggle（珈琲・軽食等 × 3名分）</span>
+                  </div>
+                  <span class="budget-detail-price">¥1,500〜¥2,500</span>
                 </li>
                 <li class="budget-detail-row">
                   <div>
@@ -696,7 +862,7 @@
                 <li class="budget-detail-row">
                   <div>
                     <span class="budget-detail-name">ガソリン代</span>
-                    <span class="budget-detail-note">総走行距離 約370〜400km想定（燃費15km/L・レギュラー175円/L換算）</span>
+                    <span class="budget-detail-note">総走行距離 約400〜430km想定（燃費15km/L・レギュラー175円/L換算）</span>
                   </div>
                   <span class="budget-detail-price">¥4,500〜¥5,000</span>
                 </li>
@@ -742,12 +908,12 @@
               <div class="budget-row-top">
                 <span class="budget-cat-name">🎨 美術館・川棚立ち寄り湯</span>
                 <span class="budget-right">
-                  <span class="budget-amount">¥8,050</span>
+                  <span class="budget-amount">¥6,160</span>
                   <span class="budget-chevron" aria-hidden="true">▼</span>
                 </span>
               </div>
               <div class="budget-bar-track">
-                <div class="budget-bar-fill" style="width: 16%;"></div>
+                <div class="budget-bar-fill" style="width: 12%;"></div>
               </div>
             </summary>
             <div class="budget-detail">
@@ -761,10 +927,10 @@
                 </li>
                 <li class="budget-detail-row">
                   <div>
-                    <span class="budget-detail-name">川棚グランドホテル 立ち寄り湯（山頭火）</span>
-                    <span class="budget-detail-note">土日祝 大人1,150円 × 3名（タオル持参推奨）</span>
+                    <span class="budget-detail-name">川棚温泉 元湯 青竜泉（大浴場）</span>
+                    <span class="budget-detail-note">大人520円 × 3名（タオル持参推奨）</span>
                   </div>
-                  <span class="budget-detail-price">¥3,450</span>
+                  <span class="budget-detail-price">¥1,560</span>
                 </li>
                 <li class="budget-detail-row">
                   <div>

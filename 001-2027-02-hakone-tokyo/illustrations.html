@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>イラスト一覧集｜箱根・東京 3泊4日 冬の旅</title>
+  <link rel="icon" href="../shared/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../shared/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../shared/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+
+  <!-- 初回アクセス時の共通パスワードゲート -->
+  <div id="auth-gate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-badge" aria-hidden="true">🌿</div>
+      <h1 class="auth-title">家族の旅行しおり</h1>
+      <p class="auth-desc">閲覧するには合言葉を入力してください</p>
+      <form id="auth-form" class="auth-form" autocomplete="off">
+        <input
+          id="auth-password"
+          class="auth-input"
+          type="password"
+          placeholder="合言葉を入力"
+          autocapitalize="none"
+          autocorrect="off"
+          spellcheck="false"
+          required
+        >
+        <button type="submit" class="auth-btn">イラスト集を開く</button>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- 認証後に表示されるイラスト一覧集 -->
+  <div id="app-content" class="page-wrap" hidden>
+
+    <header class="hero" id="top">
+      <div class="hero-top-row">
+        <span class="hero-kicker">イラストギャラリー</span>
+        <a class="hero-back" href="index.html">← しおり本体へ戻る</a>
+      </div>
+      <h1 class="hero-title">旅のイラスト一覧集</h1>
+      <p class="hero-meta">
+        <span>🎨 全30枚（しおり本体＋全サブガイド）</span>
+        <span>🔍 タップで拡大・スライド</span>
+      </p>
+      <p class="hero-note">
+        しおり本体のDAY1〜DAY4縦長イラストをはじめ、箱根・東京丸の内・東京ルート・食事特集・教養美術・動画ガイドで使われているすべての水彩イラストをまとめました。
+      </p>
+    </header>
+
+    <!-- クイックナビ -->
+    <nav class="quick-nav" aria-label="イラスト集内メニュー">
+      <a href="#shiori">しおり本体</a>
+      <a href="#hakone">箱根</a>
+      <a href="#tokyo">東京・丸の内</a>
+      <a href="#routes">東京ルート</a>
+      <a href="#food">食事特集</a>
+      <a href="#culture">教養・美術</a>
+      <a href="#video">動画ガイド</a>
+    </nav>
+
+    <main>
+      <!-- 1. しおり本体（DAY1〜DAY4） -->
+      <section class="section" id="shiori">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            しおり本体（DAY 1〜4 縦長）
+          </h2>
+          <a class="area-banner-all" href="index.html#itinerary">旅程へ ›</a>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/illust-day1.jpg" data-title="DAY 1（2/11）箱根湯本・芦ノ湖 → 富士屋ホテル（15:00着）→ Funny's">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-day1.jpg" alt="DAY 1 羽田から箱根・芦ノ湖・富士屋ホテル・宮ノ下ダイナー" loading="lazy">
+              <span class="thumb-page-badge">DAY 1</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">2/11 箱根・富士屋ホテル</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/illust-day2.jpg" data-title="DAY 2（2/12）富士屋ホテル朝風呂 → 彫刻の森・大涌谷・芦ノ湖 → 下北沢（にしんば・スズナリ）→ 新大久保泊">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-day2.jpg" alt="DAY 2 富士屋ホテル朝風呂・彫刻の森・大涌谷・芦ノ湖・下北沢にしんば・スズナリ横丁GIJIDO・新大久保" loading="lazy">
+              <span class="thumb-page-badge">DAY 2</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">2/12 箱根→下北沢・新大久保</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/illust-day3.jpg" data-title="DAY 3（2/13）ソルロンタン → チームラボプラネッツ → 皇居・尚蔵館・KITTE → コットンクラブJAZZ → 新宿・新大久保">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-day3.jpg" alt="DAY 3 ソルロンタン・ゆりかもめ・チームラボプラネッツ・皇居東御苑・三の丸尚蔵館・KITTE・コットンクラブJAZZ・新宿新大久保" loading="lazy">
+              <span class="thumb-page-badge">DAY 3</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">2/13 豊洲・皇居・JAZZ</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/illust-day4.jpg" data-title="DAY 4（2/14）新大久保・アメ横 → 上野アート＆庭園 → ながおか屋 → 羽田">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/illust-day4.jpg" alt="DAY 4 ソルロンタン・アメ横・上野美術館と庭園・ながおか屋・帰路" loading="lazy">
+              <span class="thumb-page-badge">DAY 4</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">2/14 上野アート・庭園</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. 箱根ガイド -->
+      <section class="section" id="hakone">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            箱根ガイド
+          </h2>
+          <a class="area-banner-all" href="hakone.html">箱根ガイドへ ›</a>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/hakone-train.jpg" data-title="箱根登山電車（箱根湯本〜宮ノ下〜強羅）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/hakone-train.jpg" alt="箱根登山電車のイラスト" loading="lazy">
+              <span class="thumb-page-badge">登山電車</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">箱根登山電車</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/hakone-yumoto.jpg" data-title="箱根湯本駅前・食べ歩き＆ロマンスカー">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/hakone-yumoto.jpg" alt="箱根湯本商店街とロマンスカーのイラスト" loading="lazy">
+              <span class="thumb-page-badge">箱根湯本</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">箱根湯本商店街</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/hakone-miyanoshita.jpg" data-title="宮ノ下・富士屋ホテルのクラシック建築">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/hakone-miyanoshita.jpg" alt="富士屋ホテルのイラスト" loading="lazy">
+              <span class="thumb-page-badge">宮ノ下</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">富士屋ホテル</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/hakone-chokoku.jpg" data-title="彫刻の森美術館（屋外彫刻とステンドグラスの塔）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/hakone-chokoku.jpg" alt="彫刻の森美術館のイラスト" loading="lazy">
+              <span class="thumb-page-badge">彫刻の森</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">彫刻の森美術館</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/hakone-owakudani.jpg" data-title="大涌谷・箱根ロープウェイと富士山">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/hakone-owakudani.jpg" alt="大涌谷とロープウェイのイラスト" loading="lazy">
+              <span class="thumb-page-badge">大涌谷</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">大涌谷・ロープウェイ</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/hakone-ashinoko.jpg" data-title="芦ノ湖・箱根神社 平和の鳥居と富士山">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/hakone-ashinoko.jpg" alt="芦ノ湖と平和の鳥居のイラスト" loading="lazy">
+              <span class="thumb-page-badge">芦ノ湖</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">芦ノ湖・箱根神社</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- 3. 東京・丸の内ガイド -->
+      <section class="section" id="tokyo">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            東京・丸の内ガイド
+          </h2>
+          <a class="area-banner-all" href="tokyo-guide.html">丸の内ガイドへ ›</a>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/tokyo-teamlab.jpg" data-title="チームラボプラネッツ TOKYO（新豊洲）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/tokyo-teamlab.jpg" alt="チームラボプラネッツ TOKYO のイラスト" loading="lazy">
+              <span class="thumb-page-badge">豊洲</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">チームラボプラネッツ</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/tokyo-imperial-art.jpg" data-title="皇居三の丸尚蔵館（国宝 動植綵絵鑑賞）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/tokyo-imperial-art.jpg" alt="三の丸尚蔵館で動植綵絵を鑑賞するイラスト" loading="lazy">
+              <span class="thumb-page-badge">尚蔵館</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">三の丸尚蔵館</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/tokyo-kitte.jpg" data-title="KITTE ガーデンから望む夕暮れの東京駅ライトアップ">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/tokyo-kitte.jpg" alt="KITTEガーデンからの東京駅夜景イラスト" loading="lazy">
+              <span class="thumb-page-badge">KITTE</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">KITTEガーデン夜景</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/tokyo-cottonclub.jpg" data-title="丸の内 コットンクラブ JAZZライブ">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/tokyo-cottonclub.jpg" alt="コットンクラブJAZZライブのイラスト" loading="lazy">
+              <span class="thumb-page-badge">JAZZ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">コットンクラブ</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- 4. 東京ルート案内 -->
+      <section class="section" id="routes">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            東京ルート案内
+          </h2>
+          <a class="area-banner-all" href="tokyo-routes.html">東京ルートへ ›</a>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/route-shimokitazawa.jpg" data-title="下北沢・スズナリ横丁の夜">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/route-shimokitazawa.jpg" alt="下北沢スズナリ横丁のイラスト" loading="lazy">
+              <span class="thumb-page-badge">下北沢</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">下北沢・スズナリ横丁</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/route-shinjuku.jpg" data-title="新宿ゴールデン街の夜">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/route-shinjuku.jpg" alt="新宿ゴールデン街のイラスト" loading="lazy">
+              <span class="thumb-page-badge">新宿</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">新宿ゴールデン街</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/route-ameyoko.jpg" data-title="御徒町・アメ横商店街">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/route-ameyoko.jpg" alt="アメ横商店街のイラスト" loading="lazy">
+              <span class="thumb-page-badge">アメ横</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">アメ横商店街</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/route-ueno.jpg" data-title="上野・国立西洋美術館（考える人）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/route-ueno.jpg" alt="国立西洋美術館のイラスト" loading="lazy">
+              <span class="thumb-page-badge">上野公園</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">国立西洋美術館</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- 5. 3万円食事特集 -->
+      <section class="section" id="food">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            3万円食事特集
+          </h2>
+          <a class="area-banner-all" href="food-guide.html">食事特集へ ›</a>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/food-hakone.jpg" data-title="宮ノ下 Funny's（ハンバーガー＆ローストビーフ）＆ PICOT・駅弁">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/food-hakone.jpg" alt="Funny'sハンバーガーとローストビーフのイラスト" loading="lazy">
+              <span class="thumb-page-badge">箱根夜</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">宮ノ下 Funny's</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/food-nishinba.jpg" data-title="下北沢 居酒屋 にしんば（お刺身盛り合わせと地酒）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/food-nishinba.jpg" alt="居酒屋にしんばのお刺身盛り合わせと地酒のイラスト" loading="lazy">
+              <span class="thumb-page-badge">にしんば</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">居酒屋 にしんば</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/food-gijido.jpg" data-title="スズナリ横丁 GIJIDO（ザ・スズナリ1階のレトロ横丁バー）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/food-gijido.jpg" alt="スズナリ横丁 GIJIDOバーカウンターのイラスト" loading="lazy">
+              <span class="thumb-page-badge">GIJIDO</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">スズナリ横丁 GIJIDO</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/food-marunouchi-cafe.jpg" data-title="丸の内カフェ＆軽食（2/13 午後休憩）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/food-marunouchi-cafe.jpg" alt="丸の内カフェのラテと軽食のイラスト" loading="lazy">
+              <span class="thumb-page-badge">丸の内</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">丸の内カフェ＆軽食</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/food-cottonclub.jpg" data-title="コットンクラブ（カクテル＆チーズプレート・JAZZステージ）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/food-cottonclub.jpg" alt="コットンクラブのカクテルとチーズプレートのイラスト" loading="lazy">
+              <span class="thumb-page-badge">JAZZ</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">コットンクラブ</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/food-korean.jpg" data-title="新大久保 韓国料理（明洞のり巻き＆ジョンノソルロンタン）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/food-korean.jpg" alt="新大久保のキンパ・スンドゥブ・ソルロンタンのイラスト" loading="lazy">
+              <span class="thumb-page-badge">新大久保</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">新大久保 韓国料理</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/food-nagaokaya.jpg" data-title="下町バル ながおか屋（名物・炭火焼きラムチョップ＆タパス）">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/food-nagaokaya.jpg" alt="下町バル ながおか屋のラムチョップとタパスのイラスト" loading="lazy">
+              <span class="thumb-page-badge">上野昼</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">下町バル ながおか屋</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- 6. 教養・美術ガイド -->
+      <section class="section" id="culture">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            教養・美術ガイド
+          </h2>
+          <a class="area-banner-all" href="culture-guide.html">教養ガイドへ ›</a>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/culture-imperial.jpg" data-title="皇居 大手門とお堀・松の石垣">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/culture-imperial.jpg" alt="皇居 大手門とお堀のイラスト" loading="lazy">
+              <span class="thumb-page-badge">皇居</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">皇居・大手門</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/culture-jakuchu.jpg" data-title="伊藤若冲『動植綵絵』をイメージした細密花鳥画イラスト">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/culture-jakuchu.jpg" alt="伊藤若冲 動植綵絵イメージの細密花鳥画イラスト" loading="lazy">
+              <span class="thumb-page-badge">若冲</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">伊藤若冲『動植綵絵』</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/culture-turner.jpg" data-title="J.M.W. ターナー風の光と霧・海景イラスト">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/culture-turner.jpg" alt="J.M.W.ターナー風の光と霧・海景イラスト" loading="lazy">
+              <span class="thumb-page-badge">ターナー</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">ターナー光の海景</div>
+          </button>
+
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/culture-hakone.jpg" data-title="箱根・宮ノ下のクラシックホテル木造建築と富士山・芦ノ湖">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/culture-hakone.jpg" alt="箱根のクラシックホテル木造建築と富士山・芦ノ湖のイラスト" loading="lazy">
+              <span class="thumb-page-badge">箱根遺産</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">富士屋ホテルと富士山</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- 7. 動画ガイド -->
+      <section class="section" id="video">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            GoPro・動画編集ガイド
+          </h2>
+          <a class="area-banner-all" href="video-guide.html">動画ガイドへ ›</a>
+        </div>
+
+        <div class="thumb-grid thumb-grid--mini">
+          <button type="button" class="thumb-card" data-lightbox-group="gallery" data-src="assets/video-gopro.jpg" data-title="GoPro撮影・PC版CapCutでの旅動画編集">
+            <div class="thumb-media thumb-media--mini">
+              <img src="assets/video-gopro.jpg" alt="GoProとノートPCで旅の動画を編集するイラスト" loading="lazy">
+              <span class="thumb-page-badge">動画編集</span>
+              <span class="thumb-zoom-hint">拡大</span>
+            </div>
+            <div class="thumb-caption">GoPro・動画編集</div>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-nav" aria-label="ページ移動">
+        <a class="footer-nav-link" href="#top">↑ トップに戻る</a>
+        <a class="footer-nav-link" href="../index.html">← ポータルに戻る</a>
+      </div>
+      <p><a href="index.html">← しおり本体へ戻る</a></p>
+      <button type="button" class="lock-btn" data-action="lock">合言葉画面に戻す</button>
+    </footer>
+  </div>
+
+  <script src="../shared/app.js"></script>
+</body>
+</html>
