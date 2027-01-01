@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>P66 竹田・岡城跡・祖母山麓（紅葉ドライブ）｜過去の家族旅行</title>
+  <title>P66 九州・錦秋の渓谷・大吊り橋・滝めぐり（場所調査中）｜過去の家族旅行</title>
   <link rel="icon" href="../../shared/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../../shared/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../../shared/apple-touch-icon.png" sizes="180x180">
@@ -88,6 +88,43 @@
       .year-scrubber-btn { padding: 4px 5px; font-size: 9.5px; }
       .year-scrubber-bubble { right: 62px; }
     }
+    .timeline-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .timeline-content {
+      flex: 1;
+      min-width: 0;
+    }
+    .timeline-illust-btn {
+      width: 112px;
+      height: 80px;
+      flex-shrink: 0;
+      padding: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #fff;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .timeline-illust-btn:hover {
+      transform: scale(1.03);
+      box-shadow: var(--shadow-md);
+    }
+    .timeline-illust-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (max-width: 480px) {
+      .timeline-row { gap: 10px; }
+      .timeline-illust-btn { width: 92px; height: 66px; }
+    }
   </style>
 </head>
 <body class="trip-done">
@@ -120,25 +157,27 @@
 
     <header class="hero hero--done" id="top">
       <div class="hero-top-row">
-        <span class="hero-kicker">過去アーカイブ P66｜九州・夫婦</span>
+        <span class="hero-kicker">過去アーカイブ P66｜H28K27｜九州・夫婦</span>
         <span class="hero-back-group" style="display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end;">
           <a class="hero-back" href="../../past-trips.html">← 過去一覧へ</a>
           <a class="hero-back" href="../../index.html">← ポータルへ</a>
         </span>
       </div>
-      <h1 class="hero-title">竹田・岡城跡・祖母山麓（紅葉ドライブ）</h1>
+      <h1 class="hero-title">九州・錦秋の渓谷・大吊り橋・滝めぐり（場所調査中）</h1>
       <p class="hero-meta">
         <span>📅 2001年11月10日(土)（日帰り）</span>
         <span>📍 九州</span>
         <span>👥 夫婦</span>
+        <span>🔍 場所調査中</span>
       </p>
       <p class="hero-note">
-        2001年11月、秋の紅葉が美しい大分県竹田市の岡城跡と、透き通った清流が流れる祖母山麓（神原渓谷方面）を夫婦で巡った秋のドライブ旅。
+        2001年11月10日、秋晴れの九州へ！清流の渓谷や水辺の岩場、轟々と響く大滝、頭上高くに架かる大吊橋、紅葉の小道などを巡った秋のドライブ旅。（※訪問先は竹田ではなく現在調査中です）
       </p>
     </header>
 
     <nav class="quick-nav" aria-label="ページ内メニュー">
       <a href="#illustrations">イラスト</a>
+      <a href="#album">アルバム</a>
       <a href="#map">地図・ルート</a>
       <a href="#itinerary">スケジュール</a>
       <a href="#spots">訪れた場所</a>
@@ -163,14 +202,40 @@
             class="thumb-card"
             data-lightbox-group="illust"
             data-src="assets/p66-2001-11-10-taketa-okajo-sobo.jpg"
-            data-title="2001年11月10日(土) 竹田・岡城跡・祖母山麓"
+            data-title="2001年11月10日(土) 九州・錦秋の渓谷・大吊り橋・滝めぐり（場所調査中）"
           >
             <div class="thumb-media thumb-media--illust">
-              <img src="assets/p66-2001-11-10-taketa-okajo-sobo.jpg" alt="2001年11月10日(土) 竹田・岡城跡・祖母山麓" loading="lazy">
+              <img src="assets/p66-2001-11-10-taketa-okajo-sobo.jpg" alt="2001年11月10日(土) 九州・錦秋の渓谷・大吊り橋・滝めぐり" loading="lazy">
               <span class="thumb-zoom-hint">拡大</span>
             </div>
-            <div class="thumb-caption">2001年11月10日(土) 竹田・岡城跡・祖母山麓</div>
+            <div class="thumb-caption">2001年11月10日(土) 九州・錦秋の渓谷・大吊り橋・滝めぐり</div>
           </button>
+        </div>
+      </section>
+
+      <!-- 写真アルバム -->
+      <section class="section" id="album">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            写真アルバム
+          </h2>
+          <p class="section-sub">Googleフォトで開く</p>
+        </div>
+        <div class="link-grid">
+          <a class="link-tile" data-photo-role="album" href="https://photos.google.com/album/AF1QipORws8CCKqphfdhOskNnauOPk9ZV4hIHzIf1f15" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">📷</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <img src="assets/p66-album-icon.jpg" alt="アルバム専用イラスト" style="width:56px;height:56px;object-fit:cover;border-radius:10px;flex-shrink:0;border:1px solid var(--border);">
+              <div>
+                <p class="link-tile-name">Googleフォト アルバム</p>
+                <p class="link-tile-note">旅の写真をまとめて閲覧</p>
+              </div>
+            </div>
+          </a>
         </div>
       </section>
 
@@ -187,23 +252,19 @@
         <article class="course-card">
           <div class="course-body">
             <h3 class="course-title">🗺️ 旅のルート概要</h3>
-            <p class="course-sub">主な立ち寄り順</p>
+            <p class="course-sub">主な立ち寄り順（大牟田駅 車出発・帰着／訪問先調査中）</p>
             <div class="course-badges" style="margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;">
-            <span class="course-badge">1. 岡城跡（竹田市）</span>
-            <span class="course-badge">2. 祖母山麓の清流・紅葉スポット（神原渓谷周辺）</span>
+            <span class="course-badge">1. 大牟田駅（車出発）</span>
+            <span class="course-badge">2. 九州の渓谷・清流・大滝・大吊橋（場所調査中）</span>
+            <span class="course-badge">3. 大牟田駅（帰着）</span>
             </div>
 
-            <div class="link-grid" style="margin-top:14px;">
-              <a class="link-tile" href="https://www.google.com/maps/dir/%E5%B2%A1%E5%9F%8E%E8%B7%A1/%E7%A5%9E%E5%8E%9F%E6%B8%93%E8%B0%B7" target="_blank" rel="noopener noreferrer">
-                <div class="link-tile-head">
-                  <span class="link-tile-icon" aria-hidden="true">🗺️</span>
-                  <span class="link-tile-ext" aria-hidden="true">↗</span>
-                </div>
-                <div>
-                  <p class="link-tile-name">Googleマップで全体ルート・エリアを開く</p>
-                  <p class="link-tile-note">位置関係や移動経路を地図で確認できます</p>
-                </div>
-              </a>
+            <div class="pass-card" style="margin-top:12px;">
+              <strong>🔍 訪問先・ルートは現在調査中（大牟田駅 車出発・帰着）</strong>
+              <ul>
+                <li>写真アルバムの記録から、清流の渓谷・大滝・大吊橋・紅葉の小道を巡ったことが分かっています。</li>
+                <li>正確な地名・施設名・走行距離は特定でき次第更新します。</li>
+              </ul>
             </div>
           </div>
         </article>
@@ -222,24 +283,106 @@
         <article class="day-card" data-filter-target="itinerary" data-filter-value="day1">
           <div class="day-card-head">
             <span class="day-label">1日目</span>
-            <span class="day-date">2001年11月10日(土) 竹田・祖母山麓</span>
+            <span class="day-date">2001年11月10日(土) 九州の渓谷・大吊り橋・滝めぐり（場所調査中）</span>
           </div>
           <ol class="timeline">
             <li class="timeline-item">
               <div class="timeline-top">
                 <span class="timeline-time">午前</span>
-                <span class="timeline-tag">観光</span>
+                <span class="timeline-tag" data-type="move">移動</span>
               </div>
-              <p class="timeline-title">岡城跡（国指定史跡）散策</p>
-              <p class="timeline-memo">滝廉太郎『荒城の月』の舞台としても知られる雄大な石垣と紅葉を見学</p>
+              <p class="timeline-title">大牟田を車出発（訪問先調査中）</p>
+              <p class="timeline-memo">秋晴れの九州へ、紅葉の渓谷を目指してドライブ出発</p>
             </li>
             <li class="timeline-item">
-              <div class="timeline-top">
-                <span class="timeline-time">午後</span>
-                <span class="timeline-tag">自然</span>
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">日中</span>
+                    <span class="timeline-tag">渓谷</span>
+                  </div>
+                  <p class="timeline-title">清流と紅葉の渓谷（場所調査中）</p>
+                  <p class="timeline-memo">美しい清流と色づく紅葉の中をのんびり散策</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p66-spot-1-autumn-valley.jpg" data-title="清流と紅葉の渓谷">
+                  <img src="assets/p66-spot-1-autumn-valley.jpg" alt="清流と紅葉の渓谷" loading="lazy">
+                </button>
               </div>
-              <p class="timeline-title">祖母山麓の清流・紅葉散策</p>
-              <p class="timeline-memo">エメラルドグリーンに透き通る渓流の岩場で秋の自然と紅葉を夫婦で満喫</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午後</span>
+                    <span class="timeline-tag">自然</span>
+                  </div>
+                  <p class="timeline-title">巨岩に腰掛けてひと休み（場所調査中）</p>
+                  <p class="timeline-memo">エメラルドグリーンに透き通る水辺の大きな岩場で清流を眺めながらひと休み</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p66-spot-2-clear-stream.jpg" data-title="巨岩に腰掛けてひと休み">
+                  <img src="assets/p66-spot-2-clear-stream.jpg" alt="巨岩に腰掛けてひと休み" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午後</span>
+                    <span class="timeline-tag">滝</span>
+                  </div>
+                  <p class="timeline-title">滝見橋から大滝を見上げる（場所調査中）</p>
+                  <p class="timeline-memo">轟々と響く大滝を展望デッキから仰ぎ見て記念撮影</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p66-spot-3-waterfall.jpg" data-title="滝見橋から大滝を見上げる">
+                  <img src="assets/p66-spot-3-waterfall.jpg" alt="滝見橋から大滝を見上げる" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午後</span>
+                    <span class="timeline-tag">絶景</span>
+                  </div>
+                  <p class="timeline-title">頭上の断崖に架かる大吊橋（場所調査中）</p>
+                  <p class="timeline-memo">渓谷の頭上高くに架かる大吊橋の迫力に驚きながら見上げる</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p66-spot-4-bridge-view.jpg" data-title="頭上の断崖に架かる大吊橋">
+                  <img src="assets/p66-spot-4-bridge-view.jpg" alt="頭上の断崖に架かる大吊橋" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午後</span>
+                    <span class="timeline-tag">体験</span>
+                  </div>
+                  <p class="timeline-title">揺れる吊り橋を渡る（場所調査中）</p>
+                  <p class="timeline-memo">揺れる木造の吊り橋を少しドキドキしながら渡る</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p66-spot-5-bridge-walk.jpg" data-title="揺れる吊り橋を渡る">
+                  <img src="assets/p66-spot-5-bridge-walk.jpg" alt="揺れる吊り橋を渡る" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">夕方</span>
+                    <span class="timeline-tag">紅葉</span>
+                  </div>
+                  <p class="timeline-title">渓谷を彩る鮮やかな紅葉（場所調査中）</p>
+                  <p class="timeline-memo">鮮やかに色づく紅葉の小道を散策し、忘れられない秋の一日を終えて大牟田へ帰着</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p66-spot-6-autumn-trail.jpg" data-title="渓谷を彩る鮮やかな紅葉">
+                  <img src="assets/p66-spot-6-autumn-trail.jpg" alt="渓谷を彩る鮮やかな紅葉" loading="lazy">
+                </button>
+              </div>
             </li>
           </ol>
         </article>
@@ -258,64 +401,11 @@
         <div class="review-card review-card--extra" style="margin-bottom:14px;">
           <div class="review-card-head">
             <h3 class="review-card-title">📖 訪問スポット解説</h3>
-            <span class="review-card-sub">全2件</span>
+            <span class="review-card-sub">場所調査中</span>
           </div>
           <ul class="review-list">
-              <li><strong>岡城跡</strong>：断崖絶壁に築かれた難攻不落の城跡。紅葉の季節は石垣とモミジのコントラストが見事。</li>
-              <li><strong>祖母山麓・神原渓谷（竹田市）</strong>：祖母山の麓を流れる透明度抜群の清流と渓谷。秋の紅葉ドライブスポットとして人気。</li>
+              <li><strong>清流・紅葉の渓谷・大滝・大吊橋（場所調査中）</strong>：水辺の大きな岩場や滝見橋から見上げる大滝、頭上の断崖に架かる大吊橋を巡った秋の日帰りドライブ。正確な場所・名称は現在調査中。</li>
           </ul>
-        </div>
-
-        <div class="link-category">
-          <h3 class="link-category-title">📍 Googleマップリンク</h3>
-          <div class="link-grid">
-            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%9F%8E%E8%B7%A1%20%E5%A4%A7%E5%88%86%E7%9C%8C%E7%AB%B9%E7%94%B0%E5%B8%82" target="_blank" rel="noopener noreferrer">
-              <div class="link-tile-head">
-                <span class="link-tile-icon" aria-hidden="true">📍</span>
-                <span class="link-tile-ext" aria-hidden="true">↗</span>
-              </div>
-              <div>
-                <p class="link-tile-name">岡城跡</p>
-                <p class="link-tile-note">Googleマップで場所を確認</p>
-              </div>
-            </a>
-            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%8E%9F%E6%B8%93%E8%B0%B7%20%E7%AB%B9%E7%94%B0%E5%B8%82" target="_blank" rel="noopener noreferrer">
-              <div class="link-tile-head">
-                <span class="link-tile-icon" aria-hidden="true">📍</span>
-                <span class="link-tile-ext" aria-hidden="true">↗</span>
-              </div>
-              <div>
-                <p class="link-tile-name">祖母山麓・神原渓谷（竹田市）</p>
-                <p class="link-tile-note">Googleマップで場所を確認</p>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <div class="link-category" style="margin-top:14px;">
-          <h3 class="link-category-title">🌐 公式サイト・案内リンク</h3>
-          <div class="link-grid">
-            <a class="link-tile" href="https://okajou.jp/" target="_blank" rel="noopener noreferrer">
-              <div class="link-tile-head">
-                <span class="link-tile-icon" aria-hidden="true">🌐</span>
-                <span class="link-tile-ext" aria-hidden="true">↗</span>
-              </div>
-              <div>
-                <p class="link-tile-name">岡城跡</p>
-                <p class="link-tile-note">公式サイト・案内ページ</p>
-              </div>
-            </a>
-            <a class="link-tile" href="https://taketa.guide/" target="_blank" rel="noopener noreferrer">
-              <div class="link-tile-head">
-                <span class="link-tile-icon" aria-hidden="true">🌐</span>
-                <span class="link-tile-ext" aria-hidden="true">↗</span>
-              </div>
-              <div>
-                <p class="link-tile-name">祖母山麓・神原渓谷（竹田市）</p>
-                <p class="link-tile-note">公式サイト・案内ページ</p>
-              </div>
-            </a>
-          </div>
         </div>
       </section>
 
@@ -352,7 +442,7 @@
                   <span class="budget-detail-name">入城料・食事・交通</span>
                   <span class="budget-detail-price">約10,000円</span>
                 </div>
-                <p class="budget-detail-note">岡城跡入城料・ランチ・ガソリン</p>
+                <p class="budget-detail-note">入園料・駐車料・ランチ・ガソリン等</p>
               </div>
             </div>
           </details>
@@ -376,8 +466,8 @@
               <span class="review-card-sub">ハイライト</span>
             </div>
             <ul class="review-list">
-              <li>祖母山麓の清流の透明度が驚くほど高く、紅葉と岩場の景色に癒された。</li>
-              <li>岡城跡の壮大な石垣と竹田の城下町の雰囲気。</li>
+              <li>清流の透明度が驚くほど高く、紅葉と岩場・大滝・大吊橋の景色に癒された。</li>
+              <li>揺れる木造の吊り橋を渡ったスリルと渓谷の紅葉が印象的だった。</li>
             </ul>
           </article>
 
@@ -387,8 +477,8 @@
               <span class="review-card-sub">次回へのメモ</span>
             </div>
             <ul class="review-list">
-              <li>11月中旬の山間部は夕方に冷え込むため、暖かいフリースやジャケットが役立った。</li>
-              <li>次は長湯温泉の炭酸泉や竹田城下町の竹楽イベントにも合わせて訪れたい。</li>
+              <li>11月中旬の山間部は冷え込むため、暖かいフリースやジャケットが役立った。</li>
+              <li>正確な訪問場所（大滝・大吊橋・渓谷名）は写真や記憶をもとに調査中。</li>
             </ul>
           </article>
         </div>
@@ -407,29 +497,29 @@
 
     <!-- Google Photos風 年スケール（他の年の旅行へジャンプ） -->
     <nav id="year-scrubber" class="year-scrubber" aria-label="年別ジャンプ">
-      <a class="year-scrubber-btn" href="../p23-hawaii-waikiki/index.html" data-year="2025" title="2025年: ハワイ・オアフ島（ワイキキ・カイルア・ハレイワ）"><span>2025</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p62-fukuoka-itoshima-son-home/index.html" data-year="2024" title="2024年: 息子の家にお泊まり＆福岡・糸島めぐり"><span>2024</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p61-kirishima-kai-relatives/index.html" data-year="2021" title="2021年: 親戚一同で行く！霧島・大浪池・界 霧島"><span>2021</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p57-yufuin-yunohira/index.html" data-year="2020" title="2020年: 大分・湯布院・湯平温泉・城島高原・日田焼きそば"><span>2020</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p55-hakata-yamakasa-suchmos/index.html" data-year="2019" title="2019年: 博多の夏旅（博多祇園山笠・櫛田神社・Suchmosライブ）"><span>2019</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p15-canal-city/index.html" data-year="2018" title="2018年: キャナルシティ博多（娘と夏の博多旅）"><span>2018</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p50-shenzhen-hongkong/index.html" data-year="2017" title="2017年: 深圳・香港家族旅行（上海緊急1泊の大冒険）"><span>2017</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p16-tokyo-mori-kahaku-shibuya/index.html" data-year="2016" title="2016年: 森美術館・五百羅漢・科博・渋谷"><span>2016</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p49-ibusuki-hakusuikan-tosenkyo/index.html" data-year="2015" title="2015年: 指宿・白水館・池田湖・唐船峡そうめん流し"><span>2015</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p14-shanghai-xitang-suzhou/index.html" data-year="2014" title="2014年: 上海・西塘（シータン）・蘇州"><span>2014</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p13-bangkok-chiangmai/index.html" data-year="2013" title="2013年: バンコク・チェンマイ"><span>2013</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p39-fugendake-with-kids/index.html" data-year="2012" title="2012年: 普賢岳登山（娘と息子と3人）"><span>2012</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p33-amami-kakeroma/index.html" data-year="2011" title="2011年: 奄美大島・加計呂麻島・円地区"><span>2011</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p32-kumamoto-camp-shachuhaku/index.html" data-year="2010" title="2010年: 熊本キャンプ・車中泊＆温泉"><span>2010</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p09-kyoto/index.html" data-year="2009" title="2009年: 京都（鞍馬寺・南禅寺・太秦映画村・金閣寺・梅小路）"><span>2009</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p28-unzen-nitatoge/index.html" data-year="2007" title="2007年: 雲仙・仁田峠（紅葉ドライブ）"><span>2007</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p08-hokkaido-abashiri-shiretoko-obihiro/index.html" data-year="2006" title="2006年: 北海道（網走・知床・阿寒・帯広）"><span>2006</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p06-matsue-adachi-izumo/index.html" data-year="2005" title="2005年: 松江・足立美術館・出雲大社・日御碕"><span>2005</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p07-takayama-shirakawago-gujo/index.html" data-year="2003" title="2003年: 高山・白川郷・郡上八幡"><span>2003</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p05-aomori-oirase-hirosaki/index.html" data-year="2002" title="2002年: 青森・奥入瀬・弘前"><span>2002</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn is-active" href="../p26-kamakura/index.html" data-year="2001" title="2001年: 鎌倉（鶴岡八幡宮・鎌倉大仏・竹林・海）"><span>2001</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p65-kagoshima-satamisaki/index.html" data-year="2000" title="2000年: 鹿児島・佐多岬＆錦江湾ドライブ"><span>2000</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p04-busan/index.html" data-year="未定" title="時期未定: プサン（釜山）"><span>未定</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2025" data-year="2025" title="2025年の過去一覧へ"><span>2025</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2024" data-year="2024" title="2024年の過去一覧へ"><span>2024</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2021" data-year="2021" title="2021年の過去一覧へ"><span>2021</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2020" data-year="2020" title="2020年の過去一覧へ"><span>2020</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2019" data-year="2019" title="2019年の過去一覧へ"><span>2019</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2018" data-year="2018" title="2018年の過去一覧へ"><span>2018</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2017" data-year="2017" title="2017年の過去一覧へ"><span>2017</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2016" data-year="2016" title="2016年の過去一覧へ"><span>2016</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2015" data-year="2015" title="2015年の過去一覧へ"><span>2015</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2014" data-year="2014" title="2014年の過去一覧へ"><span>2014</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2013" data-year="2013" title="2013年の過去一覧へ"><span>2013</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2012" data-year="2012" title="2012年の過去一覧へ"><span>2012</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2011" data-year="2011" title="2011年の過去一覧へ"><span>2011</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2010" data-year="2010" title="2010年の過去一覧へ"><span>2010</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2009" data-year="2009" title="2009年の過去一覧へ"><span>2009</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2007" data-year="2007" title="2007年の過去一覧へ"><span>2007</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2006" data-year="2006" title="2006年の過去一覧へ"><span>2006</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2005" data-year="2005" title="2005年の過去一覧へ"><span>2005</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2003" data-year="2003" title="2003年の過去一覧へ"><span>2003</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2002" data-year="2002" title="2002年の過去一覧へ"><span>2002</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn is-active" href="../../past-trips.html?year=2001" data-year="2001" title="2001年の過去一覧へ"><span>2001</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2000" data-year="2000" title="2000年の過去一覧へ"><span>2000</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=未定" data-year="未定" title="時期未定の過去一覧へ"><span>未定</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
     </nav>
     <div id="year-scrubber-bubble" class="year-scrubber-bubble" aria-hidden="true"></div>
   </div>
@@ -470,13 +560,15 @@
         isDragging = true;
         moved = false;
         startY = e.clientY;
-        try { scrubberEl.setPointerCapture(e.pointerId); } catch (_) {}
         selectedBtn = findClosest(e.clientY);
         showBubble(selectedBtn, e.clientY);
       });
       scrubberEl.addEventListener("pointermove", (e) => {
         if (!isDragging) return;
-        if (Math.abs(e.clientY - startY) > 6) moved = true;
+        if (!moved && Math.abs(e.clientY - startY) > 6) {
+          moved = true;
+          try { scrubberEl.setPointerCapture(e.pointerId); } catch (_) {}
+        }
         selectedBtn = findClosest(e.clientY);
         btns.forEach((b) => b.classList.toggle("is-active", b === selectedBtn));
         showBubble(selectedBtn, e.clientY);
@@ -485,7 +577,7 @@
         if (!isDragging) return;
         isDragging = false;
         if (bubbleEl) bubbleEl.classList.remove("is-visible");
-        if (moved && selectedBtn) {
+        if (selectedBtn) {
           window.location.href = selectedBtn.href;
         }
       }

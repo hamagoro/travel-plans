@@ -88,6 +88,43 @@
       .year-scrubber-btn { padding: 4px 5px; font-size: 9.5px; }
       .year-scrubber-bubble { right: 62px; }
     }
+    .timeline-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .timeline-content {
+      flex: 1;
+      min-width: 0;
+    }
+    .timeline-illust-btn {
+      width: 108px;
+      height: 82px;
+      flex-shrink: 0;
+      padding: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #fff;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .timeline-illust-btn:hover {
+      transform: scale(1.03);
+      box-shadow: var(--shadow-md);
+    }
+    .timeline-illust-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (max-width: 480px) {
+      .timeline-row { gap: 10px; }
+      .timeline-illust-btn { width: 90px; height: 68px; }
+    }
   </style>
 </head>
 <body class="trip-done">
@@ -120,25 +157,26 @@
 
     <header class="hero hero--done" id="top">
       <div class="hero-top-row">
-        <span class="hero-kicker">過去アーカイブ P05｜東北・北海道・夫婦</span>
+        <span class="hero-kicker">過去アーカイブ P05｜H29K28｜東北・北海道・夫婦</span>
         <span class="hero-back-group" style="display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end;">
           <a class="hero-back" href="../../past-trips.html">← 過去一覧へ</a>
           <a class="hero-back" href="../../index.html">← ポータルへ</a>
         </span>
       </div>
-      <h1 class="hero-title">青森・奥入瀬・弘前</h1>
+      <h1 class="hero-title">青森・奥入瀬・十和田・弘前</h1>
       <p class="hero-meta">
-        <span>📅 2002年7月20日(土)〜22日(月)（2泊3日）</span>
+        <span>📅 2002年7月19日(金)〜21日(日)（2泊3日）</span>
         <span>📍 東北・北海道</span>
         <span>👥 夫婦</span>
       </p>
       <p class="hero-note">
-        十和田ホテルの木造建築、弘前公園とねぷた、新緑の奥入瀬渓流と蔦温泉をめぐった夫婦の青森旅。
+        1日目は青森到着後「ねぶたの里」と八甲田山を巡って秘湯・蔦温泉旅館へ宿泊。2日目は奥入瀬渓流（銚子大滝）・十和田湖（乙女の像）を歩き、十和田ホテルで立ち寄り湯＆秋田杉の館内見学（岩木山は時間切れで断念）。3日目は弘前で洋館・弘前城・根上り松・ねぷた村を巡り、夜は津軽三味線の生演奏と郷土料理を満喫した夏の青森旅。
       </p>
     </header>
 
     <nav class="quick-nav" aria-label="ページ内メニュー">
       <a href="#illustrations">イラスト</a>
+      <a href="#album">アルバム・動画</a>
       <a href="#map">地図・ルート</a>
       <a href="#itinerary">スケジュール</a>
       <a href="#spots">訪れた場所</a>
@@ -162,41 +200,80 @@
             type="button"
             class="thumb-card"
             data-lightbox-group="illust"
-            data-src="assets/p05-2002-07-20-towada-hotel.jpeg"
-            data-title="2002年7月20日(土) 十和田湖・十和田ホテル"
+            data-src="assets/p05-2002-07-19-aomori-tsuta.jpg"
+            data-title="1日目：2002年7月19日(金) 青森・ねぶたの里・八甲田山・蔦温泉"
           >
             <div class="thumb-media thumb-media--illust">
-              <img src="assets/p05-2002-07-20-towada-hotel.jpeg" alt="2002年7月20日(土) 十和田湖・十和田ホテル" loading="lazy">
+              <img src="assets/p05-2002-07-19-aomori-tsuta.jpg" alt="1日目：2002年7月19日(金) 青森・ねぶたの里・八甲田山・蔦温泉" loading="lazy">
               <span class="thumb-zoom-hint">拡大</span>
             </div>
-            <div class="thumb-caption">2002年7月20日(土) 十和田湖・十和田ホテル</div>
+            <div class="thumb-caption">1日目：2002年7月19日(金) 青森・ねぶたの里・八甲田山・蔦温泉</div>
           </button>
           <button
             type="button"
             class="thumb-card"
             data-lightbox-group="illust"
-            data-src="assets/p05-2002-07-21-hirosaki-park.jpeg"
-            data-title="2002年7月21日(日) 弘前公園・ねぷた"
+            data-src="assets/p05-2002-07-20-oirase-towada.jpg"
+            data-title="2日目：2002年7月20日(土) 奥入瀬渓流・十和田湖・十和田ホテル・岩木山方面"
           >
             <div class="thumb-media thumb-media--illust">
-              <img src="assets/p05-2002-07-21-hirosaki-park.jpeg" alt="2002年7月21日(日) 弘前公園・ねぷた" loading="lazy">
+              <img src="assets/p05-2002-07-20-oirase-towada.jpg" alt="2日目：2002年7月20日(土) 奥入瀬渓流・十和田湖・十和田ホテル・岩木山方面" loading="lazy">
               <span class="thumb-zoom-hint">拡大</span>
             </div>
-            <div class="thumb-caption">2002年7月21日(日) 弘前公園・ねぷた</div>
+            <div class="thumb-caption">2日目：2002年7月20日(土) 奥入瀬渓流・十和田湖・十和田ホテル・岩木山方面</div>
           </button>
           <button
             type="button"
             class="thumb-card"
             data-lightbox-group="illust"
-            data-src="assets/p05-2002-07-22-oirase-tsuta.jpeg"
-            data-title="2002年7月22日(月) 青森（奥入瀬・蔦温泉・十和田ホテル）"
+            data-src="assets/p05-2002-07-21-hirosaki.jpg"
+            data-title="3日目：2002年7月21日(日) 弘前（洋館・弘前城・ねぷた村・津軽三味線）"
           >
             <div class="thumb-media thumb-media--illust">
-              <img src="assets/p05-2002-07-22-oirase-tsuta.jpeg" alt="2002年7月22日(月) 青森（奥入瀬・蔦温泉・十和田ホテル）" loading="lazy">
+              <img src="assets/p05-2002-07-21-hirosaki.jpg" alt="3日目：2002年7月21日(日) 弘前（洋館・弘前城・ねぷた村・津軽三味線）" loading="lazy">
               <span class="thumb-zoom-hint">拡大</span>
             </div>
-            <div class="thumb-caption">2002年7月22日(月) 青森（奥入瀬・蔦温泉・十和田ホテル）</div>
+            <div class="thumb-caption">3日目：2002年7月21日(日) 弘前（洋館・弘前城・ねぷた村・津軽三味線）</div>
           </button>
+        </div>
+      </section>
+
+      <!-- 写真アルバム・ハイライト動画 -->
+      <section class="section" id="album">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            写真アルバム・ハイライト動画
+          </h2>
+          <p class="section-sub">Googleフォトで開く</p>
+        </div>
+        <div class="link-grid">
+          <a class="link-tile" data-photo-role="album" href="https://photos.google.com/album/AF1QipOJoFqVTgJxr7_K6Co2UIlNoiC_2cQMl1O_hpvg" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">📷</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <img src="assets/p05-album-icon.jpg" alt="アルバム専用イラスト" style="width:56px;height:56px;object-fit:cover;border-radius:10px;flex-shrink:0;border:1px solid var(--border);">
+              <div>
+                <p class="link-tile-name">Googleフォト アルバム</p>
+                <p class="link-tile-note">旅の写真をまとめて閲覧</p>
+              </div>
+            </div>
+          </a>
+          <a class="link-tile" data-photo-role="video" href="https://photos.google.com/album/AF1QipOJoFqVTgJxr7_K6Co2UIlNoiC_2cQMl1O_hpvg" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">🎬</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <img src="assets/p05-highlight-icon.jpg" alt="ハイライト動画専用イラスト" style="width:56px;height:56px;object-fit:cover;border-radius:10px;flex-shrink:0;border:1px solid var(--border);">
+              <div>
+                <p class="link-tile-name">ハイライト動画（Googleフォト）</p>
+                <p class="link-tile-note">思い出のハイライトムービーを再生</p>
+              </div>
+            </div>
+          </a>
         </div>
       </section>
 
@@ -213,23 +290,87 @@
         <article class="course-card">
           <div class="course-body">
             <h3 class="course-title">🗺️ 旅のルート概要</h3>
-            <p class="course-sub">主な立ち寄り順</p>
+            <p class="course-sub">主な立ち寄り順（青森発着ドライブ）</p>
             <div class="course-badges" style="margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;">
-            <span class="course-badge">1. 十和田湖・十和田ホテル</span>
-            <span class="course-badge">2. 弘前公園・津軽藩ねぷた村</span>
-            <span class="course-badge">3. 奥入瀬渓流</span>
-            <span class="course-badge">4. 蔦温泉旅館</span>
+            <span class="course-badge">1. 青森到着（ベイブリッジ）</span>
+            <span class="course-badge">2. ねぶたの里</span>
+            <span class="course-badge">3. 八甲田山（湿原の木道展望台）</span>
+            <span class="course-badge">4. 蔦温泉旅館（1泊目）</span>
+            <span class="course-badge">5. 奥入瀬渓流（銚子大滝）</span>
+            <span class="course-badge">6. 十和田湖（乙女の像）・十和田ホテル（立ち寄り湯）</span>
+            <span class="course-badge">7. 岩木山方面（時間切れ断念）</span>
+            <span class="course-badge">8. 弘前（洋館・弘前城・ねぷた村・津軽三味線）</span>
+            </div>
+
+            <div style="margin-top:12px;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#f7f4ec;">
+              <svg viewBox="0 0 640 300" width="100%" height="auto" role="img" aria-label="青森から八甲田山・蔦温泉・奥入瀬・十和田湖を経て弘前へ至る概略ドライブ地図" style="display:block;">
+                <rect width="640" height="300" fill="#eef4f6"/>
+                <!-- 青森県（津軽・南部の概略シルエット） -->
+                <path d="M 145,70 L 210,45 L 250,95 L 335,105 L 385,55 L 445,45 L 495,120 L 490,260 L 140,260 L 115,175 Z" fill="#e8e2d2" stroke="#c8bfa8" stroke-width="1.5"/>
+                <!-- 陸奥湾 -->
+                <path d="M 245,98 C 280,145 360,150 400,115 C 395,85 350,80 335,105 Z" fill="#cfe2ea" stroke="#9ec1cf" stroke-width="1"/>
+                <!-- 十和田湖 -->
+                <ellipse cx="360" cy="232" rx="22" ry="13" fill="#b7d5e2" stroke="#8ab2c4" stroke-width="1"/>
+
+                <!-- 1日目: 青森 → ねぶたの里 → 八甲田山 → 蔦温泉 -->
+                <path d="M 278,125 C 295,142 325,158 345,175 C 358,185 368,194 374,202" fill="none" stroke="#3f6a51" stroke-width="3.5" stroke-linecap="round"/>
+                <!-- 2日目: 蔦温泉 → 奥入瀬 → 十和田湖・十和田ホテル → 岩木山方面 → 弘前 -->
+                <path d="M 374,202 C 378,212 372,222 362,230 C 348,236 338,236 332,232 C 290,218 240,192 186,166 C 198,176 212,184 226,184" fill="none" stroke="#c76b3c" stroke-width="3.5" stroke-linecap="round"/>
+
+                <!-- ピン1: 青森 -->
+                <circle cx="278" cy="125" r="6.5" fill="#3f6a51" stroke="#fff" stroke-width="2"/>
+                <text x="266" y="122" text-anchor="end" font-size="11" font-weight="700" fill="#2c2824">① 青森・ねぶたの里</text>
+
+                <!-- ピン2: 八甲田山 -->
+                <circle cx="332" cy="164" r="6" fill="#3f6a51" stroke="#fff" stroke-width="2"/>
+                <text x="344" y="162" text-anchor="start" font-size="10.5" font-weight="700" fill="#2c2824">② 八甲田山</text>
+
+                <!-- ピン3: 蔦温泉 -->
+                <circle cx="374" cy="202" r="6.5" fill="#3f6a51" stroke="#fff" stroke-width="2"/>
+                <text x="388" y="204" text-anchor="start" font-size="10.5" font-weight="700" fill="#2c2824">③ 蔦温泉（泊）</text>
+
+                <!-- ピン4: 奥入瀬渓流 -->
+                <circle cx="374" cy="218" r="5.5" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="388" y="224" text-anchor="start" font-size="10.5" font-weight="700" fill="#2c2824">④ 奥入瀬・銚子大滝</text>
+
+                <!-- ピン5: 十和田湖・十和田ホテル -->
+                <circle cx="342" cy="234" r="6.5" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="342" y="256" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2c2824">⑤ 十和田湖・十和田ホテル</text>
+
+                <!-- ピン6: 岩木山方面 -->
+                <circle cx="186" cy="166" r="6" fill="#8c7e6a" stroke="#fff" stroke-width="2"/>
+                <text x="174" y="162" text-anchor="end" font-size="10" font-weight="700" fill="#5b5349">⑥ 岩木山（時間切れ）</text>
+
+                <!-- ピン7: 弘前 -->
+                <circle cx="226" cy="184" r="7" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="218" y="204" text-anchor="middle" font-size="11" font-weight="700" fill="#2c2824">⑦ 弘前（城・洋館・三味線）</text>
+
+                <!-- 凡例 -->
+                <rect x="436" y="226" width="188" height="58" rx="8" fill="rgba(255,253,248,0.92)" stroke="#d8d0c0"/>
+                <text x="448" y="245" font-size="10.5" font-weight="700" fill="#2c2824">現地周遊距離：約220 km</text>
+                <text x="448" y="262" font-size="10.5" font-weight="700" fill="#2c2824">総運転時間：約5.5〜6時間</text>
+                <text x="448" y="277" font-size="9.5" fill="#6b6257">※3日間の青森周遊目安</text>
+              </svg>
+            </div>
+
+            <div class="pass-card" style="margin-top:12px;">
+              <strong>🚗 現地周遊走行距離：約220 km ／ 総運転時間：約5時間30分〜6時間</strong>
+              <ul>
+                <li>1日目（青森 → ねぶたの里 → 八甲田山 → 蔦温泉）：約60 km ／ 約1時間30分</li>
+                <li>2日目（蔦温泉 → 奥入瀬 → 十和田湖・十和田ホテル → 岩木山方面 → 弘前）：約130 km ／ 約3時間15分</li>
+                <li>3日目（弘前市内・周辺）：約30 km ／ 約45分</li>
+              </ul>
             </div>
 
             <div class="link-grid" style="margin-top:14px;">
-              <a class="link-tile" href="https://www.google.com/maps/dir/%E5%8D%81%E5%92%8C%E7%94%B0%E3%83%9B%E3%83%86%E3%83%AB/%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81/%E8%94%A6%E6%B8%A9%E6%B3%89%E6%97%85%E9%A4%A8" target="_blank" rel="noopener noreferrer">
+              <a class="link-tile" href="https://www.google.com/maps/dir/%E9%9D%92%E6%A3%AE%E9%A7%85/%E5%85%AB%E7%94%B2%E7%94%B0%E5%B1%B1/%E8%94%A6%E6%B8%A9%E6%B3%89%E6%97%85%E9%A4%A8/%E5%A5%A5%E5%85%A5%E7%80%AC%E6%B8%93%E6%B5%81+%E9%8A%9A%E5%AD%90%E5%A4%A7%E6%BB%9D/%E5%8D%81%E5%92%8C%E7%94%B0%E3%83%9B%E3%83%86%E3%83%AB/%E5%BC%98%E5%89%8D%E5%85%AC%E5%9C%92" target="_blank" rel="noopener noreferrer">
                 <div class="link-tile-head">
                   <span class="link-tile-icon" aria-hidden="true">🗺️</span>
                   <span class="link-tile-ext" aria-hidden="true">↗</span>
                 </div>
                 <div>
                   <p class="link-tile-name">Googleマップで全体ルート・エリアを開く</p>
-                  <p class="link-tile-note">位置関係や移動経路を地図で確認できます</p>
+                  <p class="link-tile-note">青森〜八甲田山〜蔦温泉〜奥入瀬〜十和田ホテル〜弘前</p>
                 </div>
               </a>
             </div>
@@ -255,80 +396,249 @@
         <article class="day-card" data-filter-target="itinerary" data-filter-value="day1">
           <div class="day-card-head">
             <span class="day-label">1日目</span>
-            <span class="day-date">2002年7月20日(土) 十和田湖</span>
+            <span class="day-date">2002年7月19日(金) 青森・ねぶたの里・八甲田山・蔦温泉</span>
           </div>
           <ol class="timeline">
             <li class="timeline-item">
-              <div class="timeline-top">
-                <span class="timeline-time">午後</span>
-                <span class="timeline-tag" data-type="stay">宿</span>
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午前</span>
+                    <span class="timeline-tag" data-type="move">到着</span>
+                  </div>
+                  <p class="timeline-title">青森に到着！ベイブリッジを望む</p>
+                  <p class="timeline-memo">夏の青森へ到着し、展望エリアから青森ベイブリッジと港の景色を眺める</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-1-1-aomori-bay.jpg" data-title="青森に到着！ベイブリッジを望む">
+                  <img src="assets/p05-spot-1-1-aomori-bay.jpg" alt="青森に到着！ベイブリッジを望む" loading="lazy">
+                </button>
               </div>
-              <p class="timeline-title">十和田ホテル到着・館内見学</p>
-              <p class="timeline-memo">秋田杉を使った重厚な木造吹き抜けロビーや回廊を散策</p>
             </li>
             <li class="timeline-item">
-              <div class="timeline-top">
-                <span class="timeline-time">夕方</span>
-                <span class="timeline-tag">散策</span>
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">昼</span>
+                    <span class="timeline-tag">観光</span>
+                  </div>
+                  <p class="timeline-title">ねぶたの里：大迫力の巨大ねぶた</p>
+                  <p class="timeline-memo">闇に浮かび上がる巨大なねぶた灯籠の迫力と色鮮やかさに圧倒される</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-1-2-nebuta.jpg" data-title="ねぶたの里：大迫力の巨大ねぶた">
+                  <img src="assets/p05-spot-1-2-nebuta.jpg" alt="ねぶたの里：大迫力の巨大ねぶた" loading="lazy">
+                </button>
               </div>
-              <p class="timeline-title">十和田湖畔の森を散歩</p>
-              <p class="timeline-memo">巨木が根を張る湖畔の自然を夫婦で散策</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午後</span>
+                    <span class="timeline-tag">絶景</span>
+                  </div>
+                  <p class="timeline-title">八甲田山：湿原の木道展望台にて</p>
+                  <p class="timeline-memo">霧立ち込める湿原の木道展望台で、ログの手すりに腰掛けて豊かな緑と涼風に包まれる</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-1-4-hakkoda.jpg" data-title="八甲田山：湿原の木道展望台にて">
+                  <img src="assets/p05-spot-1-4-hakkoda.jpg" alt="八甲田山：湿原の木道展望台にて" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">夕方</span>
+                    <span class="timeline-tag" data-type="stay">宿</span>
+                  </div>
+                  <p class="timeline-title">秘湯・蔦温泉旅館に到着</p>
+                  <p class="timeline-memo">さらに奥へ進み、風情あふれる木造の本館が迎えてくれる秘湯「蔦温泉旅館」へ</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-1-3-tsuta-arrive.jpg" data-title="秘湯・蔦温泉旅館に到着">
+                  <img src="assets/p05-spot-1-3-tsuta-arrive.jpg" alt="秘湯・蔦温泉旅館に到着" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">夜</span>
+                    <span class="timeline-tag">温泉</span>
+                  </div>
+                  <p class="timeline-title">浴衣姿で趣ある木造館内を巡る</p>
+                  <p class="timeline-memo">夜は浴衣に着替え、木造りの湯船から湧き出る千年の名湯に癒やされる</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-1-5-tsuta-yukata.jpg" data-title="浴衣姿で趣ある木造館内を巡る">
+                  <img src="assets/p05-spot-1-5-tsuta-yukata.jpg" alt="浴衣姿で趣ある木造館内を巡る" loading="lazy">
+                </button>
+              </div>
             </li>
           </ol>
         </article>
         <article class="day-card" data-filter-target="itinerary" data-filter-value="day2">
           <div class="day-card-head">
             <span class="day-label">2日目</span>
-            <span class="day-date">2002年7月21日(日) 弘前</span>
+            <span class="day-date">2002年7月20日(土) 奥入瀬渓流・十和田湖・十和田ホテル・岩木山方面</span>
           </div>
           <ol class="timeline">
             <li class="timeline-item">
-              <div class="timeline-top">
-                <span class="timeline-time">午前</span>
-                <span class="timeline-tag">観光</span>
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午前</span>
+                    <span class="timeline-tag">自然</span>
+                  </div>
+                  <p class="timeline-title">奥入瀬渓流：轟々と落ちる銚子大滝</p>
+                  <p class="timeline-memo">新緑の奥入瀬渓流を走り、豪快な水しぶきを上げる「銚子大滝」を間近で見学</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-2-1-oirase-falls.jpg" data-title="奥入瀬渓流：轟々と落ちる銚子大滝">
+                  <img src="assets/p05-spot-2-1-oirase-falls.jpg" alt="奥入瀬渓流：轟々と落ちる銚子大滝" loading="lazy">
+                </button>
               </div>
-              <p class="timeline-title">弘前公園</p>
-              <p class="timeline-memo">蓮の花が咲くお堀や柳と赤い橋の遊歩道を散策</p>
             </li>
             <li class="timeline-item">
-              <div class="timeline-top">
-                <span class="timeline-time">午後</span>
-                <span class="timeline-tag">観光</span>
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午前</span>
+                    <span class="timeline-tag">散策</span>
+                  </div>
+                  <p class="timeline-title">十和田湖畔：静かな湖面と乙女の像</p>
+                  <p class="timeline-memo">十和田湖畔を歩いて、静かな湖面を背景に立つ「乙女の像」を訪ねる</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-2-2-towada-otome.jpg" data-title="十和田湖畔：静かな湖面と乙女の像">
+                  <img src="assets/p05-spot-2-2-towada-otome.jpg" alt="十和田湖畔：静かな湖面と乙女の像" loading="lazy">
+                </button>
               </div>
-              <p class="timeline-title">津軽藩ねぷた村</p>
-              <p class="timeline-memo">巨大な扇ねぷたや金魚ねぷたを見学</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">昼</span>
+                    <span class="timeline-tag">温泉</span>
+                  </div>
+                  <p class="timeline-title">十和田ホテルの立ち寄り湯：無人のお風呂を満喫</p>
+                  <p class="timeline-memo">憧れの「十和田ホテル」に日帰りで立ち寄り、貸切状態だった木の湯船で静かに湯を浴びる</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-2-3-towada-bath.jpg" data-title="十和田ホテルの立ち寄り湯：無人のお風呂を満喫">
+                  <img src="assets/p05-spot-2-3-towada-bath.jpg" alt="十和田ホテルの立ち寄り湯：無人のお風呂を満喫" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">昼</span>
+                    <span class="timeline-tag">見学</span>
+                  </div>
+                  <p class="timeline-title">十和田ホテルの館内見学：秋田杉のロビーと階段</p>
+                  <p class="timeline-memo">天然秋田杉の巨木丸太が連なる壮麗な館内・吹き抜けロビーをじっくり見学</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-2-4-towada-lobby.jpg" data-title="十和田ホテルの館内見学：秋田杉のロビーと階段">
+                  <img src="assets/p05-spot-2-4-towada-lobby.jpg" alt="十和田ホテルの館内見学：秋田杉のロビーと階段" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">夕方</span>
+                    <span class="timeline-tag">移動</span>
+                  </div>
+                  <p class="timeline-title">岩木山方面：時間切れで道路に入れず断念</p>
+                  <p class="timeline-memo">夕方に岩木山へ向かうも、時間外通行止のゲート閉鎖・時間切れで進入できず断念</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-2-5-iwakisan-gate.jpg" data-title="岩木山方面：時間切れで道路に入れず断念">
+                  <img src="assets/p05-spot-2-5-iwakisan-gate.jpg" alt="岩木山方面：時間切れで道路に入れず断念" loading="lazy">
+                </button>
+              </div>
             </li>
           </ol>
         </article>
         <article class="day-card" data-filter-target="itinerary" data-filter-value="day3">
           <div class="day-card-head">
             <span class="day-label">3日目</span>
-            <span class="day-date">2002年7月22日(月) 奥入瀬・蔦温泉</span>
+            <span class="day-date">2002年7月21日(日) 弘前（洋館・弘前城・ねぷた村・津軽三味線）</span>
           </div>
           <ol class="timeline">
             <li class="timeline-item">
-              <div class="timeline-top">
-                <span class="timeline-time">午前</span>
-                <span class="timeline-tag">散策</span>
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午前</span>
+                    <span class="timeline-tag">建築</span>
+                  </div>
+                  <p class="timeline-title">弘前：旧弘前市立図書館などの洋館めぐり</p>
+                  <p class="timeline-memo">最終日は城下町・弘前へ！明治期のハイカラな洋館「旧弘前市立図書館」などを散策</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-3-1-hirosaki-library.jpg" data-title="弘前：旧弘前市立図書館などの洋館めぐり">
+                  <img src="assets/p05-spot-3-1-hirosaki-library.jpg" alt="弘前：旧弘前市立図書館などの洋館めぐり" loading="lazy">
+                </button>
               </div>
-              <p class="timeline-title">奥入瀬渓流の遊歩道</p>
-              <p class="timeline-memo">新緑の木漏れ日と清流沿いを手を繋いで散策</p>
             </li>
             <li class="timeline-item">
-              <div class="timeline-top">
-                <span class="timeline-time">午後</span>
-                <span class="timeline-tag">温泉</span>
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">昼</span>
+                    <span class="timeline-tag">観光</span>
+                  </div>
+                  <p class="timeline-title">弘前城：歴史ある天守閣を仰ぐ</p>
+                  <p class="timeline-memo">弘前公園のお堀端に架かる赤い橋から、歴史ある弘前城天守閣を仰ぐ</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-3-2-hirosaki-castle.jpg" data-title="弘前城：歴史ある天守閣を仰ぐ">
+                  <img src="assets/p05-spot-3-2-hirosaki-castle.jpg" alt="弘前城：歴史ある天守閣を仰ぐ" loading="lazy">
+                </button>
               </div>
-              <p class="timeline-title">蔦温泉旅館</p>
-              <p class="timeline-memo">歴史ある木造旅館の前で記念撮影・湯浴み</p>
             </li>
             <li class="timeline-item">
-              <div class="timeline-top">
-                <span class="timeline-time">夕方</span>
-                <span class="timeline-tag" data-type="stay">宿</span>
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午後</span>
+                    <span class="timeline-tag">自然</span>
+                  </div>
+                  <p class="timeline-title">弘前公園：驚くべき巨木の根上り松</p>
+                  <p class="timeline-memo">大きく地面の上に張り出した見事な巨木「根上り松」の根の迫力にびっくり</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-3-3-neagari-matsu.jpg" data-title="弘前公園：驚くべき巨木の根上り松">
+                  <img src="assets/p05-spot-3-3-neagari-matsu.jpg" alt="弘前公園：驚くべき巨木の根上り松" loading="lazy">
+                </button>
               </div>
-              <p class="timeline-title">十和田ホテルの木造ベランダ</p>
-              <p class="timeline-memo">十和田湖を望む回廊でゆったり過ごす</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午後</span>
+                    <span class="timeline-tag">文化</span>
+                  </div>
+                  <p class="timeline-title">津軽藩ねぷた村・城下町と庭園を散策</p>
+                  <p class="timeline-memo">「津軽藩ねぷた村」で扇ねぷたや大太鼓の迫力に触れ、武家屋敷や庭園を散策</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-3-5-neputa-mura.jpg" data-title="津軽藩ねぷた村・城下町と庭園を散策">
+                  <img src="assets/p05-spot-3-5-neputa-mura.jpg" alt="津軽藩ねぷた村・城下町と庭園を散策" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">夜</span>
+                    <span class="timeline-tag">食事</span>
+                  </div>
+                  <p class="timeline-title">弘前の夜：津軽三味線の生演奏と郷土料理の店</p>
+                  <p class="timeline-memo">目の前で響き渡る津軽三味線の情熱的な音色に圧倒されながら、貝焼き味噌など津軽の味覚に舌鼓</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p05-spot-3-4-shamisen.jpg" data-title="弘前の夜：津軽三味線の生演奏と郷土料理の店">
+                  <img src="assets/p05-spot-3-4-shamisen.jpg" alt="弘前の夜：津軽三味線の生演奏と郷土料理の店" loading="lazy">
+                </button>
+              </div>
             </li>
           </ol>
         </article>
@@ -347,14 +657,15 @@
         <div class="review-card review-card--extra" style="margin-bottom:14px;">
           <div class="review-card-head">
             <h3 class="review-card-title">📖 訪問スポット解説</h3>
-            <span class="review-card-sub">全5件</span>
+            <span class="review-card-sub">全6件</span>
           </div>
           <ul class="review-list">
-              <li><strong>十和田ホテル</strong>：国の登録有形文化財に指定された伝統的な木造建築のクラシックホテル。秋田杉の吹き抜けロビーが圧巻。</li>
-              <li><strong>弘前公園</strong>：弘前城を中心に広がる公園。夏はお堀一面に咲く蓮の花と緑のコントラストが美しい。</li>
-              <li><strong>津軽藩ねぷた村</strong>：高さ10m級の大型ねぷたや金魚ねぷた、津軽三味線の生演奏などが楽しめる文化施設。</li>
-              <li><strong>奥入瀬渓流</strong>：十和田湖から流れ出る約14kmの渓流。新緑の時期は特に爽やかで遊歩道が歩きやすい。</li>
-              <li><strong>蔦温泉旅館</strong>：平安時代から続く歴史ある秘湯の一軒宿。足元から源泉が湧き出る「久安の湯」が名物。</li>
+              <li><strong>ねぶたの里・青森ベイブリッジ</strong>：青森港のシンボル・ベイブリッジと、通年で大型ねぶたの迫力を間近に体感できたスポット。</li>
+              <li><strong>八甲田山（湿原の木道展望台）・蔦温泉旅館</strong>：八甲田山の涼風吹く湿原木道と、平安時代から続く秘湯・蔦温泉旅館の千年の名湯。</li>
+              <li><strong>奥入瀬渓流（銚子大滝）・十和田湖（乙女の像）</strong>：豪快な水しぶきを上げる銚子大滝と、静かな湖畔に立つ高村光太郎作「乙女の像」。</li>
+              <li><strong>十和田ホテル（立ち寄り湯・館内見学）</strong>：国の登録有形文化財に指定された伝統的な木造建築のクラシックホテル。秋田杉の吹き抜けロビーと無人の立ち寄り湯が格別。</li>
+              <li><strong>弘前公園（弘前城・旧弘前市立図書館・根上り松）</strong>：明治の洋館、歴史ある天守閣、地面から力強く伸びる巨木「根上り松」が印象的。</li>
+              <li><strong>津軽藩ねぷた村・郷土料理（津軽三味線）</strong>：扇ねぷたや大太鼓の見学に加え、夜は津軽三味線の生演奏と貝焼き味噌などの郷土料理を堪能。</li>
           </ul>
         </div>
 
@@ -484,7 +795,7 @@
         <div class="budget-summary-card">
           <p class="budget-summary-label">旅行費用 合計（概算）</p>
           <p class="budget-summary-total">約90,000円（概算）</p>
-          <p class="budget-summary-meta">2002年7月20日(土)〜22日(月) ／ 夫婦</p>
+          <p class="budget-summary-meta">2002年7月19日(金)〜21日(日) ／ 夫婦</p>
         </div>
 
         <div class="budget-list">
@@ -504,7 +815,7 @@
                   <span class="budget-detail-name">宿泊費（2泊）</span>
                   <span class="budget-detail-price">約45,000円</span>
                 </div>
-                <p class="budget-detail-note">十和田ホテル等</p>
+                <p class="budget-detail-note">蔦温泉旅館等</p>
               </div>
             </div>
           </details>
@@ -568,9 +879,9 @@
               <span class="review-card-sub">ハイライト</span>
             </div>
             <ul class="review-list">
-              <li>十和田ホテルの木造吹き抜けや回廊の建築美に感動。</li>
-              <li>夏の奥入瀬渓流は涼しく、新緑の中で最高の森林浴ができた。</li>
-              <li>弘前公園のお堀の蓮とねぷたの迫力が印象的。</li>
+              <li>蔦温泉旅館の本館の木造建築と千年の名湯、そして十和田ホテルの貸切状態の立ち寄り湯と秋田杉のロビーに感動。</li>
+              <li>奥入瀬渓流の銚子大滝や十和田湖の乙女の像など、夏の自然を満喫できた。</li>
+              <li>弘前城・旧弘前市立図書館・根上り松・ねぷた村に加え、夜の津軽三味線生演奏と郷土料理（貝焼き味噌）が忘れられない思い出に。</li>
             </ul>
           </article>
 
@@ -580,6 +891,7 @@
               <span class="review-card-sub">次回へのメモ</span>
             </div>
             <ul class="review-list">
+              <li>2日目の夕方に向かった岩木山方面が時間切れでゲート閉鎖となってしまったので、次回は早い時間に訪れたい。</li>
               <li>夏だけでなく、次は秋の紅葉シーズンや8月のねぷた祭り本番に合わせて再訪したい（旅ID 013で計画中）。</li>
             </ul>
           </article>
@@ -599,29 +911,29 @@
 
     <!-- Google Photos風 年スケール（他の年の旅行へジャンプ） -->
     <nav id="year-scrubber" class="year-scrubber" aria-label="年別ジャンプ">
-      <a class="year-scrubber-btn" href="../p23-hawaii-waikiki/index.html" data-year="2025" title="2025年: ハワイ・オアフ島（ワイキキ・カイルア・ハレイワ）"><span>2025</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p62-fukuoka-itoshima-son-home/index.html" data-year="2024" title="2024年: 息子の家にお泊まり＆福岡・糸島めぐり"><span>2024</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p61-kirishima-kai-relatives/index.html" data-year="2021" title="2021年: 親戚一同で行く！霧島・大浪池・界 霧島"><span>2021</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p57-yufuin-yunohira/index.html" data-year="2020" title="2020年: 大分・湯布院・湯平温泉・城島高原・日田焼きそば"><span>2020</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p55-hakata-yamakasa-suchmos/index.html" data-year="2019" title="2019年: 博多の夏旅（博多祇園山笠・櫛田神社・Suchmosライブ）"><span>2019</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p15-canal-city/index.html" data-year="2018" title="2018年: キャナルシティ博多（娘と夏の博多旅）"><span>2018</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p50-shenzhen-hongkong/index.html" data-year="2017" title="2017年: 深圳・香港家族旅行（上海緊急1泊の大冒険）"><span>2017</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p16-tokyo-mori-kahaku-shibuya/index.html" data-year="2016" title="2016年: 森美術館・五百羅漢・科博・渋谷"><span>2016</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p49-ibusuki-hakusuikan-tosenkyo/index.html" data-year="2015" title="2015年: 指宿・白水館・池田湖・唐船峡そうめん流し"><span>2015</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p14-shanghai-xitang-suzhou/index.html" data-year="2014" title="2014年: 上海・西塘（シータン）・蘇州"><span>2014</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p13-bangkok-chiangmai/index.html" data-year="2013" title="2013年: バンコク・チェンマイ"><span>2013</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p39-fugendake-with-kids/index.html" data-year="2012" title="2012年: 普賢岳登山（娘と息子と3人）"><span>2012</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p33-amami-kakeroma/index.html" data-year="2011" title="2011年: 奄美大島・加計呂麻島・円地区"><span>2011</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p32-kumamoto-camp-shachuhaku/index.html" data-year="2010" title="2010年: 熊本キャンプ・車中泊＆温泉"><span>2010</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p09-kyoto/index.html" data-year="2009" title="2009年: 京都（鞍馬寺・南禅寺・太秦映画村・金閣寺・梅小路）"><span>2009</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p28-unzen-nitatoge/index.html" data-year="2007" title="2007年: 雲仙・仁田峠（紅葉ドライブ）"><span>2007</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p08-hokkaido-abashiri-shiretoko-obihiro/index.html" data-year="2006" title="2006年: 北海道（網走・知床・阿寒・帯広）"><span>2006</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p06-matsue-adachi-izumo/index.html" data-year="2005" title="2005年: 松江・足立美術館・出雲大社・日御碕"><span>2005</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p07-takayama-shirakawago-gujo/index.html" data-year="2003" title="2003年: 高山・白川郷・郡上八幡"><span>2003</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn is-active" href="../p05-aomori-oirase-hirosaki/index.html" data-year="2002" title="2002年: 青森・奥入瀬・弘前"><span>2002</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p26-kamakura/index.html" data-year="2001" title="2001年: 鎌倉（鶴岡八幡宮・鎌倉大仏・竹林・海）"><span>2001</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p65-kagoshima-satamisaki/index.html" data-year="2000" title="2000年: 鹿児島・佐多岬＆錦江湾ドライブ"><span>2000</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p04-busan/index.html" data-year="未定" title="時期未定: プサン（釜山）"><span>未定</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2025" data-year="2025" title="2025年の過去一覧へ"><span>2025</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2024" data-year="2024" title="2024年の過去一覧へ"><span>2024</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2021" data-year="2021" title="2021年の過去一覧へ"><span>2021</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2020" data-year="2020" title="2020年の過去一覧へ"><span>2020</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2019" data-year="2019" title="2019年の過去一覧へ"><span>2019</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2018" data-year="2018" title="2018年の過去一覧へ"><span>2018</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2017" data-year="2017" title="2017年の過去一覧へ"><span>2017</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2016" data-year="2016" title="2016年の過去一覧へ"><span>2016</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2015" data-year="2015" title="2015年の過去一覧へ"><span>2015</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2014" data-year="2014" title="2014年の過去一覧へ"><span>2014</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2013" data-year="2013" title="2013年の過去一覧へ"><span>2013</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2012" data-year="2012" title="2012年の過去一覧へ"><span>2012</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2011" data-year="2011" title="2011年の過去一覧へ"><span>2011</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2010" data-year="2010" title="2010年の過去一覧へ"><span>2010</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2009" data-year="2009" title="2009年の過去一覧へ"><span>2009</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2007" data-year="2007" title="2007年の過去一覧へ"><span>2007</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2006" data-year="2006" title="2006年の過去一覧へ"><span>2006</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2005" data-year="2005" title="2005年の過去一覧へ"><span>2005</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2003" data-year="2003" title="2003年の過去一覧へ"><span>2003</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn is-active" href="../../past-trips.html?year=2002" data-year="2002" title="2002年の過去一覧へ"><span>2002</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2001" data-year="2001" title="2001年の過去一覧へ"><span>2001</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2000" data-year="2000" title="2000年の過去一覧へ"><span>2000</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=未定" data-year="未定" title="時期未定の過去一覧へ"><span>未定</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
     </nav>
     <div id="year-scrubber-bubble" class="year-scrubber-bubble" aria-hidden="true"></div>
   </div>
@@ -662,13 +974,15 @@
         isDragging = true;
         moved = false;
         startY = e.clientY;
-        try { scrubberEl.setPointerCapture(e.pointerId); } catch (_) {}
         selectedBtn = findClosest(e.clientY);
         showBubble(selectedBtn, e.clientY);
       });
       scrubberEl.addEventListener("pointermove", (e) => {
         if (!isDragging) return;
-        if (Math.abs(e.clientY - startY) > 6) moved = true;
+        if (!moved && Math.abs(e.clientY - startY) > 6) {
+          moved = true;
+          try { scrubberEl.setPointerCapture(e.pointerId); } catch (_) {}
+        }
         selectedBtn = findClosest(e.clientY);
         btns.forEach((b) => b.classList.toggle("is-active", b === selectedBtn));
         showBubble(selectedBtn, e.clientY);
@@ -677,7 +991,7 @@
         if (!isDragging) return;
         isDragging = false;
         if (bubbleEl) bubbleEl.classList.remove("is-visible");
-        if (moved && selectedBtn) {
+        if (selectedBtn) {
           window.location.href = selectedBtn.href;
         }
       }

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>P65 鹿児島・佐多岬＆錦江湾ドライブ｜過去の家族旅行</title>
+  <title>P65 鹿児島・佐多岬〜坊津・吹上浜・花火・加治木｜過去の家族旅行</title>
   <link rel="icon" href="../../shared/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../../shared/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../../shared/apple-touch-icon.png" sizes="180x180">
@@ -88,6 +88,43 @@
       .year-scrubber-btn { padding: 4px 5px; font-size: 9.5px; }
       .year-scrubber-bubble { right: 62px; }
     }
+    .timeline-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .timeline-content {
+      flex: 1;
+      min-width: 0;
+    }
+    .timeline-illust-btn {
+      width: 98px;
+      height: 98px;
+      flex-shrink: 0;
+      padding: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #fff;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .timeline-illust-btn:hover {
+      transform: scale(1.03);
+      box-shadow: var(--shadow-md);
+    }
+    .timeline-illust-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    @media (max-width: 480px) {
+      .timeline-row { gap: 10px; }
+      .timeline-illust-btn { width: 80px; height: 80px; }
+    }
   </style>
 </head>
 <body class="trip-done">
@@ -120,25 +157,26 @@
 
     <header class="hero hero--done" id="top">
       <div class="hero-top-row">
-        <span class="hero-kicker">過去アーカイブ P65｜九州・夫婦</span>
+        <span class="hero-kicker">過去アーカイブ P65｜H27K26｜九州・夫婦</span>
         <span class="hero-back-group" style="display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end;">
           <a class="hero-back" href="../../past-trips.html">← 過去一覧へ</a>
           <a class="hero-back" href="../../index.html">← ポータルへ</a>
         </span>
       </div>
-      <h1 class="hero-title">鹿児島・佐多岬＆錦江湾ドライブ</h1>
+      <h1 class="hero-title">鹿児島・佐多岬〜坊津・吹上浜・花火・加治木</h1>
       <p class="hero-meta">
-        <span>📅 2000年8月18日(金)〜（日帰り〜1泊）</span>
+        <span>📅 2000年8月26日(土)〜28日(月)（2泊3日・夏の鹿児島周遊）</span>
         <span>📍 九州</span>
         <span>👥 夫婦</span>
       </p>
       <p class="hero-note">
-        2000年8月、夫婦で巡った大隅半島の夏のドライブ旅！錦江湾越しの開聞岳、展望台からの眺望、本土最南端・佐多岬と佐多岬灯台をめぐる南国旅。
+        2000年8月26日〜28日、結婚のあいさつで加治木の実家へ向かう道中に巡った、大牟田出発・大隅半島〜薩摩半島への夏の鹿児島周遊ドライブ！垂水経由で錦江湾越しの開聞岳や本土最南端・佐多岬を巡り、根占からフェリーで山川へ。翌日は山川・枕崎・坊津・吹上浜を北上し、鹿児島市で串揚げ「大黒」の夕食と第1回「かごしま錦江湾サマーナイト大花火大会」を楽しみ、3日目に加治木の実家へ挨拶に向かった節目の思い出旅。
       </p>
     </header>
 
     <nav class="quick-nav" aria-label="ページ内メニュー">
       <a href="#illustrations">イラスト</a>
+      <a href="#album">アルバム・動画</a>
       <a href="#map">地図・ルート</a>
       <a href="#itinerary">スケジュール</a>
       <a href="#spots">訪れた場所</a>
@@ -162,15 +200,54 @@
             type="button"
             class="thumb-card"
             data-lightbox-group="illust"
-            data-src="assets/p65-2000-08-18-kagoshima-satamisaki.jpg"
-            data-title="2000年8月18日(金) 鹿児島・佐多岬＆錦江湾"
+            data-src="assets/p65-2000-08-26-kagoshima-satamisaki.jpg"
+            data-title="2000年8月26日(土)〜28日(月) 夏の鹿児島旅日記"
           >
             <div class="thumb-media thumb-media--illust">
-              <img src="assets/p65-2000-08-18-kagoshima-satamisaki.jpg" alt="2000年8月18日(金) 鹿児島・佐多岬＆錦江湾" loading="lazy">
+              <img src="assets/p65-2000-08-26-kagoshima-satamisaki.jpg" alt="2000年8月26日(土)〜28日(月) 夏の鹿児島旅日記" loading="lazy">
               <span class="thumb-zoom-hint">拡大</span>
             </div>
-            <div class="thumb-caption">2000年8月18日(金) 鹿児島・佐多岬＆錦江湾</div>
+            <div class="thumb-caption">2000年8月26日(土)〜28日(月) 夏の鹿児島旅日記</div>
           </button>
+        </div>
+      </section>
+
+      <!-- 写真アルバム・ハイライト動画 -->
+      <section class="section" id="album">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="section-title-bar" aria-hidden="true"></span>
+            写真アルバム・ハイライト動画
+          </h2>
+          <p class="section-sub">Googleフォトで開く</p>
+        </div>
+        <div class="link-grid">
+          <a class="link-tile" data-photo-role="album" href="https://photos.google.com/share/AF1QipMTIe4kDwV3zh6IdmiNX9-l_Wzj0csIX71cjdKluI4gIs6sVs-lSlgWCsj5d523eA" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">📷</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <img src="assets/p65-album-icon.jpg" alt="アルバム専用イラスト" style="width:56px;height:56px;object-fit:cover;border-radius:10px;flex-shrink:0;border:1px solid var(--border);">
+              <div>
+                <p class="link-tile-name">Googleフォト アルバム</p>
+                <p class="link-tile-note">旅の写真をまとめて閲覧</p>
+              </div>
+            </div>
+          </a>
+          <a class="link-tile" data-photo-role="video" href="https://photos.google.com/share/AF1QipMTIe4kDwV3zh6IdmiNX9-l_Wzj0csIX71cjdKluI4gIs6sVs-lSlgWCsj5d523eA/memory/AF1QipNjfeMqC-i58TN56Ql0Fko3WWBmZ0h9P6JnUsXdHHAI45tkwJ84q1Y6pLIZb7YwpA" target="_blank" rel="noopener noreferrer">
+            <div class="link-tile-head">
+              <span class="link-tile-icon" aria-hidden="true">🎬</span>
+              <span class="link-tile-ext" aria-hidden="true">↗</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <img src="assets/p65-highlight-icon.jpg" alt="ハイライト動画専用イラスト" style="width:56px;height:56px;object-fit:cover;border-radius:10px;flex-shrink:0;border:1px solid var(--border);">
+              <div>
+                <p class="link-tile-name">ハイライト動画（Googleフォト）</p>
+                <p class="link-tile-note">思い出のハイライトムービーを再生</p>
+              </div>
+            </div>
+          </a>
         </div>
       </section>
 
@@ -187,22 +264,116 @@
         <article class="course-card">
           <div class="course-body">
             <h3 class="course-title">🗺️ 旅のルート概要</h3>
-            <p class="course-sub">主な立ち寄り順</p>
+            <p class="course-sub">主な立ち寄り順（大牟田駅 車出発・帰着）</p>
             <div class="course-badges" style="margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;">
-            <span class="course-badge">1. 錦江湾沿いの展望台</span>
-            <span class="course-badge">2. 錦江湾・開聞岳を望む海岸</span>
-            <span class="course-badge">3. 本土最南端・佐多岬（佐多岬灯台）</span>
+            <span class="course-badge">1. 大牟田駅（車出発）</span>
+            <span class="course-badge">2. 垂水経由・錦江湾沿いドライブ</span>
+            <span class="course-badge">3. 本土最南端・佐多岬</span>
+            <span class="course-badge">4. 根占港 〜 フェリー（山川港へ）</span>
+            <span class="course-badge">5. 山川 〜 枕崎 〜 坊津</span>
+            <span class="course-badge">6. 吹上浜</span>
+            <span class="course-badge">7. 鹿児島市（串揚げ「大黒」・花火大会）</span>
+            <span class="course-badge">8. 加治木（実家へ）</span>
+            <span class="course-badge">9. 大牟田駅（帰着）</span>
+            </div>
+
+            <div style="margin-top:12px;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#f7f4ec;">
+              <svg viewBox="0 0 640 360" width="100%" height="auto" role="img" aria-label="大牟田駅から垂水経由で佐多岬、山川・枕崎・坊津・吹上浜・鹿児島市・加治木を巡る概略ドライブ地図" style="display:block;">
+                <rect width="640" height="360" fill="#e9f2f6"/>
+                <!-- 九州中南部・鹿児島の概略シルエット -->
+                <path d="M 190,18 L 350,18 L 390,120 L 385,220 L 348,295 L 308,332 L 292,315 L 304,268 L 312,215 L 288,195 L 266,220 L 258,285 L 236,304 L 188,282 L 178,238 L 192,185 L 172,115 Z" fill="#e8e2d2" stroke="#c8bfa8" stroke-width="1.5"/>
+                <!-- 桜島 -->
+                <ellipse cx="290" cy="222" rx="13" ry="9" fill="#d5cbb4" stroke="#a89e86" stroke-width="1.2"/>
+                <text x="290" y="210" text-anchor="middle" font-size="9.5" fill="#5b5349">桜島</text>
+
+                <!-- 1日目往路: 大牟田 → 加治木付近 → 垂水 → 佐多岬 → 根占港 -->
+                <path d="M 225,44 C 242,105 268,155 294,186 C 314,208 322,228 324,250 C 325,282 316,308 308,325" fill="none" stroke="#3f6a51" stroke-width="3.5" stroke-linecap="round"/>
+                <!-- 根占港への戻り -->
+                <path d="M 308,325 L 314,292" fill="none" stroke="#3f6a51" stroke-width="3" stroke-linecap="round"/>
+                <!-- フェリー: 根占港 → 山川港 -->
+                <path d="M 314,292 L 258,286" fill="none" stroke="#2d7fb8" stroke-width="3" stroke-dasharray="5,4" stroke-linecap="round"/>
+                <!-- 2日目: 山川 → 枕崎 → 坊津 → 吹上浜 → 鹿児島市 -->
+                <path d="M 258,286 C 232,292 212,292 195,280 C 184,264 186,240 198,218 C 218,214 246,216 266,214" fill="none" stroke="#c76b3c" stroke-width="3.5" stroke-linecap="round"/>
+                <!-- 3日目・復路: 鹿児島市 → 加治木 → 大牟田駅 -->
+                <path d="M 266,214 C 276,200 286,192 294,186 C 275,148 245,98 225,44" fill="none" stroke="#8c7e6a" stroke-width="2.2" stroke-dasharray="5,5" stroke-linecap="round"/>
+
+                <!-- 距離・時間ラベル -->
+                <rect x="44" y="96" width="144" height="22" rx="11" fill="#ffffff" stroke="#3f6a51" stroke-width="1.2"/>
+                <text x="116" y="111" text-anchor="middle" font-size="10" font-weight="700" fill="#2f5d46">大牟田→垂水 約220km</text>
+
+                <rect x="350" y="256" width="130" height="22" rx="11" fill="#ffffff" stroke="#3f6a51" stroke-width="1.2"/>
+                <text x="415" y="271" text-anchor="middle" font-size="10" font-weight="700" fill="#2f5d46">垂水→佐多岬 約95km</text>
+
+                <rect x="28" y="256" width="134" height="22" rx="11" fill="#ffffff" stroke="#c76b3c" stroke-width="1.2"/>
+                <text x="95" y="271" text-anchor="middle" font-size="10" font-weight="700" fill="#a8542a">山川→吹上→市 約135km</text>
+
+                <!-- ピン1: 大牟田駅 -->
+                <circle cx="225" cy="44" r="7" fill="#3f6a51" stroke="#fff" stroke-width="2"/>
+                <text x="240" y="48" text-anchor="start" font-size="11.5" font-weight="700" fill="#2c2824">① 大牟田駅（車出発・帰着）</text>
+
+                <!-- ピン8: 加治木 -->
+                <circle cx="294" cy="186" r="6" fill="#8c7e6a" stroke="#fff" stroke-width="2"/>
+                <text x="308" y="185" text-anchor="start" font-size="10.5" font-weight="700" fill="#2c2824">⑧ 加治木（実家）</text>
+
+                <!-- ピン2: 垂水 -->
+                <circle cx="324" cy="242" r="6" fill="#3f6a51" stroke="#fff" stroke-width="2"/>
+                <text x="336" y="245" text-anchor="start" font-size="10.5" font-weight="700" fill="#2c2824">② 垂水経由</text>
+
+                <!-- ピン4: 根占港 -->
+                <circle cx="314" cy="292" r="5.5" fill="#2d7fb8" stroke="#fff" stroke-width="2"/>
+                <text x="326" y="297" text-anchor="start" font-size="10" font-weight="700" fill="#1e5e8a">④ 根占港</text>
+
+                <!-- ピン3: 佐多岬 -->
+                <circle cx="308" cy="325" r="6.5" fill="#3f6a51" stroke="#fff" stroke-width="2"/>
+                <text x="320" y="334" text-anchor="start" font-size="11" font-weight="700" fill="#2c2824">③ 佐多岬（最南端）</text>
+
+                <!-- ピン5: 山川・枕崎・坊津 -->
+                <circle cx="258" cy="286" r="5.5" fill="#2d7fb8" stroke="#fff" stroke-width="2"/>
+                <text x="256" y="304" text-anchor="middle" font-size="10" font-weight="700" fill="#1e5e8a">山川港</text>
+
+                <circle cx="212" cy="290" r="5.5" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="210" y="310" text-anchor="middle" font-size="10" font-weight="700" fill="#2c2824">⑤ 枕崎</text>
+
+                <circle cx="188" cy="272" r="5.5" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="176" y="278" text-anchor="end" font-size="10.5" font-weight="700" fill="#2c2824">坊津</text>
+
+                <!-- ピン6: 吹上浜 -->
+                <circle cx="198" cy="218" r="6" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="184" y="218" text-anchor="end" font-size="10.5" font-weight="700" fill="#2c2824">⑥ 吹上浜</text>
+
+                <!-- ピン7: 鹿児島市 -->
+                <circle cx="266" cy="214" r="6.5" fill="#c76b3c" stroke="#fff" stroke-width="2"/>
+                <text x="254" y="205" text-anchor="end" font-size="10.5" font-weight="700" fill="#2c2824">⑦ 鹿児島市（大黒・花火）</text>
+
+                <!-- 凡例 -->
+                <rect x="434" y="286" width="192" height="62" rx="8" fill="rgba(255,253,248,0.94)" stroke="#d8d0c0"/>
+                <text x="446" y="305" font-size="10.5" font-weight="700" fill="#2c2824">往復総走行距離：約670 km</text>
+                <text x="446" y="322" font-size="10.5" font-weight="700" fill="#2c2824">総運転時間：約11.5〜12時間</text>
+                <text x="446" y="338" font-size="9.5" fill="#6b6257">※根占〜山川フェリー（約50分）別</text>
+              </svg>
+            </div>
+
+            <div class="pass-card" style="margin-top:12px;">
+              <strong>🚗 往復総走行距離：約670 km ／ 総運転時間：約11時間30分〜12時間（大牟田駅 車出発・帰着）</strong>
+              <ul>
+                <li>大牟田駅 → 垂水（九州道・加治木・国分経由）：約220 km ／ 約3時間20分</li>
+                <li>垂水 → 佐多岬 → 根占港（大隅半島南下）：約95 km ／ 約2時間</li>
+                <li>根占港 〜 山川港（フェリーなんきゅう）：海上 約50分</li>
+                <li>山川 → 枕崎 → 坊津 → 吹上浜 → 鹿児島市：約135 km ／ 約3時間</li>
+                <li>鹿児島市 → 加治木（実家）：約25 km ／ 約35分</li>
+                <li>加治木 → 大牟田駅（復路・九州道）：約195 km ／ 約2時間40分</li>
+              </ul>
             </div>
 
             <div class="link-grid" style="margin-top:14px;">
-              <a class="link-tile" href="https://www.google.com/maps/dir/%E9%8C%A6%E6%B1%9F%E6%B9%BE/%E4%BD%90%E5%A4%9A%E5%B2%AC%E5%B1%95%E6%9C%9B%E5%8F%B0" target="_blank" rel="noopener noreferrer">
+              <a class="link-tile" href="https://www.google.com/maps/dir/%E5%A4%A7%E7%89%9F%E7%94%B0%E9%A7%85/%E5%9E%82%E6%B0%B4%E5%B8%82/%E4%BD%90%E5%A4%9A%E5%B2%AC%E5%B1%95%E6%9C%9B%E5%8F%B0/%E6%A0%B9%E5%8D%A0%E6%B8%AF/%E5%B1%B1%E5%B7%9D%E6%B8%AF/%E6%9E%95%E5%B4%8E%E5%B8%82/%E5%8D%97%E3%81%95%E3%81%A4%E3%81%BE%E5%B8%82%E5%9D%8A%E6%B4%A5%E7%94%BA/%E5%90%B9%E4%B8%8A%E6%B5%9C/%E9%B9%BF%E5%85%90%E5%B3%B6%E6%B8%AF%E6%9C%AC%E6%B8%AF%E5%8C%BA/%E5%8A%A0%E6%B2%BB%E6%9C%A8%E9%A7%85/%E5%A4%A7%E7%89%9F%E7%94%B0%E9%A7%85" target="_blank" rel="noopener noreferrer">
                 <div class="link-tile-head">
                   <span class="link-tile-icon" aria-hidden="true">🗺️</span>
                   <span class="link-tile-ext" aria-hidden="true">↗</span>
                 </div>
                 <div>
                   <p class="link-tile-name">Googleマップで全体ルート・エリアを開く</p>
-                  <p class="link-tile-note">位置関係や移動経路を地図で確認できます</p>
+                  <p class="link-tile-note">大牟田駅出発〜垂水・佐多岬・山川・枕崎・坊津・吹上浜・鹿児島市・加治木〜大牟田駅</p>
                 </div>
               </a>
             </div>
@@ -223,24 +394,161 @@
         <article class="day-card" data-filter-target="itinerary" data-filter-value="day1">
           <div class="day-card-head">
             <span class="day-label">1日目</span>
-            <span class="day-date">2000年8月18日(金) 大隅半島・佐多岬</span>
+            <span class="day-date">2000年8月26日(土) 大牟田出発〜垂水経由・佐多岬〜根占フェリー</span>
           </div>
           <ol class="timeline">
             <li class="timeline-item">
-              <div class="timeline-top">
-                <span class="timeline-time">午前</span>
-                <span class="timeline-tag">絶景</span>
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午前</span>
+                    <span class="timeline-tag">絶景</span>
+                  </div>
+                  <p class="timeline-title">大牟田出発〜垂水経由・沿岸の展望台＆錦江湾ドライブ</p>
+                  <p class="timeline-memo">大牟田を車で出発し、垂水経由で錦江湾東岸を南下。海と山を見渡す展望台で記念撮影し、対岸に薩摩富士（開聞岳）を望む堤防へ</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p65-01-kinkowan-drive.jpg" data-title="沿岸の展望台＆錦江湾ドライブ">
+                  <img src="assets/p65-01-kinkowan-drive.jpg" alt="沿岸の展望台＆錦江湾ドライブ" loading="lazy">
+                </button>
               </div>
-              <p class="timeline-title">沿岸の展望台＆錦江湾ドライブ</p>
-              <p class="timeline-memo">海と山を見渡す展望台で記念撮影し、対岸に薩摩富士（開聞岳）を望む堤防へ</p>
             </li>
             <li class="timeline-item">
-              <div class="timeline-top">
-                <span class="timeline-time">午後</span>
-                <span class="timeline-tag">観光</span>
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午後</span>
+                    <span class="timeline-tag">観光</span>
+                  </div>
+                  <p class="timeline-title">本土最南端・佐多岬</p>
+                  <p class="timeline-memo">青い海と佐多岬灯台を望む木の柵に腰掛けて南国の夏を満喫</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p65-02-satamisaki.jpg" data-title="本土最南端・佐多岬">
+                  <img src="assets/p65-02-satamisaki.jpg" alt="本土最南端・佐多岬" loading="lazy">
+                </button>
               </div>
-              <p class="timeline-title">本土最南端・佐多岬</p>
-              <p class="timeline-memo">青い海と佐多岬灯台を望む木の柵に腰掛けて南国の夏を満喫</p>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">夕方</span>
+                    <span class="timeline-tag">移動</span>
+                  </div>
+                  <p class="timeline-title">根占港〜フェリーで錦江湾を横断</p>
+                  <p class="timeline-memo">根占からフェリーに車を乗せて対岸の山川港（薩摩半島側）へ渡り、海上の涼風を満喫</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p65-03-nejime-ferry.jpg" data-title="根占港〜フェリーで錦江湾横断">
+                  <img src="assets/p65-03-nejime-ferry.jpg" alt="根占港〜フェリーで錦江湾横断" loading="lazy">
+                </button>
+              </div>
+            </li>
+          </ol>
+        </article>
+
+        <article class="day-card" data-filter-target="itinerary" data-filter-value="day2" style="margin-top:14px;">
+          <div class="day-card-head">
+            <span class="day-label">2日目</span>
+            <span class="day-date">2000年8月27日(日) 山川・枕崎・坊津・吹上浜〜鹿児島市（大黒＆花火大会）</span>
+          </div>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午前</span>
+                    <span class="timeline-tag">絶景</span>
+                  </div>
+                  <p class="timeline-title">山川〜枕崎〜坊津（南さつま）ドライブ</p>
+                  <p class="timeline-memo">山川から枕崎を経て坊津へ抜け、リアス式海岸が織りなす美しい入り江と石のトンネル・海景色を眺めながら薩摩半島南西岸を北上</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p65-04-bonotsu.jpg" data-title="坊津（南さつま）ドライブ">
+                  <img src="assets/p65-04-bonotsu.jpg" alt="坊津（南さつま）ドライブ" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午後</span>
+                    <span class="timeline-tag">自然</span>
+                  </div>
+                  <p class="timeline-title">吹上浜（日本三大砂丘）</p>
+                  <p class="timeline-memo">日本三大砂丘の一つに数えられる広大な砂浜・吹上浜に立ち寄り、白い日傘を差して東シナ海を散策</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p65-05-fukiagehama.jpg" data-title="吹上浜（日本三大砂丘）">
+                  <img src="assets/p65-05-fukiagehama.jpg" alt="吹上浜（日本三大砂丘）" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">夕食</span>
+                    <span class="timeline-tag">食事</span>
+                  </div>
+                  <p class="timeline-title">鹿児島・串揚げ「大黒」で夕食</p>
+                  <p class="timeline-memo">鹿児島市内で串揚げの「大黒」へ立ち寄り、揚げたての串揚げを味わいながら旅の夜を楽しむ</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p65-06-daikoku.jpg" data-title="鹿児島・串揚げ「大黒」で夕食">
+                  <img src="assets/p65-06-daikoku.jpg" alt="鹿児島・串揚げ「大黒」で夕食" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">夜</span>
+                    <span class="timeline-tag">イベント</span>
+                  </div>
+                  <p class="timeline-title">鹿児島市で花火鑑賞</p>
+                  <p class="timeline-memo">鹿児島港本港区で開催された第1回「かごしま錦江湾サマーナイト大花火大会」を鑑賞し、夏の夜空と錦江湾を彩る大輪の花火を堪能</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p65-07-hanabi.jpg" data-title="鹿児島市で花火鑑賞">
+                  <img src="assets/p65-07-hanabi.jpg" alt="鹿児島市で花火鑑賞" loading="lazy">
+                </button>
+              </div>
+            </li>
+          </ol>
+        </article>
+
+        <article class="day-card" data-filter-target="itinerary" data-filter-value="day3" style="margin-top:14px;">
+          <div class="day-card-head">
+            <span class="day-label">3日目</span>
+            <span class="day-date">2000年8月28日(月) 加治木の実家へ（結婚のあいさつ）</span>
+          </div>
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">午前</span>
+                    <span class="timeline-tag">あいさつ</span>
+                  </div>
+                  <p class="timeline-title">加治木の実家へ（結婚のあいさつ）</p>
+                  <p class="timeline-memo">花火の翌朝、結婚のあいさつをするため加治木の実家へ</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p65-08-kajiki-aisatsu.jpg" data-title="加治木の実家へ（結婚のあいさつ）">
+                  <img src="assets/p65-08-kajiki-aisatsu.jpg" alt="加治木の実家へ（結婚のあいさつ）" loading="lazy">
+                </button>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-row">
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-time">思い出</span>
+                    <span class="timeline-tag">記念</span>
+                  </div>
+                  <p class="timeline-title">旅の思い出（桜島とハイビスカス）</p>
+                  <p class="timeline-memo">桜島と青い海、南国のハイビスカスに彩られた2泊3日の夏の鹿児島紀行</p>
+                </div>
+                <button type="button" class="timeline-illust-btn" data-lightbox-group="itinerary-illust" data-src="assets/p65-09-sakurajima-hibiscus.jpg" data-title="旅の思い出（桜島とハイビスカス）">
+                  <img src="assets/p65-09-sakurajima-hibiscus.jpg" alt="旅の思い出（桜島とハイビスカス）" loading="lazy">
+                </button>
+              </div>
             </li>
           </ol>
         </article>
@@ -259,11 +567,19 @@
         <div class="review-card review-card--extra" style="margin-bottom:14px;">
           <div class="review-card-head">
             <h3 class="review-card-title">📖 訪問スポット解説</h3>
-            <span class="review-card-sub">全2件</span>
+            <span class="review-card-sub">全10件</span>
           </div>
           <ul class="review-list">
-              <li><strong>佐多岬（佐多岬展望台・灯台）</strong>：北緯31度線上に位置する九州本土最南端の岬。南国植物が生い茂る遊歩道の先に白い佐多岬灯台を望む絶景地。</li>
+              <li><strong>垂水（垂水市・錦江湾東岸）</strong>：大牟田から九州道・国分経由で入り、桜島と錦江湾を望みながら佐多岬へ向かう大隅半島西岸のドライブコース。</li>
               <li><strong>錦江湾（大隅半島側からの開聞岳展望）</strong>：錦江湾越しに美しい円錐形の開聞岳（薩摩富士）を一望できる絶景ドライブコース。</li>
+              <li><strong>佐多岬（佐多岬展望台・灯台）</strong>：北緯31度線上に位置する九州本土最南端の岬。南国植物が生い茂る遊歩道の先に白い佐多岬灯台を望む絶景地。</li>
+              <li><strong>根占港〜山川港（錦江湾横断フェリー）</strong>：大隅半島の根占港と薩摩半島の山川港を約50分で結ぶ海上ルート。大回りをせずに両半島をつなぐ旅のハイライト。</li>
+              <li><strong>山川・枕崎（薩摩半島南端ドライブ）</strong>：山川港から開聞岳を背に枕崎へ抜ける、東シナ海と鰹のまちを巡る薩摩半島南岸ルート。</li>
+              <li><strong>坊津（南さつま市）</strong>：かつて遣唐使船も寄港した歴史ある港町。リアス式海岸の入り江と青い海が美しいドライブスポット。</li>
+              <li><strong>吹上浜（日本三大砂丘）</strong>：南北約47kmにわたる日本一長い砂丘。白砂青松と東シナ海の水平線が広がる開放的な海岸。</li>
+              <li><strong>串揚げ 大黒（鹿児島市）</strong>：鹿児島市内で夕食に訪れた串揚げの名店。旅の夜に揚げたての串揚げを楽しんだ思い出の味。</li>
+              <li><strong>鹿児島市（第1回かごしま錦江湾サマーナイト大花火大会）</strong>：2000年8月27日に鹿児島港本港区で開催された第1回サマーナイト大花火大会。桜島と錦江湾を背景に夜空を彩った夏の風物詩。</li>
+              <li><strong>加治木（姶良市・実家へ）</strong>：鹿児島市から錦江湾北岸を東へ走り、結婚のあいさつで加治木の実家へ。</li>
           </ul>
         </div>
 
@@ -290,6 +606,66 @@
                 <p class="link-tile-note">Googleマップで場所を確認</p>
               </div>
             </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E6%A0%B9%E5%8D%A0%E6%B8%AF" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">根占港（フェリー乗り場）</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E3%81%95%E3%81%A4%E3%81%BE%E5%B8%82%E5%9D%8A%E6%B4%A5%E7%94%BA" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">坊津（南さつま市）</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%90%B9%E4%B8%8A%E6%B5%9C" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">吹上浜</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%20%E4%B8%B2%E6%8F%9A%E3%81%92%20%E5%A4%A7%E9%BB%92" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">串揚げ 大黒（鹿児島市）</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E9%B9%BF%E5%85%90%E5%B3%B6%E6%B8%AF%E6%9C%AC%E6%B8%AF%E5%8C%BA" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">鹿児島市（鹿児島港本港区エリア）</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://www.google.com/maps/search/?api=1&query=%E5%A7%B6%E8%89%AF%E5%B8%82%E5%8A%A0%E6%B2%BB%E6%9C%A8%E7%94%BA" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">📍</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">加治木（姶良市）</p>
+                <p class="link-tile-note">Googleマップで場所を確認</p>
+              </div>
+            </a>
           </div>
         </div>
 
@@ -302,7 +678,27 @@
                 <span class="link-tile-ext" aria-hidden="true">↗</span>
               </div>
               <div>
-                <p class="link-tile-name">佐多岬（佐多岬展望台・灯台）</p>
+                <p class="link-tile-name">佐多岬（南大隅町観光案内）</p>
+                <p class="link-tile-note">公式サイト・案内ページ</p>
+              </div>
+            </a>
+            <a class="link-tile" href="http://nankyu-ferry.com/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">フェリーなんきゅう（根占港〜山川港）</p>
+                <p class="link-tile-note">公式サイト・時刻表案内</p>
+              </div>
+            </a>
+            <a class="link-tile" href="https://kanko-minamisatsuma.jp/" target="_blank" rel="noopener noreferrer">
+              <div class="link-tile-head">
+                <span class="link-tile-icon" aria-hidden="true">🌐</span>
+                <span class="link-tile-ext" aria-hidden="true">↗</span>
+              </div>
+              <div>
+                <p class="link-tile-name">坊津・吹上浜（南さつま市観光協会）</p>
                 <p class="link-tile-note">公式サイト・案内ページ</p>
               </div>
             </a>
@@ -312,7 +708,7 @@
                 <span class="link-tile-ext" aria-hidden="true">↗</span>
               </div>
               <div>
-                <p class="link-tile-name">錦江湾（大隅半島側からの開聞岳展望）</p>
+                <p class="link-tile-name">鹿児島県観光サイト（かごしまの旅）</p>
                 <p class="link-tile-note">公式サイト・案内ページ</p>
               </div>
             </a>
@@ -333,14 +729,14 @@
         <div class="budget-summary-card">
           <p class="budget-summary-label">旅行費用 合計（概算）</p>
           <p class="budget-summary-total">約20,000円（概算）</p>
-          <p class="budget-summary-meta">2000年8月18日(金)〜 ／ 夫婦</p>
+          <p class="budget-summary-meta">2000年8月26日(土)〜28日(月) ／ 夫婦</p>
         </div>
 
         <div class="budget-list">
           <details class="budget-item">
             <summary>
               <div class="budget-row-top">
-                <span class="budget-cat-name">交通・有料施設</span>
+                <span class="budget-cat-name">交通・フェリー・有料施設</span>
                 <div class="budget-right">
                   <span class="budget-amount">約12,000円</span>
                   <span class="budget-chevron" aria-hidden="true">▼</span>
@@ -350,10 +746,10 @@
             <div class="budget-detail">
               <div class="budget-detail-list">
                 <div class="budget-detail-row">
-                  <span class="budget-detail-name">交通・有料施設</span>
+                  <span class="budget-detail-name">交通・フェリー・有料施設</span>
                   <span class="budget-detail-price">約12,000円</span>
                 </div>
-                <p class="budget-detail-note">高速道路・ガソリン・展望施設</p>
+                <p class="budget-detail-note">高速道路・ガソリン・根占〜山川フェリー・展望施設</p>
               </div>
             </div>
           </details>
@@ -373,7 +769,7 @@
                   <span class="budget-detail-name">食事・休憩</span>
                   <span class="budget-detail-price">約8,000円</span>
                 </div>
-                <p class="budget-detail-note">ランチ・かき氷・お土産等</p>
+                <p class="budget-detail-note">串揚げ「大黒」・ランチ・かき氷・お土産等</p>
               </div>
             </div>
           </details>
@@ -397,8 +793,8 @@
               <span class="review-card-sub">ハイライト</span>
             </div>
             <ul class="review-list">
-              <li>真夏の青空と入道雲の下、錦江湾越しに見る開聞岳のシルエットが抜群に美しかった。</li>
-              <li>本土最南端・佐多岬の果てまで来た達成感と南国ムード。</li>
+              <li>真夏の青空と入道雲の下、錦江湾越しに見る開聞岳のシルエットと本土最南端・佐多岬の南国ムードが抜群だった。</li>
+              <li>根占からフェリーで錦江湾を渡り、坊津・吹上浜・鹿児島市での串揚げ「大黒」と第1回かごしま錦江湾サマーナイト大花火大会を経て、結婚のあいさつで加治木の実家へ向かう節目の充実した旅になった。</li>
             </ul>
           </article>
 
@@ -428,29 +824,29 @@
 
     <!-- Google Photos風 年スケール（他の年の旅行へジャンプ） -->
     <nav id="year-scrubber" class="year-scrubber" aria-label="年別ジャンプ">
-      <a class="year-scrubber-btn" href="../p23-hawaii-waikiki/index.html" data-year="2025" title="2025年: ハワイ・オアフ島（ワイキキ・カイルア・ハレイワ）"><span>2025</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p62-fukuoka-itoshima-son-home/index.html" data-year="2024" title="2024年: 息子の家にお泊まり＆福岡・糸島めぐり"><span>2024</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p61-kirishima-kai-relatives/index.html" data-year="2021" title="2021年: 親戚一同で行く！霧島・大浪池・界 霧島"><span>2021</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p57-yufuin-yunohira/index.html" data-year="2020" title="2020年: 大分・湯布院・湯平温泉・城島高原・日田焼きそば"><span>2020</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p55-hakata-yamakasa-suchmos/index.html" data-year="2019" title="2019年: 博多の夏旅（博多祇園山笠・櫛田神社・Suchmosライブ）"><span>2019</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p15-canal-city/index.html" data-year="2018" title="2018年: キャナルシティ博多（娘と夏の博多旅）"><span>2018</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p50-shenzhen-hongkong/index.html" data-year="2017" title="2017年: 深圳・香港家族旅行（上海緊急1泊の大冒険）"><span>2017</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p16-tokyo-mori-kahaku-shibuya/index.html" data-year="2016" title="2016年: 森美術館・五百羅漢・科博・渋谷"><span>2016</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p49-ibusuki-hakusuikan-tosenkyo/index.html" data-year="2015" title="2015年: 指宿・白水館・池田湖・唐船峡そうめん流し"><span>2015</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p14-shanghai-xitang-suzhou/index.html" data-year="2014" title="2014年: 上海・西塘（シータン）・蘇州"><span>2014</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p13-bangkok-chiangmai/index.html" data-year="2013" title="2013年: バンコク・チェンマイ"><span>2013</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p39-fugendake-with-kids/index.html" data-year="2012" title="2012年: 普賢岳登山（娘と息子と3人）"><span>2012</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p33-amami-kakeroma/index.html" data-year="2011" title="2011年: 奄美大島・加計呂麻島・円地区"><span>2011</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p32-kumamoto-camp-shachuhaku/index.html" data-year="2010" title="2010年: 熊本キャンプ・車中泊＆温泉"><span>2010</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p09-kyoto/index.html" data-year="2009" title="2009年: 京都（鞍馬寺・南禅寺・太秦映画村・金閣寺・梅小路）"><span>2009</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p28-unzen-nitatoge/index.html" data-year="2007" title="2007年: 雲仙・仁田峠（紅葉ドライブ）"><span>2007</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p08-hokkaido-abashiri-shiretoko-obihiro/index.html" data-year="2006" title="2006年: 北海道（網走・知床・阿寒・帯広）"><span>2006</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p06-matsue-adachi-izumo/index.html" data-year="2005" title="2005年: 松江・足立美術館・出雲大社・日御碕"><span>2005</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p07-takayama-shirakawago-gujo/index.html" data-year="2003" title="2003年: 高山・白川郷・郡上八幡"><span>2003</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p05-aomori-oirase-hirosaki/index.html" data-year="2002" title="2002年: 青森・奥入瀬・弘前"><span>2002</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p26-kamakura/index.html" data-year="2001" title="2001年: 鎌倉（鶴岡八幡宮・鎌倉大仏・竹林・海）"><span>2001</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn is-active" href="../p65-kagoshima-satamisaki/index.html" data-year="2000" title="2000年: 鹿児島・佐多岬＆錦江湾ドライブ"><span>2000</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
-      <a class="year-scrubber-btn" href="../p04-busan/index.html" data-year="未定" title="時期未定: プサン（釜山）"><span>未定</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2025" data-year="2025" title="2025年の過去一覧へ"><span>2025</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2024" data-year="2024" title="2024年の過去一覧へ"><span>2024</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2021" data-year="2021" title="2021年の過去一覧へ"><span>2021</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2020" data-year="2020" title="2020年の過去一覧へ"><span>2020</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2019" data-year="2019" title="2019年の過去一覧へ"><span>2019</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2018" data-year="2018" title="2018年の過去一覧へ"><span>2018</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2017" data-year="2017" title="2017年の過去一覧へ"><span>2017</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2016" data-year="2016" title="2016年の過去一覧へ"><span>2016</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2015" data-year="2015" title="2015年の過去一覧へ"><span>2015</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2014" data-year="2014" title="2014年の過去一覧へ"><span>2014</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2013" data-year="2013" title="2013年の過去一覧へ"><span>2013</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2012" data-year="2012" title="2012年の過去一覧へ"><span>2012</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2011" data-year="2011" title="2011年の過去一覧へ"><span>2011</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2010" data-year="2010" title="2010年の過去一覧へ"><span>2010</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2009" data-year="2009" title="2009年の過去一覧へ"><span>2009</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2007" data-year="2007" title="2007年の過去一覧へ"><span>2007</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2006" data-year="2006" title="2006年の過去一覧へ"><span>2006</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2005" data-year="2005" title="2005年の過去一覧へ"><span>2005</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2003" data-year="2003" title="2003年の過去一覧へ"><span>2003</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2002" data-year="2002" title="2002年の過去一覧へ"><span>2002</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=2001" data-year="2001" title="2001年の過去一覧へ"><span>2001</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn is-active" href="../../past-trips.html?year=2000" data-year="2000" title="2000年の過去一覧へ"><span>2000</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
+      <a class="year-scrubber-btn" href="../../past-trips.html?year=未定" data-year="未定" title="時期未定の過去一覧へ"><span>未定</span><span class="year-scrubber-dot" aria-hidden="true"></span></a>
     </nav>
     <div id="year-scrubber-bubble" class="year-scrubber-bubble" aria-hidden="true"></div>
   </div>
@@ -491,13 +887,15 @@
         isDragging = true;
         moved = false;
         startY = e.clientY;
-        try { scrubberEl.setPointerCapture(e.pointerId); } catch (_) {}
         selectedBtn = findClosest(e.clientY);
         showBubble(selectedBtn, e.clientY);
       });
       scrubberEl.addEventListener("pointermove", (e) => {
         if (!isDragging) return;
-        if (Math.abs(e.clientY - startY) > 6) moved = true;
+        if (!moved && Math.abs(e.clientY - startY) > 6) {
+          moved = true;
+          try { scrubberEl.setPointerCapture(e.pointerId); } catch (_) {}
+        }
         selectedBtn = findClosest(e.clientY);
         btns.forEach((b) => b.classList.toggle("is-active", b === selectedBtn));
         showBubble(selectedBtn, e.clientY);
@@ -506,7 +904,7 @@
         if (!isDragging) return;
         isDragging = false;
         if (bubbleEl) bubbleEl.classList.remove("is-visible");
-        if (moved && selectedBtn) {
+        if (selectedBtn) {
           window.location.href = selectedBtn.href;
         }
       }

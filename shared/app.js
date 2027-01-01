@@ -657,6 +657,180 @@
   }
 
   /* ------------------------------------------------------------------------
+     6. 過去旅ページの写真アルバム・ハイライト動画（shared/photos.json）
+     ------------------------------------------------------------------------ */
+  function getCurrentPastPageId() {
+    const parts = window.location.pathname
+      .replace(/\\/g, "/")
+      .split("/")
+      .filter(Boolean);
+    const pastIdx = parts.lastIndexOf("past");
+    if (pastIdx !== -1 && parts[pastIdx + 1]) {
+      return parts[pastIdx + 1];
+    }
+    for (let i = parts.length - 1; i >= 0; i--) {
+      if (/^p\d{2}-/i.test(parts[i])) return parts[i];
+    }
+    return "";
+  }
+
+  function buildPhotoTile(role, url) {
+    const isAlbum = role === "album";
+    const a = document.createElement("a");
+    a.className = "link-tile";
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.setAttribute("data-photo-role", role);
+
+    const head = document.createElement("div");
+    head.className = "link-tile-head";
+
+    const icon = document.createElement("span");
+    icon.className = "link-tile-icon";
+    icon.setAttribute("aria-hidden", "true");
+    icon.textContent = isAlbum ? "📷" : "🎬";
+
+    const ext = document.createElement("span");
+    ext.className = "link-tile-ext";
+    ext.setAttribute("aria-hidden", "true");
+    ext.textContent = "↗";
+
+    head.appendChild(icon);
+    head.appendChild(ext);
+
+    const body = document.createElement("div");
+    const name = document.createElement("p");
+    name.className = "link-tile-name";
+    name.textContent = isAlbum
+      ? "Googleフォト アルバム"
+      : "ハイライト動画（Googleフォト）";
+
+    const note = document.createElement("p");
+    note.className = "link-tile-note";
+    note.textContent = isAlbum
+      ? "旅の写真をまとめて閲覧"
+      : "思い出のハイライトムービーを再生";
+
+    body.appendChild(name);
+    body.appendChild(note);
+    a.appendChild(head);
+    a.appendChild(body);
+    return a;
+  }
+
+  function ensureAlbumQuickNavLink() {
+    const nav = document.querySelector(".quick-nav");
+    if (!nav || nav.querySelector('a[href="#album"]')) return;
+    const link = document.createElement("a");
+    link.href = "#album";
+    link.textContent = "アルバム・動画";
+    const illustLink = nav.querySelector('a[href="#illustrations"]');
+    const mapLink = nav.querySelector('a[href="#map"]');
+    if (illustLink && illustLink.nextSibling) {
+      nav.insertBefore(link, illustLink.nextSibling);
+    } else if (mapLink) {
+      nav.insertBefore(link, mapLink);
+    } else {
+      nav.appendChild(link);
+    }
+  }
+
+  function applyPhotoEntry(entry) {
+    const albumUrl = entry && typeof entry.albumUrl === "string" ? entry.albumUrl.trim() : "";
+    const videoUrl = entry && typeof entry.videoUrl === "string" ? entry.videoUrl.trim() : "";
+    const hasAny = Boolean(albumUrl || videoUrl);
+
+    let section = document.getElementById("album");
+    if (section) {
+      const albumLink = section.querySelector('[data-photo-role="album"]');
+      const videoLink = section.querySelector('[data-photo-role="video"]');
+      if (albumLink) {
+        if (albumUrl) {
+          albumLink.href = albumUrl;
+          albumLink.hidden = false;
+        } else {
+          albumLink.hidden = true;
+        }
+      }
+      if (videoLink) {
+        if (videoUrl) {
+          videoLink.href = videoUrl;
+          videoLink.hidden = false;
+        } else {
+          videoLink.hidden = true;
+        }
+      }
+      section.hidden = !hasAny;
+      if (hasAny) ensureAlbumQuickNavLink();
+      return;
+    }
+
+    if (!hasAny) return;
+
+    section = document.createElement("section");
+    section.className = "section";
+    section.id = "album";
+
+    const header = document.createElement("div");
+    header.className = "section-header";
+    const title = document.createElement("h2");
+    title.className = "section-title";
+    const bar = document.createElement("span");
+    bar.className = "section-title-bar";
+    bar.setAttribute("aria-hidden", "true");
+    title.appendChild(bar);
+    title.appendChild(document.createTextNode(" 写真アルバム・ハイライト動画"));
+    const sub = document.createElement("p");
+    sub.className = "section-sub";
+    sub.textContent = "Googleフォトで開く";
+    header.appendChild(title);
+    header.appendChild(sub);
+
+    const grid = document.createElement("div");
+    grid.className = "link-grid";
+    if (albumUrl) grid.appendChild(buildPhotoTile("album", albumUrl));
+    if (videoUrl) grid.appendChild(buildPhotoTile("video", videoUrl));
+
+    section.appendChild(header);
+    section.appendChild(grid);
+
+    const illustSection = document.getElementById("illustrations");
+    const mapSection = document.getElementById("map");
+    const mainEl = document.querySelector("main");
+    if (illustSection && illustSection.parentNode) {
+      illustSection.parentNode.insertBefore(section, illustSection.nextSibling);
+    } else if (mapSection && mapSection.parentNode) {
+      mapSection.parentNode.insertBefore(section, mapSection);
+    } else if (mainEl) {
+      mainEl.appendChild(section);
+    }
+
+    ensureAlbumQuickNavLink();
+  }
+
+  function initPhotoAlbumLinks() {
+    const pageId = getCurrentPastPageId();
+    if (!pageId) return;
+
+    fetch("../../shared/photos.json", { cache: "no-cache" })
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((data) => {
+        if (!data || typeof data !== "object") return;
+        const shortId = pageId.split("-")[0];
+        const entry = data[pageId] || data[shortId] || null;
+        applyPhotoEntry(entry);
+      })
+      .catch(() => {
+        const section = document.getElementById("album");
+        if (section) section.hidden = true;
+      });
+  }
+
+  /* ------------------------------------------------------------------------
      初期化
      ------------------------------------------------------------------------ */
   let featuresInitialized = false;
@@ -667,6 +841,7 @@
       initDetailsToggle();
       initTodoLists();
       bindStaticThumbnails();
+      initPhotoAlbumLinks();
     }
     initPdfGalleries();
   }
